@@ -1,4 +1,4 @@
-// Each cover opens one series. Keep the release order within each group.
+// Still Awake? · Anime series in release order, grouped by cover
 const picks = [
   {"key":"night","zh":"彻夜之歌","en":"Call of the Night","ja":"よふかしのうた","year":2022,"file":"356774.jpg",
     "entries": [

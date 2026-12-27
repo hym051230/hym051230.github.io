@@ -19,6 +19,7 @@
   <br>
   <a href="https://hym051230.github.io/#anime"><img src="docs/readme/anime.svg" alt="Anime Lover" height="30"></a>
   <a href="https://hym051230.github.io/#home"><img src="docs/readme/moon.svg" alt="Night Owl" height="30"></a>
+  <a href="https://hym051230.github.io/#worldline"><img src="docs/readme/worldline.svg" alt="打开世界线变动率仪表" height="30"></a>
   <img src="docs/readme/languages.svg" alt="中文 / EN / 日本語" height="30">
 </p>
 
@@ -41,7 +42,7 @@
 
 **挑一部番。** 书架上放的是第一季，点开就能按年份翻到续作和剧场版。再点一张海报，可以去 Bangumi 或作品官网看看。
 
-> 夜深了，右上角的时钟好像有点不对劲。
+> 点主页右上角的时钟，或直接[打开世界线仪表](https://hym051230.github.io/#worldline)。跟着灯管下的提示切换，看看能抵达哪条世界线。
 
 ## 关于这页网站
 

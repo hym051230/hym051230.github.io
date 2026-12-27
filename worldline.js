@@ -1,3 +1,4 @@
+// Still Awake? · World line readings, clues and shared links
 (() => {
   'use strict';
 
@@ -6,6 +7,16 @@
     en: ['World line divergence', 'Shift world line', 'Measuring', 'World line stable', 'Steins Gate', 'Close meter'],
     ja: ['世界線変動率', '世界線を移動', '計測中', '世界線が安定しました', 'シュタインズ・ゲート', 'メーターを閉じる']
   };
+
+  const hints = {
+    zh: ['等读数稳定后再切换。', '再切换两次，寻找隐藏的世界线。', '信号出现了，再切换一次。', '你找到了隐藏的世界线。'],
+    en: ['Wait for the reading to settle.', 'Shift twice more to find the hidden world line.', 'One more shift. You’re almost there.', 'You found the hidden world line.'],
+    ja: ['数値が安定するまで待とう。', 'あと2回移動して、隠れた世界線を探そう。', 'もう一度、世界線を移動しよう。', '隠れた世界線にたどり着いた。']
+  };
+  const trigger = document.querySelector('.clock');
+  try {
+    if (sessionStorage.getItem('worldline-found')) trigger.dataset.found = 'true';
+  } catch {}
 
   // Each bent wire is drawn inside one 98 × 210 tube. Even the point has its own cathode.
   const cathodes = {
@@ -101,6 +112,7 @@
 
   let meter, wires, retry, state, caption, live, labels, task;
   let count = 0, previous = '';
+  let guide, message, steps, tips;
 
   function createMeter() {
     meter = document.createElement('dialog');
@@ -131,6 +143,10 @@
             <span></span>
           </button>
         </div>
+        <div class="wl-guide" aria-hidden="true">
+          <span class="wl-guide-steps" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="wl-message"></span>
+        </div>
         <i class="wl-screws wl-lower" aria-hidden="true"></i>
       </div>`;
     const find = s => meter.querySelector(s);
@@ -138,6 +154,9 @@
     state = find('.wl-status strong');
     caption = find('.wl-caption');
     live = find('.wl-live');
+    guide = find('.wl-guide');
+    steps = guide.querySelectorAll('i');
+    message = find('.wl-message');
     retry = find('.wl-shift');
     retry.addEventListener('click', shift);
     find('.wl-close').addEventListener('click', () => meter.close());
@@ -145,9 +164,26 @@
     // Preserve native keyboard behavior without turning the cover behind the instrument.
     meter.addEventListener('keydown', event => event.stopPropagation());
     meter.addEventListener('close', () => {
-      if (!meter.open) clearTimeout(task);
+      if (meter.open) return;
+      clearTimeout(task);
+      if (location.hash === '#worldline') {
+        try { history.replaceState(history.state, '', location.pathname + location.search); } catch {}
+      }
     });
     document.body.append(meter);
+  }
+
+  function guideReading(scanning) {
+    // The opening scan counts as the first reading. Leave later free play uncluttered.
+    guide.hidden = count > 3;
+    if (guide.hidden) return;
+    const progress = count - Number(scanning);
+    steps.forEach((step,i) => step.classList.toggle('lit', i < progress));
+    message.textContent = tips[scanning ? 0 : count];
+    if (progress === 3) {
+      trigger.dataset.found = 'true';
+      try { sessionStorage.setItem('worldline-found', '1'); } catch {}
+    }
   }
 
   function showDigits(reading) {
@@ -171,7 +207,8 @@
     retry.setAttribute('aria-disabled', 'true');
     state.textContent = labels[2];
     caption.textContent = '···';
-    live.textContent = '';
+    guideReading(true);
+    live.textContent = guide.hidden ? labels[2] : labels[2] + ' ' + message.textContent;
     let frame = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 12 : 0;
     function roll() {
       if (!meter.open) return;
@@ -187,7 +224,8 @@
       showDigits(target);
       state.textContent = special ? labels[4] : labels[3];
       caption.textContent = special ? 'El Psy Kongroo' : target + ' %';
-      live.textContent = [state.textContent, target + '%', special ? 'El Psy Kongroo' : ''].join(' ').trim();
+      guideReading(false);
+      live.textContent = [state.textContent, target + '%', special ? 'El Psy Kongroo' : '', guide.hidden ? '' : message.textContent].filter(Boolean).join(' ');
       meter.dataset.phase = special ? 'gate' : 'stable';
       retry.removeAttribute('aria-disabled');
     }
@@ -202,10 +240,18 @@
     meter.dataset.phase = 'ready';
     const lang = document.documentElement.lang.toLowerCase().split('-')[0];
     labels = words[lang] || words.zh;
+    tips = hints[lang] || hints.zh;
     meter.querySelector('#wl-title').textContent = labels[0];
     meter.querySelector('.wl-close').setAttribute('aria-label', labels[5]);
     retry.querySelector('span').textContent = labels[1];
     meter.showModal();
     shift();
   };
+
+  // Shared links should use the visitor’s saved language, just like the clock.
+  const followLink = () => {
+    if (location.hash === '#worldline') window.openWorldline();
+  };
+  document.addEventListener('DOMContentLoaded', followLink, { once: true });
+  window.addEventListener('hashchange', followLink);
 })();

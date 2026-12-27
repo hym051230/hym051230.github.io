@@ -23,12 +23,12 @@
   <link rel="stylesheet" href="./night.css?v=awake-r6">
   <link rel="stylesheet" href="./archive.css?v=awake-r6">
   <link rel="stylesheet" href="./series.css">
-  <link rel="stylesheet" href="./worldline.css">
-  <script defer src="./worldline.js"></script>
+  <link rel="stylesheet" href="./worldline.css?v=worldline-1">
+  <script defer src="./worldline.js?v=worldline-1"></script>
   <script defer src="./records.js?v=awake-r6"></script>
   <script defer src="./main.js?v=awake-r6"></script>
   <script defer src="./series.js"></script>
-  <script defer src="./archive.js?v=awake-r6"></script>
+  <script defer src="./archive.js?v=worldline-1"></script>
 </head>
 <body>
   <svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -73,6 +73,10 @@
         <button class="clock" aria-haspopup="dialog">
           <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>
           <time id="clock" aria-label="本地时间"></time>
+          <span class="wl-invite" aria-hidden="true">
+            <img src="./assets/worldline.svg" width="19" height="19" alt="">
+            <span data-en="Shift world line" data-ja="世界線を移動">切换世界线</span>
+          </span>
         </button>
         <div class="lang" role="group" aria-label="语言 / Language / 言語">
           <button lang="zh-CN" aria-label="简体中文" aria-pressed="true">中</button><span>/</span>

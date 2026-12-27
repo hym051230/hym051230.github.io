@@ -1,3 +1,4 @@
+// Still Awake? · Game sections, media controls and settings
 // Extra sections use the same language, image viewer and theme as the cover.
 (() => {
   const root = document.documentElement;
@@ -307,7 +308,7 @@
   function render() {
     lighting();
     setLabel(menu,t('导航菜单','Navigation menu','メニュー'));
-    setLabel($('.clock'),t('本地时间 · 世界线','Local time · World line','現地時刻 · 世界線'));
+    setLabel($('.clock'),t('切换世界线 · 本地时间','Shift world line · Local time','世界線を移動 · 現地時刻'));
     setLabel($('#stopFilm'),t('关闭视频','Close video','動画を閉じる'));
     renderRank();
     renderClips();

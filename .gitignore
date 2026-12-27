@@ -1,4 +1,5 @@
-# Publish only the six selected highlights. Ignore other recordings.
+# Still Awake? · Public site assets
+# Only the six approved recordings below belong in the public archive.
 *.mp4
 !/assets/clips/lair.mp4
 !/assets/clips/kafe.mp4

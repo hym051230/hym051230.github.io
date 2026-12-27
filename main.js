@@ -1,3 +1,4 @@
+// Still Awake? · Cover selection, language, image viewer and navigation
 const $ = selector => document.querySelector(selector);
 const hero = $('#home');
 const viewer = $('#viewer');

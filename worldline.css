@@ -1,3 +1,97 @@
+/* Still Awake? · Clock invitation and divergence meter */
+/* Link the home-page invitation to the clock without shifting the navigation. */
+.top .clock {position:relative;}
+.clock .wl-invite {
+  --signal: #ffbd84;
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 37px;
+  padding: 7px 13px;
+  border: 1px solid #ffa6637a;
+  border-radius: 9px;
+  background: linear-gradient(115deg,#34222af2,#171522f5);
+  box-shadow: inset 0 1px #fff1, 0 4px 18px #08051559;
+  font: 600 .84rem/1.25 var(--font);
+  letter-spacing: .055em;
+  white-space: nowrap;
+  color: var(--signal);
+}
+.clock .wl-invite:lang(en) {letter-spacing:.005em;}
+.clock .wl-invite::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  position: absolute;
+  top: -5px;
+  left: calc(50% - 5px);
+  background: #291d27;
+  border-top: 1px solid #ffa6637a;
+  border-left: 1px solid #ffa6637a;
+  transform: rotate(45deg);
+}
+.clock .wl-invite img {
+  display: block;
+  width: 19px;
+  height: 19px;
+  filter: drop-shadow(0 0 4px #ff7e3680);
+}
+.clock:is(:hover,:focus-visible) .wl-invite {
+  border-color: var(--signal);
+  color: #ffe6cb;
+  box-shadow: 0 0 16px #ff924233;
+}
+.top.scrolled .wl-invite,
+.top:has([aria-expanded=true]) .wl-invite,
+.clock[data-found]:not(:hover,:focus-visible) .wl-invite {display:none;}
+@media (prefers-reduced-motion:no-preference) {
+  .clock:not([data-found]) .wl-invite img {animation: wl-signal 1.8s ease-in-out 3;}
+  @keyframes wl-signal {
+    50% {filter:brightness(1.3) drop-shadow(0 0 7px #ff8628);}
+  }
+}
+@media (max-width: 550px) {
+  .clock .wl-invite {gap:6px;font-size:.8rem;padding:7px 11px;}
+}
+
+.wl-guide {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  padding: 14px 4px 0;
+  margin: clamp(18px, 3vw, 26px) 5px 0;
+  border-top: 1px solid #fff2;
+  color: #ffddb8;
+  font-size: clamp(.82rem, 1.65vw, .98rem);
+  line-height: 1.5;
+  letter-spacing: .02em;
+  text-align: center;
+}
+.wl-guide-steps {display:inline-flex;gap:5px;flex:none;}
+.wl-guide-steps i {
+  height: 5px;
+  width: 15px;
+  border-radius: 2px;
+  background:#615950;
+  box-shadow:inset 0 1px 2px #0006;
+}
+.wl-guide-steps .lit {
+  background:#ffb568;
+  box-shadow:0 0 7px #ff831d66;
+}
+[data-phase=gate] .wl-guide-steps .lit {background:#ffe39b;}
+@media (max-width:500px) {
+  .wl-guide {flex-direction:column; gap:8px;margin-inline:0;padding:14px 0 0;}
+}
+@media (hover:none) {
+  .clock[data-found] .wl-invite {display:none;}
+}
+
 /* The instrument has its own finish, independent of the current cover's palette. */
 dialog.wl-meter {
   --wl-pad: clamp(15px, 4.1vw, 42px);
@@ -230,10 +324,13 @@ dialog.wl-meter {
   .wl-meter .wl-caption { margin-top: 2px; }
   .wl-meter .wl-shift { margin-inline: 3px; }
 }
-@media (max-height: 480px) and (min-width: 561px) {
-  dialog.wl-meter { --wl-pad: 18px; width: min(94vw, 175svh); }
-  .wl-meter .wl-panel { padding-block: 17px 21px; }
-  .wl-meter .wl-chamber { margin-block: 12px 16px; padding-block: 4px; }
+@media (max-height: 560px) and (min-width: 440px) {
+  dialog.wl-meter { --wl-pad: 18px; width: min(94vw, clamp(440px, 300svh - 530px, 900px)); }
+  .wl-meter .wl-panel { padding-block: 12px 16px; }
+  .wl-meter .wl-actions, .wl-guide { flex-direction: row; align-items: center; }
+  .wl-meter .wl-chamber { margin-block: 10px 14px; padding-block: 4px; }
+  .wl-meter .wl-rack { max-height: max(90px, calc(94svh - 198px)); }
+  .wl-guide { margin-top: 14px; padding-top: 8px; }
   .wl-meter .wl-mark { display: none; }
   .wl-meter #wl-title { margin: 0; font-size: 1.16rem; }
 }

@@ -1,3 +1,4 @@
+// Still Awake? · Offline game records and selected highlights
 // Static records only. The site makes no requests to the apps on the PC.
 const runs = {
   normal: [
