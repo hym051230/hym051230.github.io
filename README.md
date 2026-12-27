@@ -1,0 +1,90 @@
+<p align="center">
+  <a href="https://hym051230.github.io/"><img src="assets/night.jpg" alt="往事却寻的主页，七草荠坐在夜色里的自动售货机旁" width="100%"></a>
+</p>
+
+<h1 align="center">往事却寻 · hym.H&amp;h</h1>
+
+<p align="center">排位打完了，今晚还不想睡。来自动售货机旁坐一会儿吧。</p>
+<p align="center">
+  <a href="https://hym051230.github.io/"><strong>🌙 个人网站 · Personal Website</strong></a>
+  &nbsp; · &nbsp; <a href="https://hym051230.github.io/#genshin">提瓦特相册</a>
+  &nbsp; · &nbsp; <a href="https://hym051230.github.io/#setup">我的装备</a>
+</p>
+
+<p align="center">
+  <a href="https://hym051230.github.io/#rank"><img src="docs/readme/apex.svg" alt="Apex Predator" height="30"></a>
+  <a href="https://hym051230.github.io/#rank"><img src="docs/readme/siege.svg" alt="R6 Champion" height="30"></a>
+  <a href="https://hym051230.github.io/#runner"><img src="docs/readme/runner.svg" alt="Ghostrunner" height="30"></a>
+  <a href="https://hym051230.github.io/#genshin"><img src="docs/readme/teyvat.svg" alt="Genshin Impact" height="30"></a>
+  <br>
+  <a href="https://hym051230.github.io/#anime"><img src="docs/readme/anime.svg" alt="Anime Lover" height="30"></a>
+  <a href="https://hym051230.github.io/#home"><img src="docs/readme/moon.svg" alt="Night Owl" height="30"></a>
+  <img src="docs/readme/languages.svg" alt="中文 / EN / 日本語" height="30">
+</p>
+
+## 今晚想看什么？
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#collection"><img src="docs/readme/collection.jpg" width="100%" alt="角色收藏 · 换一张首页封面"><br><strong>角色收藏 · 换一张首页封面</strong></a></td>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#runner"><img src="docs/readme/runner.jpg" width="100%" alt="幽灵行者 · 41 条关卡记录"><br><strong>幽灵行者 · 41 条关卡记录</strong></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#rank"><img src="assets/clips/lair.jpg" width="100%" alt="Apex 与 R6 · 排位相册和高光截图"><br><strong>Apex 与 R6 · 排位相册和高光截图</strong></a></td>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#anime"><img src="docs/readme/anime.jpg" width="100%" alt="动漫收藏馆 · 从第一季看到剧场版"><br><strong>动漫收藏馆 · 从第一季看到剧场版</strong></a></td>
+  </tr>
+</table>
+
+**选一张封面。** 从七草荠、牧濑红莉栖、黑崎一护和薇斯纳里选一位，整页的颜色会跟着变。点开喜欢的图，就能把它设成这次浏览的首页封面。
+
+**翻翻我的战绩。** Apex 的四张截图按赛季排列，点开就能看到当时的排名。R6 相册收了六个回合的画面。想看《幽灵行者》的成绩，可以在普通、硬核和赫尔计划之间切换。最短用时和最少死亡分开记录。
+
+**挑一部番。** 书架上放的是第一季，点开就能按年份翻到续作和剧场版。再点一张海报，可以去 Bangumi 或作品官网看看。
+
+> 夜深了，右上角的时钟好像有点不对劲。
+
+## 关于这页网站
+
+<p>
+  <img src="docs/readme/html.svg" alt="HTML" height="30">
+  <img src="docs/readme/css.svg" alt="CSS" height="30">
+  <img src="docs/readme/js.svg" alt="JavaScript" height="30">
+</p>
+
+下载项目后双击 [index.html](index.html) 就能打开。图片和字体随网页一起保存，查看外部战绩或番剧详情需要联网。右上角可以切换中文、English 和日本語。深夜模式默认按当地时间在 22:00 至次日 06:00 开启。
+
+这个版本通过 GitHub Pages 发布，R6 高光只展示静态图片。
+
+<details>
+<summary>怎么用键盘、切换相册和查看设置</summary>
+
+- 按 ← 或 → 切换角色或翻页，按 Esc 关闭大图。点「换一张」可以看同一角色的其他图片。
+- 点段位徽章打开外部战绩页。页面里的数据是当时的记录，不会实时刷新。点 Discord 用户名或原神 UID 就能复制。
+- [提瓦特相册](https://hym051230.github.io/#genshin)里有队伍、配装、命之座和 95 秒幽境危战记录。点「角色展柜」看原神资料截图。
+- [个人装备](https://hym051230.github.io/#setup)记录了我用的鼠标、键盘和游戏灵敏度。鼠标为 800 DPI，Apex 倍镜参数与游戏内的显示一致。
+
+</details>
+
+<details>
+<summary>English · 日本語</summary>
+
+Select **EN** in the top right. Choose a portrait to switch characters, or use **Next image** to see another illustration. Open a season screenshot to see my rank at the time. Choose an anime cover to explore the series.
+
+右上の「日」で日本語に切り替えられます。サムネイルでキャラクターを選び、左右のキーで画像をめくれます。シーズンの画像を開くと当時の順位が、アニメの表紙を選ぶとシリーズの一覧が見られます。
+
+</details>
+
+<details>
+<summary>图片与字体来源</summary>
+
+- Apex、原神和幽灵行者截图来自本人提供的画面。R6 截图取自本机保留的 1024 × 409 原始横幅。R6 高光图片来自我的 Medal 录屏。
+- 装备图片来自 [Gearz 个人页](https://gearz.gg/Cyrene)。番剧封面来自本机 Kazumi 收藏、Bangumi 与各作品官网。各条目的详情链接见 [series.js](series.js)。部分特别篇使用官方蓝光插图或剧照。另参考 [BLEACH 20 周年](https://bleach-anime.com/20th/)、[芙莉莲续作公告](https://frieren-anime.jp/news/5417/)及[咒术回战续作公告](https://jujutsukaisen.jp/news/20261219_01.php)。
+- 幽灵行者关卡名参考[中文关卡攻略](https://www.gamersky.com/handbook/202010/1332181_9.shtml)、[主线列表](https://gamerwalkthroughs.com/ghostrunner/)与[赫尔计划关卡列表](https://www.speedrun.com/ghostrunner_project_hel/levels)。
+- 本人提供了七草荠头像 `avatar.jpg`、动画封面 `midnight.png`、牧濑红莉栖插画 `kurisu.png` 和原神截图 `genshin-profile.png`。
+- 七草荠的两张补充图片来自《彻夜之歌》官网的[第 12 话](https://yofukashi-no-uta.com/story/12/)和[第一季新闻](https://yofukashi-no-uta.com/1st/news/archives/24)。牧濑红莉栖的补充图片来自[《命运石之门》画廊](https://steinsgate.jp/sgflash.html#gallery)。
+- 黑崎一护「无月」的两张漫画图来自 [BLEACH 屋敷](https://bleachyashiki.com/saigonogetsuga/) 和 [RENOTE](https://renote.net/articles/325220/page/3#article__item__23132406)，均为第三方转载，未核实公开转载许可。
+- 薇斯纳的图片来自 [HoYoWiki](https://wiki.hoyolab.com/pc/genshin/entry/11661?lang=zh-cn) 和 [HoYoLAB](https://www.hoyolab.com/article/47078404)。日文名参照[《原神》日文官网](https://genshin.hoyoverse.com/m/ja/news/detail/166383)和[《彻夜之歌》日文官网](https://yofukashi-no-uta.com/1st/news/archives/18)。
+- FPS 背景图来自 Steam 上的 [Apex Legends](https://store.steampowered.com/app/1172470/) 和 [Rainbow Six Siege](https://store.steampowered.com/app/359550/)。段位图标分别来自 [Apex Legends Status](https://api.mozambiquehe.re/assets/ranks/apexpredator1.png) 和 [Tracker Network](https://trackercdn.com/cdn/r6.tracker.network/ranks/3.0/medium/champion.png)。
+- 字体使用 [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) 子集，随附 [SIL Open Font License](assets/notosanssc-OFL.txt)。
+
+</details>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="30" viewBox="0 0 134 30" role="img" aria-label="Ghostrunner">
+  <rect x=".5" y=".5" width="133" height="29" rx="7" fill="#19192f" stroke="#45405e"/>
+  <path d="M3 15 15 3l2-.3-.4 2.6L6 17 M3 11l6 6 M4 16l-2 2" transform="translate(9 5)" stroke="#ffc989" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="78" y="19.5" fill="#ffc989" text-anchor="middle" font-family="DejaVu Sans,Arial,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="bold">Ghostrunner</text>
+</svg>

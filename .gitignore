@@ -1,0 +1,21 @@
+# Images only. Keep recordings and sound files out of this site.
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.opus
+*.ogg
+*.flac
+*.zip
+*.bundle
+.env*
+*.key
+*.pem
+Thumbs.db
+.DS_Store
+node_modules/

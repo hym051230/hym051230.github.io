@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="151" height="30" viewBox="0 0 151 30" role="img" aria-label="Genshin Impact">
+  <rect x=".5" y=".5" width="150" height="29" rx="7" fill="#19192f" stroke="#45405e"/>
+  <path d="M10 1l2 6 6 3-6 2-2 7-2-7-6-2 6-3z" transform="translate(9 5)" stroke="#8ce8e2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="87" y="19.5" fill="#8ce8e2" text-anchor="middle" font-family="DejaVu Sans,Arial,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="bold">Genshin Impact</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="30" viewBox="0 0 166 30" role="img" aria-label="中文 / EN / 日本語">
+  <rect x=".5" y=".5" width="165" height="29" rx="7" fill="#19192f" stroke="#45405e"/>
+  <path d="M1.5 10a8.5 8.5 0 1 1 17 0 8.5 8.5 0 1 1-17 0 M1.5 10h17 M10 2Q2 10 10 18Q18 10 10 2" transform="translate(9 5)" stroke="#b6ceff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="94" y="19.5" fill="#b6ceff" text-anchor="middle" font-family="DejaVu Sans,Arial,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="bold">中文 / EN / 日本語</text>
+</svg>

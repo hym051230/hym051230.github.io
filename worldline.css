@@ -1,0 +1,239 @@
+/* The instrument has its own finish, independent of the current cover's palette. */
+dialog.wl-meter {
+  --wl-pad: clamp(15px, 4.1vw, 42px);
+  color-scheme: dark;
+  box-sizing: border-box;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: clamp(14px, 2.1vw, 25px);
+  width: min(94vw, 900px);
+  max-width: 94vw;
+  max-height: 94vh;
+  max-height: 94svh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: #1b191c;
+  color: #f7f3ee;
+  font: 400 1rem/1.35 "Segoe UI", "PingFang SC", "Microsoft YaHei", "Yu Gothic UI", sans-serif;
+  box-shadow: 0 0 0 1px #ada29580, 0 3px 0 #151316, 0 6px 0 #070609,
+    0 27px 60px -10px #000d, 0 0 100px #fa74200c;
+}
+.wl-meter::backdrop {
+  background: radial-gradient(ellipse at 50% 48%, #26130f90, #05040bef 85%);
+  backdrop-filter: blur(12px);
+}
+.wl-meter .wl-panel {
+  position: relative;
+  padding: calc(var(--wl-pad) * .76 + 6px) var(--wl-pad) calc(var(--wl-pad) * .83 + 8px);
+  border: 1px solid #0f0e10;
+  border-radius: inherit;
+  background:
+    repeating-linear-gradient(#fff0 0 1px, #ffffff03 1px 2px, #0001 2px 3px),
+    linear-gradient(106deg, #ffffff07, #fff0 40%, #0002),
+    linear-gradient(180deg, #3d3c40, #2a292d 21%, #242328 70%, #323135 77%, #201f23);
+  box-shadow: inset 0 2px 1px #ffffff48, inset 0 -3px 3px #000a,
+    inset 0 0 0 3px #ffffff09, inset 0 0 20px #0004;
+}
+.wl-meter .wl-screws {
+  position: absolute;
+  inset: clamp(7px, 1.5vw, 14px) clamp(8px, 1.5vw, 15px) auto;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.wl-meter .wl-lower {
+  inset-block: auto clamp(9px, 1.5vw, 16px);
+}
+.wl-meter .wl-screws::before,
+.wl-meter .wl-screws::after {
+  content: "";
+  display: block;
+  width: clamp(6px, 1.3vw, 11px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(135deg, transparent 40%, #121114 44% 56%, #a9a49e 58%, transparent 63%),
+    radial-gradient(ellipse at 40% 25%, #929094, #444247 61%, #1d1c20);
+  box-shadow: 0 0 0 1px #111114, 0 1.5px 1px 1px #fff2;
+}
+.wl-meter .wl-screws::after { transform: rotate(65deg); }
+
+.wl-meter .wl-top,
+.wl-meter .wl-actions,
+.wl-meter .wl-status,
+.wl-meter .wl-mark,
+.wl-meter button { display: flex; align-items: center; }
+.wl-meter .wl-top,
+.wl-meter .wl-actions { justify-content: space-between; gap: clamp(10px, 3vw, 32px); }
+.wl-meter .wl-heading { padding-left: 4px; }
+.wl-meter #wl-title {
+  color: #f4f0e9;
+  margin: 5px 0 0;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: clamp(1.14rem, 3.2vw, 1.8rem);
+  line-height: 1.2;
+  letter-spacing: .085em;
+  text-shadow: 0 2px 2px #0008;
+}
+.wl-meter:lang(en) #wl-title { letter-spacing: .015em; }
+.wl-meter .wl-mark {
+  gap: 9px;
+  color: #ffbc80;
+  letter-spacing: .18em;
+  font: 600 .81rem/1.2 Consolas, "Courier New", monospace;
+  text-shadow: 0 1px #100e0d;
+}
+.wl-meter .wl-mark span {
+  width: 27px;
+  height: 7px;
+  transform: skewX(-28deg);
+  background: repeating-linear-gradient(90deg, currentColor 0 3px, transparent 3px 6px);
+}
+.wl-meter .wl-vents {
+  width: min(19vw, 174px);
+  height: 26px;
+  margin-left: auto;
+  background: repeating-linear-gradient(90deg, #090809 0 3px, #171519 3px 6px,
+    #ffffff24 6px 8px, #fff0 8px 12px);
+  mask-image: linear-gradient(180deg, #0000, black 10% 90%, #0000);
+}
+.wl-meter button {
+  justify-content: center;
+  font: inherit;
+  color: inherit;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  min-height: 44px;
+  touch-action: manipulation;
+  transition: filter .16s ease, transform .16s ease;
+}
+.wl-meter button:hover { filter: brightness(1.18); }
+.wl-meter button:active { transform: translateY(2px); }
+.wl-meter button:focus-visible { outline: 2px solid #fff2d4; outline-offset: 4px; }
+.wl-meter button svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.wl-meter .wl-close {
+  color: #edeae8;
+  width: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: linear-gradient(#434249, #24242a);
+  box-shadow: 0 0 0 1px #151518, 0 3px 0 1px #111114, 0 4px 2px 1px #ffffff18,
+    inset 0 1px #fff4;
+}
+.wl-meter .wl-chamber {
+  position: relative;
+  isolation: isolate;
+  margin: clamp(18px, 3vw, 30px) calc(var(--wl-pad) * -.32) clamp(22px, 3vw, 32px);
+  padding: clamp(7px, 1.4vw, 14px) clamp(3px, 1.4vw, 12px);
+  background:
+    radial-gradient(ellipse 93% 71% at 50% 62%, #351809, transparent 75%),
+    radial-gradient(#000 1px, transparent 1.6px) 0 0/5px 5px, #120f11;
+  border-radius: clamp(10px, 2vw, 16px);
+  border: 2px solid #070609;
+  box-shadow: inset 0 8px 18px #000, inset 0 -5px 16px #000,
+    0 -1px 2px 1px #0007, 0 2px 1px 1px #ffffff35;
+}
+.wl-meter .wl-chamber::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(162deg, #ffffff09, transparent 49%, #ff731009 72%, transparent);
+}
+.wl-meter .wl-rack {
+  display: block;
+  width: 100%;
+  height: auto;
+  fill: none;
+  stroke: none;
+  overflow: visible;
+}
+.wl-meter .wl-status { gap: clamp(9px, 1.7vw, 16px); padding-left: 5px; }
+.wl-meter .wl-status strong {
+  display: block;
+  font-size: clamp(.88rem, 1.75vw, 1.05rem);
+  font-weight: 550;
+  text-shadow: 0 1px #000b;
+}
+.wl-meter .wl-caption {
+  display: block;
+  margin-top: 4px;
+  font: .93rem/1.25 Consolas, "Courier New", monospace;
+  letter-spacing: .08em;
+  color: #dccfc8;
+}
+.wl-meter .wl-lamp {
+  width: 11px;
+  aspect-ratio: 1;
+  flex: none;
+  border-radius: 50%;
+  color: #ff9546;
+  background: radial-gradient(ellipse at 32% 24%, #fff7d1, currentColor 42%, #0008);
+  box-shadow: inset 0 -1px 1px #0005, 0 0 0 3px #0e0d105e, 0 0 9px currentColor;
+}
+.wl-meter[data-phase=stable] .wl-lamp { color: #8df8c8; }
+.wl-meter[data-phase=gate] .wl-lamp { color: #ffe392; }
+.wl-meter[data-phase=gate] .wl-caption { color: #ffce90; text-shadow: 0 0 12px #ff742ba8; }
+.wl-meter[data-phase=gate] .wl-chamber {
+  box-shadow: inset 0 8px 18px #000, inset 0 -5px 16px #000, 0 1px #ffc68e93, 0 0 32px #ff84282a;
+}
+.wl-meter .wl-shift {
+  gap: 10px;
+  flex-shrink: 0;
+  padding: 12px clamp(16px, 2.4vw, 27px);
+  background: linear-gradient(180deg, #ffbc7a, #ffa458 40%, #f99545);
+  color: #331d11;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 650;
+  box-shadow: inset 0 1px 1px #fff8, 0 3px 0 #a55220, 0 3px 0 3px #100f11,
+    0 6px 3px 2px #0006, 0 7px 1px 2px #e9edf821;
+}
+.wl-meter .wl-shift[aria-disabled=true] {
+  filter: saturate(.64) brightness(.82);
+  transform: translateY(2px);
+  cursor: progress;
+}
+.wl-meter .wl-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wl-meter[open] { animation: wl-start .26s ease-out both; }
+  .wl-meter[data-phase=gate] .wl-rack { animation: wl-locked .8s ease-out both; }
+  @keyframes wl-start { from { opacity: 0; transform: translateY(8px); } }
+  @keyframes wl-locked { 20% { filter: brightness(1.33); } }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wl-meter button { transition: none; }
+}
+@media (max-width: 560px) {
+  .wl-meter .wl-vents { display: none; }
+  .wl-meter .wl-actions { flex-direction: column; align-items: stretch; gap: 19px; }
+  .wl-meter .wl-status { padding-left: 8px; }
+  .wl-meter .wl-caption { margin-top: 2px; }
+  .wl-meter .wl-shift { margin-inline: 3px; }
+}
+@media (max-height: 480px) and (min-width: 561px) {
+  dialog.wl-meter { --wl-pad: 18px; width: min(94vw, 175svh); }
+  .wl-meter .wl-panel { padding-block: 17px 21px; }
+  .wl-meter .wl-chamber { margin-block: 12px 16px; padding-block: 4px; }
+  .wl-meter .wl-mark { display: none; }
+  .wl-meter #wl-title { margin: 0; font-size: 1.16rem; }
+}

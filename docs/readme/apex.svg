@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="30" viewBox="0 0 144 30" role="img" aria-label="Apex Predator">
+  <rect x=".5" y=".5" width="143" height="29" rx="7" fill="#19192f" stroke="#45405e"/>
+  <path d="M2 16 10 2l8 14-5-2-3-6-3 6z" transform="translate(9 5)" stroke="#ffadb9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="83" y="19.5" fill="#ffadb9" text-anchor="middle" font-family="DejaVu Sans,Arial,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="bold">Apex Predator</text>
+</svg>

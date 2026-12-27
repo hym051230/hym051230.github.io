@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="nazuna">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080d26">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="打排位，追番，偶尔去提瓦特吹吹风。">
+  <link rel="canonical" href="https://hym051230.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hym051230.github.io/">
+  <meta property="og:title" content="往事却寻 · hym.H&amp;h">
+  <meta property="og:description" content="打排位，追番，偶尔去提瓦特吹吹风。">
+  <meta property="og:image" content="https://hym051230.github.io/assets/night.jpg">
+  <meta property="og:image:width" content="1250">
+  <meta property="og:image:height" content="390">
+  <meta property="og:image:alt" content="七草荠与夜晚的自动售货机">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>往事却寻 · 个人主页</title>
+  <link rel="icon" type="image/jpeg" href="./assets/avatar.jpg">
+  <link rel="preload" href="./assets/notosanssc.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./night.css">
+  <link rel="stylesheet" href="./archive.css">
+  <link rel="stylesheet" href="./series.css">
+  <link rel="stylesheet" href="./worldline.css">
+  <script defer src="./worldline.js"></script>
+  <script defer src="./records.js"></script>
+  <script defer src="./main.js"></script>
+  <script defer src="./series.js"></script>
+  <script defer src="./archive.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="glint" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0c1.3 8.8 3.2 10.7 12 12-8.8 1.3-10.7 3.2-12 12C10.7 15.2 8.8 13.3 0 12 8.8 10.7 10.7 8.8 12 0Z"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14.2A9.1 9.1 0 0 1 9.8 3.1a9.1 9.1 0 1 0 11 11.1Z"/><path d="m17 2 .9 3.2L21 6l-3.1.9L17 10l-.9-3.1L13 6l3.1-.8Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M4 15V5a2 2 0 0 1 2-2h9"/></symbol>
+    <symbol id="discord" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" stroke="none" d="M5.1 4.4A19 19 0 0 1 9.4 3l.6 1.4a17 17 0 0 1 4 0l.6-1.4a19 19 0 0 1 4.3 1.4c3 4.3 4.2 8.6 3.9 13a17.6 17.6 0 0 1-5.4 2.8 13 13 0 0 1-1.1-1.9l1.9-1.1-.5-.4c-3.7 1.7-7.7 1.7-11.4 0l-.5.4 1.9 1.1a13 13 0 0 1-1.1 1.9 17.6 17.6 0 0 1-5.4-2.8c-.3-4.4.9-8.7 3.9-13ZM6.6 12.3a1.97 2.26 0 1 0 3.94 0 1.97 2.26 0 1 0-3.94 0Zm6.86 0a1.97 2.26 0 1 0 3.94 0 1.97 2.26 0 1 0-3.94 0Z"/>
+    </symbol>
+    <symbol id="chain" viewBox="0 0 24 24"><path d="m10 13.8 4-4M8 10l-2 2a4.3 4.3 0 1 0 6 6l2-2m2-2 2-2a4.3 4.3 0 1 0-6-6l-2 2"/></symbol>
+  </svg>
+
+  <header class="top">
+    <div class="nav-inner">
+      <button class="identity" aria-label="查看往事却寻的头像" data-view="avatar">
+        <img src="./assets/avatar.jpg" alt="" width="48" height="48"><span lang="zh-CN">往事却寻</span>
+      </button>
+      <nav id="navigation" aria-label="站内导航">
+        <a href="#home" aria-current="location" data-en="Home" data-ja="ホーム">首页</a>
+        <a href="#rank" aria-label="FPS Gameplay">FPS</a>
+        <a href="#runner" data-en="Ghostrunner" data-ja="ゴーストランナー">幽灵行者</a>
+        <a href="#genshin" data-en="Genshin" data-ja="原神">原神</a>
+        <a href="#collection" data-en="Favorites" data-ja="推し">角色收藏</a>
+        <a href="#anime" data-en="Anime" data-ja="アニメ">番剧</a>
+        <a href="#setup" data-en="Gear" data-ja="デバイス">装备</a>
+      </nav>
+      <div class="tools">
+        <div class="day-controls">
+          <button id="moonBtn" aria-controls="night-choice" aria-expanded="false"><svg><use href="#moon"/></svg></button>
+          <div id="night-choice" hidden>
+            <strong data-en="Midnight mode" data-ja="深夜モード">深夜模式</strong>
+            <p data-en="Automatic from 22:00 to 06:00, local time." data-ja="自動設定では現地時間の22時から翌朝6時まで。">自动模式从当地时间 22:00 开到次日 06:00。</p>
+            <div class="segmented">
+              <button data-mode="auto" data-en="Auto" data-ja="自動">自动</button>
+              <button data-mode="night" data-en="On" data-ja="オン">开启</button>
+              <button data-mode="day" data-en="Off" data-ja="オフ">关闭</button>
+            </div>
+          </div>
+        </div>
+        <button class="clock" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>
+          <time id="clock" aria-label="本地时间"></time>
+        </button>
+        <div class="lang" role="group" aria-label="语言 / Language / 言語">
+          <button lang="zh-CN" aria-label="简体中文" aria-pressed="true">中</button><span>/</span>
+          <button lang="en" aria-label="English" aria-pressed="false">EN</button><span>/</span>
+          <button lang="ja" aria-label="日本語" aria-pressed="false">日</button>
+        </div>
+        <button id="navBtn" aria-controls="navigation" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero" data-scene="nazuna" data-image="nazuna-alt2" aria-labelledby="signature">
+      <div class="backdrop" data-scene="nazuna" data-image="nazuna-alt2" aria-hidden="true">
+        <div class="art"><img src="./assets/nazuna-alt2.jpg" fetchpriority="high" alt="" class="wall"></div>
+      </div>
+      <div class="stardust" aria-hidden="true"></div>
+      <div class="intro">
+        <div class="eyebrow"><svg><use href="#glint"/></svg><span></span> hym.H&amp;h</div>
+        <h1 id="signature" lang="zh-CN" aria-label="往事却寻"><span>往</span><span>事</span><span>却</span><span>寻</span><svg class="spark" aria-hidden="true"><use href="#glint"/></svg><svg class="sparklet" aria-hidden="true"><use href="#glint"/></svg></h1>
+        <p class="tagline" data-en="Ranked games, late-night anime, and a breeze from Teyvat." data-ja="ランクマとアニメ、時々テイワットでひと休み。">打排位，追番，偶尔去提瓦特吹吹风。</p>
+        <div class="highlights" aria-label="竞技段位">
+          <a class="badge" href="#rank" data-profile="apex">
+            <img src="./assets/apex-rank.png" alt="">
+            <span><small>APEX LEGENDS</small><strong>Predator <b>#505</b></strong><em>S30 · Split 1</em></span>
+          </a>
+          <a class="badge" href="#rank" data-profile="siege">
+            <img src="./assets/r6-rank.png" alt="">
+            <span><small><i>RAINBOW SIX</i><i>R6</i> SIEGE</small><strong>Champion</strong><em>Y7 – Y11</em></span>
+          </a>
+        </div>
+        <button type="button" id="discordBtn" title="复制 Discord 用户名" aria-label="复制 Discord 用户名 hym.h">
+          <svg><use href="#discord"/></svg><strong>Discord</strong><span>hym.h</span><svg><use href="#copy"/></svg>
+        </button>
+        <span class="feedback" role="status"></span>
+      </div>
+      <div class="hero-bottom">
+        <div class="switcher">
+          <button class="cycle" type="button" id="cycle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 8.5l10 5.4 10-5.4ZM2 13l10 5.4L22 13M2 17.3 12 22l10-4.7"/></svg>
+            <span data-en="Next image" data-ja="次の画像">换一张</span><b id="position"></b>
+          </button>
+          <button class="scene-label" id="artworkBtn" title="查看完整封面">
+            <span aria-live="polite"><strong id="sceneName">七草荠</strong><small id="sceneWork">彻夜之歌</small></span>
+            <svg><use href="#expand"/></svg>
+          </button>
+          <div class="thumbs" role="group" aria-label="切换首页角色插画"></div>
+        </div>
+      </div>
+    </section>
+    <section id="rank" class="page-part" aria-labelledby="rank-title">
+      <div class="section-title">
+        <svg><use href="#glint"/></svg><h2 id="rank-title" lang="en">FPS Gameplay</h2>
+      </div>
+      <div class="player-grid">
+        <article class="game apex">
+          <h3>Apex Legends</h3>
+          <div class="player"><img src="./assets/apex-rank.png" alt=""><div><strong>Predator <b>#505</b></strong><span data-en="Season 30 · Split 1" data-ja="シーズン30 · スプリット1">S30 · Split 1</span></div></div>
+          <div id="apexShots" class="rank-photos"></div>
+          <div class="game-footer"><a data-profile="apex" href="https://apexlegendsstatus.com/profile/PC/NEEW-TYPE" target="_blank" rel="noopener noreferrer"><svg><use href="#chain"/></svg>NEEW-TYPE</a><span>Apex Legends Status</span></div>
+        </article>
+        <article class="game siege">
+          <h3>Rainbow Six Siege</h3>
+          <div class="player"><img src="./assets/r6-rank.png" alt=""><div><strong>Champion</strong><span data-en="Year 7 – Year 11" data-ja="Y7 ～ Y11">Y7 – Y11</span></div></div>
+          <div id="siegeShots" class="rank-photos"></div>
+          <div class="game-footer"><a data-profile="siege" href="https://stats.cc/siege/Cyrene.-./3b030b4c-df24-44c8-ac80-6311fb048d80" target="_blank" rel="noopener noreferrer"><svg><use href="#chain"/></svg>Cyrene.-.</a><span>Stats.CC</span></div>
+        </article>
+      </div>
+      <div class="subhead">
+        <h3 data-en="Siege highlights" data-ja="シージのハイライト">R6 高光</h3>
+        <span>MEDAL &nbsp; / &nbsp; <span data-en="STILLS" data-ja="ハイライト写真">精彩瞬间</span></span>
+      </div>
+      <div id="clips"></div>
+    </section>
+    <section id="runner" class="page-part" aria-labelledby="runner-title">
+      <div class="section-title">
+        <svg><use href="#glint"/></svg><h2 id="runner-title" data-en="Ghostrunner" data-ja="ゴーストランナー">幽灵行者</h2><small lang="en">GHOSTRUNNER</small>
+      </div>
+      <div class="runner-board">
+        <div class="runner-head">
+          <button id="run-art" aria-label="幽灵行者">
+            <img src="./assets/shots/ghostrunner.webp" loading="lazy" alt="Ghostrunner">
+            <svg><use href="#expand"/></svg>
+          </button>
+          <div class="run-headline">
+            <span class="runner-id">hym.H&amp;h &nbsp; / &nbsp; PC</span>
+            <h3 data-en="17 stages cleared" data-ja="全17ステージクリア">主线 17 关全通</h3>
+            <p data-en="Six stages cleared without a death" data-ja="ノーデスクリア 6 ステージ">其中 6 关零死亡</p>
+            <button class="record-toggle" aria-expanded="false" aria-controls="ledger">
+              <span data-en="Stage records" data-ja="ステージ別の記録">各关成绩</span><svg><use href="#expand"/></svg>
+            </button>
+          </div>
+        </div>
+        <div id="ledger" hidden>
+          <div id="modes" class="segmented">
+            <button data-run="normal" aria-pressed="true" data-en="Classic" data-ja="通常">普通</button>
+            <button data-run="hard" aria-pressed="false" data-en="Hardcore" data-ja="ハードコア">硬核</button>
+            <button data-run="hel" aria-pressed="false" data-en="Project_Hel" data-ja="Project_Hel">赫尔计划</button>
+          </div>
+          <table>
+            <thead><tr><th scope="col">#</th><th scope="col" data-en="Stage" data-ja="ステージ">关卡</th><th scope="col" data-en="Best time" data-ja="最短タイム">最短用时</th><th scope="col" data-en="Fewest deaths" data-ja="最少デス">最少死亡</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <p data-en="Best times and fewest deaths are separate records and may come from different runs." data-ja="最短タイムと最少デスは別々に記録され、同じプレイとは限りません。">最短用时和最少死亡分别统计，可能来自不同次通关。</p>
+        </div>
+        <div id="armory"></div>
+      </div>
+    </section>
+    <section id="genshin" class="page-part" aria-labelledby="teyvat-title">
+      <div class="section-title">
+        <svg><use href="#glint"/></svg><h2 id="teyvat-title" data-en="Genshin Impact" data-ja="原神">原神</h2><small lang="en">GENSHIN IMPACT</small>
+      </div>
+      <article class="traveler">
+        <div class="traveler-intro">
+          <p lang="en">TEYVAT &nbsp; / &nbsp; TRAVELER</p>
+          <h3 lang="zh-CN">往事却寻</h3>
+          <button id="uid" title="复制 UID">UID <span>185015476</span><svg><use href="#copy"/></svg></button>
+          <span class="uid-status" role="status"></span>
+          <button id="showcase"><svg><use href="#expand"/></svg><span data-en="Character showcase" data-ja="キャラ展示">角色展柜</span></button>
+        </div>
+        <dl class="stats">
+          <div><dt data-en="Adventure Rank" data-ja="冒険ランク">冒险等阶</dt><dd>60</dd></div>
+          <div><dt data-en="World Level" data-ja="世界ランク">世界等级</dt><dd>9</dd></div>
+          <div><dt data-en="Achievements" data-ja="アチーブ数">成就总数</dt><dd>1,224</dd></div>
+          <div><dt data-en="Max Friendship" data-ja="好感度MAX">满好感角色</dt><dd>52</dd></div>
+          <div><dt data-en="Spiral Abyss" data-ja="深境螺旋">深境螺旋</dt><dd>12-3 <small>36 ★</small></dd></div>
+        </dl>
+      </article>
+      <div class="subhead">
+        <h3 data-en="Teyvat album" data-ja="テイワットの記録">提瓦特相册</h3><span id="shotNumber"></span>
+      </div>
+      <div class="genshin-album">
+        <button id="shotStage"><img loading="lazy" src="./assets/shots/vesna-r5.webp" alt=""><svg><use href="#expand"/></svg></button>
+        <div class="shotRight">
+          <div aria-live="polite"><h4 id="shotTitle"></h4><p id="shotNote"></p></div>
+          <div id="shotStrip"></div>
+        </div>
+      </div>
+    </section>
+    <section id="collection" class="page-part" aria-labelledby="album-title">
+      <div class="section-title">
+        <svg><use href="#glint"/></svg><h2 id="album-title" data-en="Favorite characters" data-ja="推しキャラ">角色收藏</h2><small lang="en">FAVORITES</small>
+      </div>
+      <div id="portraits"></div>
+    </section>
+    <section id="anime" class="page-part" aria-labelledby="anime-title">
+      <div class="section-title">
+        <svg><use href="#glint"/></svg><h2 id="anime-title" data-en="Anime shelf" data-ja="アニメコレクション">动漫收藏馆</h2><small lang="en">KAZUMI</small>
+      </div>
+      <div class="shelf-tools">
+        <p id="shelfCount"></p>
+        <div class="segmented">
+          <button data-sort="picks" aria-pressed="true" data-en="My picks" data-ja="おすすめ">精选</button>
+          <button data-sort="year" aria-pressed="false" data-en="Newest first" data-ja="新しい順">按年份</button>
+        </div>
+      </div>
+      <div id="shelf"></div>
+      <button id="expandShelf" aria-controls="shelf" aria-expanded="false"></button>
+    </section>
+    <section id="setup" class="page-part" aria-labelledby="gear-title">
+      <div class="section-title">
+        <svg><use href="#glint"/></svg><h2 id="gear-title" data-en="My setup" data-ja="使用デバイス">个人装备</h2><small lang="en">SETUP</small>
+        <a class="gear-link" href="https://gearz.gg/Cyrene" target="_blank" rel="noopener noreferrer"><svg><use href="#chain"/></svg>Gearz</a>
+      </div>
+      <div id="peripherals"></div>
+      <div class="subhead">
+        <h3 data-en="Mouse sensitivity" data-ja="マウス感度">鼠标灵敏度</h3><span>800 DPI</span>
+      </div>
+      <div class="sense-grid">
+        <article class="sense-card">
+          <h4>Apex Legends <small>EA</small></h4>
+          <dl><div><dt data-en="Sensitivity" data-ja="感度">灵敏度</dt><dd>1.35</dd></div><div><dt>DPI</dt><dd>800</dd></div></dl>
+          <details open>
+            <summary data-en="Custom ADS controls" data-ja="詳細な ADS 設定">自定义 ADS 控制</summary>
+            <div class="optic-setting">
+              <span data-en="Per-optic ADS sensitivity" data-ja="スコープ別の ADS 感度">每个光学变焦等级的 ADS 灵敏度</span>
+              <strong data-en="On" data-ja="オン">开启</strong>
+            </div>
+            <div id="apexAds"></div>
+          </details>
+        </article>
+        <article class="sense-card">
+          <h4>Rainbow Six Siege <small>STEAM</small></h4>
+          <dl><div><dt data-en="Horizontal / Vertical" data-ja="水平 / 垂直">水平 / 垂直</dt><dd>39 / 39</dd></div><div><dt data-en="Multiplier" data-ja="感度倍率">倍率系数</dt><dd>0.002277</dd></div></dl>
+          <details open><summary data-en="Per-optic ADS" data-ja="スコープ別の感度">分倍镜开镜灵敏度</summary><div id="siegeAds"></div></details>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div lang="zh-CN"><svg><use href="#moon"/></svg> 往事却寻</div>
+    <a href="#home" data-en="Back to top" data-ja="トップへ戻る">回到顶部</a>
+  </footer>
+  <dialog id="viewer" aria-labelledby="fullTitle">
+    <div class="lightbox">
+      <button class="close" aria-label="关闭大图" autofocus><svg><use href="#x"/></svg></button>
+      <img alt="" id="fullArt">
+      <div class="caption"><div><strong id="fullTitle"></strong><span id="fullWork"></span></div>
+        <div class="dialog-controls">
+          <a id="openShot" href="./assets/genshin-profile.png" target="_blank" rel="noopener noreferrer" data-en="Full resolution" data-ja="原寸で見る" hidden>查看原图</a>
+          <button class="cycle" type="button" id="cycleFull"><span data-en="Next image" data-ja="次の画像">换一张</span><b></b></button>
+          <button id="setScene" data-en="Use as cover" data-ja="表紙に設定">设为首页封面</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="seriesViewer" aria-labelledby="seriesTitle" aria-describedby="seriesTotal">
+    <section class="library">
+      <header class="library-head">
+        <div aria-live="polite">
+          <small id="seriesTotal"></small>
+          <h2 id="seriesTitle"></h2>
+        </div>
+        <button id="closeSeries" autofocus><svg aria-hidden="true"><use href="#x"/></svg></button>
+      </header>
+      <div id="seriesList" tabindex="0"></div>
+      <footer class="library-foot">
+        <button id="backSeries"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span data-en="Previous series" data-ja="前のシリーズ">上一系列</span></button>
+        <span id="seriesPosition"></span>
+        <button id="forwardSeries"><span data-en="Next series" data-ja="次のシリーズ">下一系列</span><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </footer>
+    </section>
+  </dialog>
+</body>
+</html>

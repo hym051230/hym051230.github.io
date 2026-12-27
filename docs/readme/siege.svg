@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="141" height="30" viewBox="0 0 141 30" role="img" aria-label="R6 Champion">
+  <rect x=".5" y=".5" width="140" height="29" rx="7" fill="#19192f" stroke="#45405e"/>
+  <path d="M3 4l7-2 7 2v6q0 5-7 8-7-3-7-8z M6 8l4 4 4-4" transform="translate(9 5)" stroke="#e2c2ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="82" y="19.5" fill="#e2c2ff" text-anchor="middle" font-family="DejaVu Sans,Arial,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="bold">R6 Champion</text>
+</svg>
