@@ -1,0 +1,88 @@
+<p align="center"><a href="../../README.md">简体中文</a> &nbsp;·&nbsp; <strong>English</strong></p>
+
+<p align="center">
+  <a href="https://hym051230.github.io/"><img src="../../assets/night.jpg" alt="Still Awake? · Nazuna Nanakusa by a vending machine at night" width="100%"></a>
+</p>
+
+<h1 align="center">Still Awake? · hym.H&amp;h</h1>
+
+<p align="center">I’m done with ranked for the night, but I’m still wide awake. Grab a drink and join me by the vending machine.</p>
+<p align="center">
+  <a href="https://hym051230.github.io/"><strong>🌙 Visit my website</strong></a>
+  &nbsp; · &nbsp; <a href="https://hym051230.github.io/#genshin">Teyvat album</a>
+  &nbsp; · &nbsp; <a href="https://hym051230.github.io/#setup">My gear</a>
+</p>
+
+<p align="center">
+  <a href="https://hym051230.github.io/#rank"><img src="apex.svg" alt="Apex Predator" height="30"></a>
+  <a href="https://hym051230.github.io/#rank"><img src="siege.svg" alt="R6 Champion" height="30"></a>
+  <a href="https://hym051230.github.io/#runner"><img src="runner.svg" alt="Ghostrunner" height="30"></a>
+  <a href="https://hym051230.github.io/#genshin"><img src="teyvat.svg" alt="Genshin Impact" height="30"></a>
+  <br>
+  <a href="https://hym051230.github.io/#anime"><img src="anime.svg" alt="Anime Lover" height="30"></a>
+  <a href="https://hym051230.github.io/#home"><img src="moon.svg" alt="Night Owl" height="30"></a>
+  <a href="https://hym051230.github.io/#worldline"><img src="worldline.svg" alt="Open the world line meter" height="30"></a>
+  <img src="languages.svg" alt="Chinese, English and Japanese" height="30">
+</p>
+
+On the [homepage](https://hym051230.github.io/), choose **EN** in the top right to switch to English.
+
+## What are you in the mood for?
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#collection"><img src="collection.jpg" width="100%" alt="The four character portraits"><br><strong>Pick a cover</strong></a></td>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#runner"><img src="runner.jpg" width="100%" alt="Ghostrunner level times and death counts"><br><strong>Ghostrunner · 41 level records</strong></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#r6-highlights"><img src="clips.jpg" width="100%" alt="Apex ranked screenshots and Rainbow Six Siege highlights"><br><strong>Apex ranks &amp; six R6 clips</strong></a></td>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#anime"><img src="anime.jpg" width="100%" alt="First-season posters on my anime shelf"><br><strong>Anime · From season one to the movies</strong></a></td>
+  </tr>
+</table>
+
+**Make the cover yours.** Pick Nazuna Nanakusa, Kurisu Makise, Ichigo Kurosaki or Vesna to change the colors across the site. Open a portrait, browse with **Next image**, then choose **Use as cover** to keep that illustration on the homepage for this visit.
+
+**See how my games went.** Open any of the four [Apex screenshots](https://hym051230.github.io/#rank) to see my rank that day. I saved [six Rainbow Six Siege highlights](https://hym051230.github.io/#r6-highlights) in Medal, complete with game audio, team comms and my mic. Clips only load when you play them. Choose **Next clip** to keep watching or close the player to stop.
+
+**Compare my Ghostrunner runs.** Open [Ghostrunner](https://hym051230.github.io/#runner), select **Stage records**, then switch between **Classic**, **Hardcore** and **Project_Hel**. My fastest run isn’t always my cleanest, so I keep separate records for **Best time** and **Fewest deaths**.
+
+**Find a show.** On my [anime shelf](https://hym051230.github.io/#anime), select **Show all 12 series** to browse the collection. Each first-season cover opens a timeline of sequels, specials and films. Select a poster to visit Bangumi or the show’s official site.
+
+> **Still awake?** Try the clock in the top right, or [open the world line meter](https://hym051230.github.io/#worldline). Wait for the digits to settle, then choose **Shift world line**. The lights below the tubes will guide you from there.
+
+## About the site
+
+<p>
+  <img src="html.svg" alt="HTML" height="30">
+  <img src="css.svg" alt="CSS" height="30">
+  <img src="js.svg" alt="JavaScript" height="30">
+</p>
+
+The site runs on plain HTML, CSS and JavaScript. To view it locally, download and unzip the repository, then open [index.html](../../index.html) in a browser. The images, fonts and clips are included. External stat trackers and anime pages need an internet connection.
+
+The site supports Chinese, English and Japanese. By default, **Midnight mode** turns on at 10 pm and off at 6 am in your local time zone. Use the moon icon to change it.
+
+<details>
+<summary>Keyboard shortcuts, albums and settings</summary>
+
+- Use <kbd>←</kbd> and <kbd>→</kbd> to switch characters on the homepage or flip through images in the viewer. Press <kbd>Esc</kbd> to close the viewer.
+- Select a rank badge to open a stat tracker. The numbers on my site show my stats at the time of each screenshot. Select my Discord username or Genshin UID to copy it.
+- My [Teyvat album](https://hym051230.github.io/#genshin) has team lineups, builds, constellations and a 95-second Stygian Onslaught clear. Choose **Character showcase** to see my Genshin profile.
+- [My gear](https://hym051230.github.io/#setup) lists my mouse, keyboard and sensitivity settings. I play at **800 DPI**. The Apex per-optic values match the in-game display.
+
+</details>
+
+<details>
+<summary>Images, recordings and fonts</summary>
+
+- The Apex, Genshin Impact and Ghostrunner screenshots are mine. The R6 rank image comes from my original 1024 × 409 banner. I recorded the six R6 clips with Medal.
+- Gear photos come from [my Gearz profile](https://gearz.gg/Cyrene). Anime covers come from my Kazumi library, Bangumi and official series sites. Some specials use Blu-ray art or stills. See [series.js](../../series.js) for individual links, plus the [BLEACH 20th anniversary site](https://bleach-anime.com/20th/), [Frieren announcement](https://frieren-anime.jp/news/5417/) and [Jujutsu Kaisen announcement](https://jujutsukaisen.jp/news/20261219_01.php).
+- Ghostrunner level names follow this [Chinese walkthrough](https://www.gamersky.com/handbook/202010/1332181_9.shtml), the [main campaign guide](https://gamerwalkthroughs.com/ghostrunner/) and the [Project_Hel level list](https://www.speedrun.com/ghostrunner_project_hel/levels).
+- I supplied the Nazuna avatar (`avatar.jpg`), anime cover (`midnight.png`), Kurisu illustration (`kurisu.png`) and Genshin profile screenshot (`genshin-profile.png`).
+- Additional Nazuna images come from the official *Call of the Night* pages for [episode 12](https://yofukashi-no-uta.com/story/12/) and [season one](https://yofukashi-no-uta.com/1st/news/archives/24). The other Kurisu image comes from the [Steins;Gate gallery](https://steinsgate.jp/sgflash.html#gallery).
+- The two manga images of Ichigo using Mugetsu are reposts from [BLEACH 屋敷](https://bleachyashiki.com/saigonogetsuga/) and [RENOTE](https://renote.net/articles/325220/page/3#article__item__23132406). I haven’t verified permission to republish them.
+- Vesna images come from [HoYoWiki](https://wiki.hoyolab.com/pc/genshin/entry/11661?lang=zh-cn) and [HoYoLAB](https://www.hoyolab.com/article/47078404). Japanese names follow the official sites for [Genshin Impact](https://genshin.hoyoverse.com/m/ja/news/detail/166383) and [Call of the Night](https://yofukashi-no-uta.com/1st/news/archives/18).
+- FPS backgrounds come from the Steam pages for [Apex Legends](https://store.steampowered.com/app/1172470/) and [Rainbow Six Siege](https://store.steampowered.com/app/359550/). Rank icons come from [Apex Legends Status](https://api.mozambiquehe.re/assets/ranks/apexpredator1.png) and [Tracker Network](https://trackercdn.com/cdn/r6.tracker.network/ranks/3.0/medium/champion.png).
+- The homepage title uses a subset of [Outfit Black](https://fonts.google.com/specimen/Outfit) ([license](../../assets/outfit-OFL.txt)). Chinese headings use a subset of [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) ([license](../../assets/notosanssc-OFL.txt)).
+
+</details>

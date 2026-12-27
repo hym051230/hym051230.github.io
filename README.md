@@ -1,3 +1,5 @@
+<p align="center"><strong>简体中文</strong> &nbsp;·&nbsp; <a href="docs/readme/README.en.md">English</a></p>
+
 <p align="center">
   <a href="https://hym051230.github.io/"><img src="assets/night.jpg" alt="Still Awake? · 七草荠坐在夜色里的自动售货机旁" width="100%"></a>
 </p>
@@ -67,9 +69,7 @@ R6 高光保留了游戏声、队内语音和我的麦克风录音。点开才�
 </details>
 
 <details>
-<summary>English · 日本語</summary>
-
-Select **EN** in the top right. Choose a portrait to switch characters, or use **Next image** to see another illustration. Open a season screenshot to see my rank at the time. Choose an anime cover to explore the series.
+<summary>日本語</summary>
 
 右上の「日」で日本語に切り替えられます。サムネイルでキャラクターを選び、左右のキーで画像をめくれます。シーズンの画像を開くと当時の順位が、アニメの表紙を選ぶとシリーズの一覧が見られます。
 
