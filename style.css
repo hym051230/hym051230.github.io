@@ -3,6 +3,12 @@
   src: url('./assets/notosanssc.woff2') format('woff2');
   font-display: swap;
 }
+@font-face {
+  font-family: 'Outfit';
+  font-weight: 900;
+  src: url('./assets/outfit-awake.woff2') format('woff2');
+  font-display: swap;
+}
 :root {
   --sky: #090d22;
   --lavender: #c3baff;
@@ -60,7 +66,6 @@ nav a[aria-current]::after { content: ""; position: absolute; bottom: 3px; width
 .eyebrow { color: #d5caff; font:600 .8rem/1.2 "Segoe UI",Arial,sans-serif; letter-spacing: .32em; gap: 13px; }
 .eyebrow svg { width:22px; height:22px; }
 .eyebrow span { width:42px; height:1px; background: #d5caffb8; margin-left:-12px; }
-h1 { font-family: "Night Title","STKaiti","KaiTi",serif; font-weight:400; font-size: clamp(6.3rem,9.4vw,11.4rem); letter-spacing:.015em; line-height:1.14; margin:clamp(13px,2.1vh,28px) 0 0 -.045em; white-space:nowrap; color:#fff; text-shadow: 0 3px 30px #7a86ef35; }
 .tagline { margin: 13px 0 0 4px; font-size: clamp(1rem,1.36vw,1.32rem); font-weight:400; letter-spacing:.115em; line-height:1.8; color:#f1efff; text-shadow:0 2px 6px #060a28aa; }
 .highlights { margin-top: clamp(28px,5vh,62px); }
 .badge { gap: 14px; min-height: 70px; }
@@ -158,7 +163,6 @@ dialog::backdrop {background:rgb(3 5 17 / .91);backdrop-filter:blur(8px);}
 }
 @media(max-width:1100px){
   :root {--page:89%;}
-  h1 {font-size:9.8vw;}
   .art img {object-position:61% 36%;}
   .badge img {width:56px;}
   .badge {gap:9px;}
@@ -205,7 +209,6 @@ dialog::backdrop {background:rgb(3 5 17 / .91);backdrop-filter:blur(8px);}
   .eyebrow {font-size:.7rem;gap:10px; letter-spacing:.27em;}
   .eyebrow span {width:24px;margin-left:-8px;}
   .eyebrow svg {width:17px;height:17px;}
-  h1 {font-size:clamp(3.9rem,min(18vw,9.8svh),7.2rem);margin-top:10px;line-height:1.05;}
   .tagline {font-size:clamp(.93rem,3.7vw,1.2rem);letter-spacing:.045em;margin:10px 0 0;}
   .highlights {margin-top:clamp(20px,3.35svh,38px);}
   .badge {min-height:0;gap:8px;}
@@ -279,15 +282,23 @@ dialog::backdrop {background:rgb(3 5 17 / .91);backdrop-filter:blur(8px);}
 .eyebrow {color:#f9d1e9;letter-spacing:.35em;font-family:Consolas,monospace;font-size:.94rem;}
 .eyebrow span {background:linear-gradient(90deg,#f6b5df,#fbb3ff69);}
 .eyebrow svg {color:#ffb5e5;}
-h1 {display:flex; position:relative; line-height:1.08; margin:clamp(20px,3.7vh,50px) 0 clamp(22px,4.2vh,55px) -.02em; isolation:isolate; transform:skew(-9deg) rotate(-3deg); transform-origin:bottom left; letter-spacing:-.055em; font-size:clamp(84px,9vw,168px);}
-h1 span {display:block; -webkit-text-stroke:.007em currentColor; text-shadow:.015em .035em #5d4b99,.026em .05em #3a3167,0 0 .15em #9361df56;}
-h1 span:nth-child(2) {font-size:.9em;align-self:flex-end;margin-left:.015em;}
-h1 span:nth-child(3) {color:#ffbde2; margin-left:.035em; font-size:.93em;}
-h1 span:nth-child(4) {color:#ffbde2; transform:translateY(.065em);}
+h1 {
+  position:relative;
+  isolation:isolate;
+  font:900 clamp(3.2rem,6.55vw,8.05rem)/1 "Outfit", "Segoe UI Black", "Arial Black", sans-serif;
+  white-space:nowrap;
+  letter-spacing:-.029em;
+  word-spacing:.066em;
+  margin:clamp(22px,4vh,54px) 0 clamp(26px,4.5vh,58px) -.035em;
+  transform:skew(-10deg) rotate(-3deg);
+  transform-origin:bottom left;
+  color:white;
+}
+h1 .greeting {color:var(--accent,#ffbde2);}
 h1::before {content:""; position:absolute; z-index:-1; left:1%;width:100%; height:.055em; bottom:-.064em; transform:rotate(-.9deg); background:linear-gradient(90deg, #97ecff, #dba8fb 69%, transparent);clip-path:polygon(0 0,100% 0,98% 35%,49% 50%,45% 99%,14% 100%,15% 55%,0 55%);}
 h1::after {content:"";position:absolute;bottom:-.11em;left:-.04em;width:.45em;height:.035em; background:repeating-linear-gradient(-60deg,#b6edfd 0 .08em,transparent .08em .12em);}
-.spark,.sparklet {position:absolute; color:#ffd5ed; right:-.29em; top:0; width:.37em;height:.37em;transform:skew(8deg); filter:drop-shadow(0 0 12px #ff7bbb);}
-.sparklet {top:-.105em;right:.01em;width:.175em;height:.175em;color:#d2f4ff;}
+.spark,.sparklet {position:absolute; color:#ffd5ed; right:-.39em; top:-.068em; width:.37em;height:.37em;transform:skew(8deg); filter:drop-shadow(0 0 12px #ff7bbb);}
+.sparklet {top:-.162em;right:-.062em;width:.175em;height:.175em;color:#d2f4ff;}
 #discordBtn {background:#171431be; border-color:#e2b3ed91; border-radius:7px;}
 #discordBtn svg:first-child {color:#ffbde3;}
 nav a[aria-current]::after {background:#ffc0ec;}
@@ -363,7 +374,7 @@ nav a[aria-current]::after {background:#ffc0ec;}
  .backdrop[data-image=vesna] .art .wall {object-position:50% 30%;}
  .backdrop[data-image] .art::after {background:linear-gradient(0deg,#080e26 0%,#080e26dd 12%,#080e2659 35%,transparent 60%,#04081c2e 88%,#07091d78);}
  .eyebrow {font-size:.74rem;}
- h1 {font-size:clamp(3.8rem,min(17.4vw,9svh),6.5rem);margin-top:17px;margin-bottom:19px;}
+ h1 {font-size:min(14.35vw,8.25svh,6.25rem);margin-top:17px;margin-bottom:19px;}
  .tagline {max-width:100%; font-size:.955rem;}
  :lang(en) .tagline {max-width:340px; text-wrap:pretty;}
  .hero-bottom {margin:clamp(24px,3.6svh,44px) auto max(22px,3.5svh);}

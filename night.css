@@ -65,7 +65,6 @@ body::after {z-index:-1;}
 #discordBtn svg:first-child,.cycle:hover,.scene-label:hover,.lang button[aria-pressed=true],.lang button:hover,
 #moonBtn[aria-expanded=true],#moonBtn:hover,.clock:hover,#navBtn:hover,footer svg {color:var(--accent);}
 .eyebrow span,nav a[aria-current]::after {background:var(--accent);}
-h1 span:nth-child(3),h1 span:nth-child(4) {color:var(--accent);}
 h1 span {text-shadow:.015em .035em var(--shadow),.026em .05em #060320,0 0 .14em color-mix(in srgb,var(--glow) 33%,transparent);}
 h1::before {background:linear-gradient(90deg,var(--edge),var(--accent) 68%,transparent);}
 h1::after {background:repeating-linear-gradient(-60deg,var(--edge) 0 .08em,transparent .08em .12em);}

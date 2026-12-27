@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://hym051230.github.io/"><img src="assets/night.jpg" alt="往事却寻的主页，七草荠坐在夜色里的自动售货机旁" width="100%"></a>
+  <a href="https://hym051230.github.io/"><img src="assets/night.jpg" alt="Still Awake? · 七草荠坐在夜色里的自动售货机旁" width="100%"></a>
 </p>
 
 <h1 align="center">往事却寻 · hym.H&amp;h</h1>
@@ -85,6 +85,7 @@ Select **EN** in the top right. Choose a portrait to switch characters, or use *
 - 黑崎一护「无月」的两张漫画图来自 [BLEACH 屋敷](https://bleachyashiki.com/saigonogetsuga/) 和 [RENOTE](https://renote.net/articles/325220/page/3#article__item__23132406)，均为第三方转载，未核实公开转载许可。
 - 薇斯纳的图片来自 [HoYoWiki](https://wiki.hoyolab.com/pc/genshin/entry/11661?lang=zh-cn) 和 [HoYoLAB](https://www.hoyolab.com/article/47078404)。日文名参照[《原神》日文官网](https://genshin.hoyoverse.com/m/ja/news/detail/166383)和[《彻夜之歌》日文官网](https://yofukashi-no-uta.com/1st/news/archives/18)。
 - FPS 背景图来自 Steam 上的 [Apex Legends](https://store.steampowered.com/app/1172470/) 和 [Rainbow Six Siege](https://store.steampowered.com/app/359550/)。段位图标分别来自 [Apex Legends Status](https://api.mozambiquehe.re/assets/ranks/apexpredator1.png) 和 [Tracker Network](https://trackercdn.com/cdn/r6.tracker.network/ranks/3.0/medium/champion.png)。
-- 字体使用 [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) 子集，随附 [SIL Open Font License](assets/notosanssc-OFL.txt)。
+- 首页标题使用 [Outfit Black](https://fonts.google.com/specimen/Outfit) 子集，随附 [SIL Open Font License](assets/outfit-OFL.txt)。
+- 中文标题使用 [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) 子集，随附 [SIL Open Font License](assets/notosanssc-OFL.txt)。
 
 </details>
