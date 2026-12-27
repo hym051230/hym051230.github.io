@@ -29,7 +29,7 @@
 }
 html, body, .hero, .top.scrolled, .sense-card, .runner-board, #discordBtn,
 h1 span,.section-title svg,.eyebrow,.eyebrow svg,.spark,.sparklet,.game-footer svg,
-#discordBtn svg,.thumb,.cycle b,.lang button,nav a,.subhead span, footer, #expandShelf {
+#discordBtn svg,.thumb,.cycle b,.film-bar,.lang button,nav a,.subhead span, footer, #expandShelf {
   transition:color var(--color-time),background-color var(--color-time),border-color var(--color-time),text-shadow var(--color-time),box-shadow var(--color-time),opacity .36s;
 }
 body {background:var(--sky);isolation:isolate;}

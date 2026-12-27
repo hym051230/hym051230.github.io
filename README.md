@@ -2,7 +2,7 @@
   <a href="https://hym051230.github.io/"><img src="assets/night.jpg" alt="Still Awake? · 七草荠坐在夜色里的自动售货机旁" width="100%"></a>
 </p>
 
-<h1 align="center">往事却寻 · hym.H&amp;h</h1>
+<h1 align="center">Still Awake? · hym.H&amp;h</h1>
 
 <p align="center">排位打完了，今晚还不想睡。来自动售货机旁坐一会儿吧。</p>
 <p align="center">
@@ -30,14 +30,14 @@
     <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#runner"><img src="docs/readme/runner.jpg" width="100%" alt="幽灵行者 · 41 条关卡记录"><br><strong>幽灵行者 · 41 条关卡记录</strong></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#rank"><img src="assets/clips/lair.jpg" width="100%" alt="Apex 与 R6 · 排位相册和高光截图"><br><strong>Apex 与 R6 · 排位相册和高光截图</strong></a></td>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#r6-highlights"><img src="docs/readme/clips.jpg" width="100%" alt="Apex 与 R6 · 排位相册和六段高光"><br><strong>Apex 与 R6 · 排位相册和六段高光</strong></a></td>
     <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#anime"><img src="docs/readme/anime.jpg" width="100%" alt="动漫收藏馆 · 从第一季看到剧场版"><br><strong>动漫收藏馆 · 从第一季看到剧场版</strong></a></td>
   </tr>
 </table>
 
 **选一张封面。** 从七草荠、牧濑红莉栖、黑崎一护和薇斯纳里选一位，整页的颜色会跟着变。点开喜欢的图，就能把它设成这次浏览的首页封面。
 
-**翻翻我的战绩。** Apex 的四张截图按赛季排列，点开就能看到当时的排名。R6 相册收了六个回合的画面。想看《幽灵行者》的成绩，可以在普通、硬核和赫尔计划之间切换。最短用时和最少死亡分开记录。
+**翻翻我的战绩。** Apex 的四张截图按赛季排列，点开就能看到当时的排名。再往下是我收在 Medal 里的[六段 R6 高光](https://hym051230.github.io/#r6-highlights)。想看《幽灵行者》的成绩，可以在普通、硬核和赫尔计划之间切换。最短用时和最少死亡分开记录。
 
 **挑一部番。** 书架上放的是第一季，点开就能按年份翻到续作和剧场版。再点一张海报，可以去 Bangumi 或作品官网看看。
 
@@ -53,7 +53,7 @@
 
 下载项目后双击 [index.html](index.html) 就能打开。图片和字体随网页一起保存，查看外部战绩或番剧详情需要联网。右上角可以切换中文、English 和日本語。深夜模式默认按当地时间在 22:00 至次日 06:00 开启。
 
-这个版本通过 GitHub Pages 发布，R6 高光只展示静态图片。
+R6 高光保留了游戏声、队内语音和我的麦克风录音。点开才加载，关闭播放器就会停止播放。
 
 <details>
 <summary>怎么用键盘、切换相册和查看设置</summary>
@@ -77,7 +77,7 @@ Select **EN** in the top right. Choose a portrait to switch characters, or use *
 <details>
 <summary>图片与字体来源</summary>
 
-- Apex、原神和幽灵行者截图来自本人提供的画面。R6 截图取自本机保留的 1024 × 409 原始横幅。R6 高光图片来自我的 Medal 录屏。
+- Apex、原神和幽灵行者截图来自本人提供的画面。R6 截图取自本机保留的 1024 × 409 原始横幅。六段 R6 高光来自我的 Medal 录屏。
 - 装备图片来自 [Gearz 个人页](https://gearz.gg/Cyrene)。番剧封面来自本机 Kazumi 收藏、Bangumi 与各作品官网。各条目的详情链接见 [series.js](series.js)。部分特别篇使用官方蓝光插图或剧照。另参考 [BLEACH 20 周年](https://bleach-anime.com/20th/)、[芙莉莲续作公告](https://frieren-anime.jp/news/5417/)及[咒术回战续作公告](https://jujutsukaisen.jp/news/20261219_01.php)。
 - 幽灵行者关卡名参考[中文关卡攻略](https://www.gamersky.com/handbook/202010/1332181_9.shtml)、[主线列表](https://gamerwalkthroughs.com/ghostrunner/)与[赫尔计划关卡列表](https://www.speedrun.com/ghostrunner_project_hel/levels)。
 - 本人提供了七草荠头像 `avatar.jpg`、动画封面 `midnight.png`、牧濑红莉栖插画 `kurisu.png` 和原神截图 `genshin-profile.png`。

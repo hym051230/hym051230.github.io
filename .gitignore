@@ -1,5 +1,11 @@
-# Images only. Keep recordings and sound files out of this site.
+# Publish only the six selected highlights. Ignore other recordings.
 *.mp4
+!/assets/clips/lair.mp4
+!/assets/clips/kafe.mp4
+!/assets/clips/fortress.mp4
+!/assets/clips/coastline.mp4
+!/assets/clips/villa.mp4
+!/assets/clips/chalet.mp4
 *.mov
 *.mkv
 *.webm

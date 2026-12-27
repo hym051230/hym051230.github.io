@@ -93,22 +93,35 @@
     rankPhotos('#siegeShots',siege,['Y9S3 · #5488'],siege.labels[0][lang][1]);
   }
 
-  // Only the six still images are part of this gallery.
-  const siegePhotos = {
-    id:'siege', images:clips.map(clip=>'clips/'+clip.poster),
-    labels:clips.map(clip=>{
-      const label = [clip.operator+' · '+clip.map,clip.tag+' · 0:'+pad(Math.round(clip.duration))];
-      return {zh:label,en:label,ja:label};
-    })
-  };
+  const cinema = $('#cinema'), video = $('#player');
+  let activeFilm = 0;
+  function playFilm(i) {
+    activeFilm = i;
+    const clip = clips[i];
+    const name = clip.operator + ' · ' + clip.map;
+    $('#filmName').textContent = name;
+    video.poster = path('clips/'+clip.poster);
+    video.src = path('clips/'+clip.video);
+    video.setAttribute('aria-label',name);
+    if (!cinema.open) cinema.showModal();
+    video.play().catch(() => {}); // Native controls stay available if playback is blocked.
+  }
+  $('#stopFilm').onclick = () => cinema.close();
+  $('#nextFilm').onclick = () => playFilm((activeFilm+1)%clips.length);
+  cinema.addEventListener('click',e => { if (e.target === cinema) cinema.close(); });
+  cinema.addEventListener('close', () => {
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+  });
   function renderClips() {
     $('#clips').innerHTML = clips.map(clip =>
       '<button aria-haspopup="dialog"><span class="frame"><img loading="lazy" src="'+path('clips/'+clip.poster)+'" alt="">'+
-      '<span class="photo-icon">'+expand+'</span>'+
+      '<span class="play-icon"><svg viewBox="0 0 24 24"><path d="M7 4L20 12L7 20Z" fill="currentColor" stroke="none"/></svg></span>'+
       '<small>'+clip.tag+'</small><time>0:'+pad(Math.round(clip.duration))+'</time></span>'+
       '<span class="film-map">'+clip.operator+' · '+clip.map+'</span></button>'
     ).join('');
-    all('#clips button').forEach((b,i) => b.onclick = () => openArt(siegePhotos,i));
+    all('#clips button').forEach((b,i) => b.onclick = () => playFilm(i));
   }
 
   const equipment = album('runner',[
@@ -295,6 +308,7 @@
     lighting();
     setLabel(menu,t('导航菜单','Navigation menu','メニュー'));
     setLabel($('.clock'),t('本地时间 · 世界线','Local time · World line','現地時刻 · 世界線'));
+    setLabel($('#stopFilm'),t('关闭视频','Close video','動画を閉じる'));
     renderRank();
     renderClips();
     renderRecords();

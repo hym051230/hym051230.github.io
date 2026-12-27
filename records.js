@@ -49,10 +49,10 @@ const runs = {
   ]
 };
 const clips = [
-  {"poster":"lair.jpg","duration":12.9,"date":"2026-12-04","operator":"Denari","map":"Lair","tag":"3K · 1v2"},
-  {"poster":"kafe.jpg","duration":18.55,"date":"2026-11-20","operator":"Amaru","map":"Kafe Dostoyevsky","tag":"3K · 10 SEC"},
-  {"poster":"fortress.jpg","duration":10.5,"date":"2026-11-17","operator":"Zofia","map":"Fortress","tag":"3K"},
-  {"poster":"coastline.jpg","duration":16.75,"date":"2026-11-04","operator":"Denari","map":"Coastline","tag":"3K"},
-  {"poster":"villa.jpg","duration":13.85,"date":"2026-10-28","operator":"Goyo","map":"Villa","tag":"4K"},
-  {"poster":"chalet.jpg","duration":14.05,"date":"2026-10-28","operator":"Mute","map":"Chalet","tag":"4K"}
+  {"video":"lair.mp4","poster":"lair.jpg","duration":12.9,"date":"2026-12-04","operator":"Denari","map":"Lair","tag":"3K · 1v2"},
+  {"video":"kafe.mp4","poster":"kafe.jpg","duration":18.55,"date":"2026-11-20","operator":"Amaru","map":"Kafe Dostoyevsky","tag":"3K · 10 SEC"},
+  {"video":"fortress.mp4","poster":"fortress.jpg","duration":10.5,"date":"2026-11-17","operator":"Zofia","map":"Fortress","tag":"3K"},
+  {"video":"coastline.mp4","poster":"coastline.jpg","duration":16.75,"date":"2026-11-04","operator":"Denari","map":"Coastline","tag":"3K"},
+  {"video":"villa.mp4","poster":"villa.jpg","duration":13.85,"date":"2026-10-28","operator":"Goyo","map":"Villa","tag":"4K"},
+  {"video":"chalet.mp4","poster":"chalet.jpg","duration":14.05,"date":"2026-10-28","operator":"Mute","map":"Chalet","tag":"4K"}
 ];

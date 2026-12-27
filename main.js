@@ -108,7 +108,6 @@ function setScene(scene, position=0) {
 
 function translate() {
   document.documentElement.lang = t('zh-CN','en','ja');
-  document.title = t('往事却寻 · 个人主页','hym.H&h · Player Profile','hym.H&h · プレイヤープロフィール');
   $('meta[name="description"]').content = t('往事却寻的个人主页','hym.H&h · Player Profile','hym.H&h · プレイヤープロフィール') + ' — Apex Legends S30 Split 1 Predator #505 · Rainbow Six Siege Y7–Y11 Champion · Ghostrunner · Genshin Impact';
   for (const a of document.querySelectorAll('[data-en]')) {
     a.dataset.zh ??= a.textContent;
@@ -205,7 +204,7 @@ document.addEventListener('keydown', event => {
   if (!['ArrowLeft','ArrowRight'].includes(event.key) || event.altKey || event.ctrlKey || event.metaKey) return;
   const step = event.key === 'ArrowLeft' ? -1 : 1;
   if (viewer.open) { event.preventDefault(); rotateFull(step); return; }
-  if (document.querySelector('dialog[open]') || event.target.closest('input, select, #night-choice') ||
+  if (document.querySelector('dialog[open]') || event.target.closest('video, input, select, #night-choice') ||
       hero.getBoundingClientRect().bottom < innerHeight / 2) return;
   event.preventDefault();
   setScene(cast[(cast.indexOf(current) + step + cast.length) % cast.length]);
