@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://hym051230.github.io/"><strong>🌙 Visit my website</strong></a>
   &nbsp; · &nbsp; <a href="https://hym051230.github.io/#mad">MAD Theater</a>
+  &nbsp; · &nbsp; <a href="https://hym051230.github.io/#collection">Characters</a>
   &nbsp; · &nbsp; <a href="https://hym051230.github.io/#genshin">Teyvat album</a>
   &nbsp; · &nbsp; <a href="https://hym051230.github.io/#setup">My gear</a>
 </p>
@@ -40,7 +41,7 @@ On the [homepage](https://hym051230.github.io/), choose **EN** in the top right 
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#collection"><img src="collection.jpg" width="100%" alt="The four character portraits"><br><strong>Pick a cover</strong></a></td>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#collection"><img src="collection.jpg" width="100%" alt="The four character portraits"><br><strong>Characters · Night passport</strong></a></td>
     <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#anime"><img src="anime.jpg" width="100%" alt="First-season posters on my anime shelf"><br><strong>Anime · From season one to the movies</strong></a></td>
   </tr>
   <tr>
@@ -49,7 +50,21 @@ On the [homepage](https://hym051230.github.io/), choose **EN** in the top right 
   </tr>
 </table>
 
-**Make the cover yours.** The homepage pairs C.C. with Nazuna’s pink and blue night palette. You can also choose Nazuna Nanakusa, Kurisu Makise or Ichigo Kurosaki. Open a portrait, browse with **Next image**, then choose **Use as cover** to keep that illustration on the homepage for this visit.
+**Who’s up tonight?** Visit [Nazuna Nanakusa](https://hym051230.github.io/characters/nazuna.html), [Kurisu Makise](https://hym051230.github.io/characters/kurisu.html), [Ichigo Kurosaki](https://hym051230.github.io/characters/ichigo.html) or [C.C.](https://hym051230.github.io/characters/cc.html) from [my favorites](https://hym051230.github.io/#collection). Each page has a profile, key relationships and a few of my memories. Pick **Favorite frame** or a shot under **MAD cuts** to start watching from that moment.
+
+**Bring your night passport.** There’s one stamp to find on each page. Your progress stays in this browser on this device.
+
+<details>
+<summary>Need a hint? Stamp clues and the secret screening (spoilers)</summary>
+
+- Find the radio on Nazuna’s night map and choose a reply.
+- Send a simulated D-Mail in Kurisu’s lab, then check the [world line meter](https://hym051230.github.io/#worldline).
+- Drag Ichigo’s Zangetsu to change the scene. Collect three blades to unlock Mugetsu.
+- Sign a contract with C.C. and turn over three memory fragments to reveal the blue sky.
+
+Four stamps unlock [*One Second Short of Eight Minutes*](https://hym051230.github.io/characters/midnight.html). The five edits play in the order you earned the stamps, for a total of about 7 minutes and 59 seconds.
+
+</details>
 
 **Find a show.** On my [anime shelf](https://hym051230.github.io/#anime), select **Show all 12 series** to browse the collection. Each first-season cover opens a timeline of sequels, specials and films. Select a poster to visit Bangumi or the show’s official site.
 
@@ -74,7 +89,8 @@ The site supports Chinese, English and Japanese. By default, **Midnight mode** t
 <details>
 <summary>Keyboard shortcuts, albums and settings</summary>
 
-- Use <kbd>←</kbd> and <kbd>→</kbd> to switch characters on the homepage or flip through images in the viewer. Press <kbd>Esc</kbd> to close the viewer.
+- The homepage pairs C.C. with Nazuna’s pink and blue night palette. To change it, open an illustration under **Gallery → Cover art** on a character page and choose **Use as home cover**.
+- Use <kbd>←</kbd> and <kbd>→</kbd> to switch characters on the homepage or browse full-size images in the gallery. Press <kbd>Esc</kbd> to close the viewer.
 - Select a rank badge to open a stat tracker. The numbers on my site show my stats at the time of each screenshot. Select my Discord username or Genshin UID to copy it.
 - My [Teyvat album](https://hym051230.github.io/#genshin) has team lineups, builds, constellations and a 95-second Stygian Onslaught clear. Choose **Character showcase** to see my Genshin profile.
 - [My gear](https://hym051230.github.io/#setup) lists my mouse, keyboard and sensitivity settings. I play at **800 DPI**. The Apex per-optic values match the in-game display.
@@ -85,6 +101,7 @@ The site supports Chinese, English and Japanese. By default, **Midnight mode** t
 <summary>Images, recordings and fonts</summary>
 
 - I used footage from *Call of the Night* for *See You After Dark* and *Please Respond*, and from *Steins;Gate* for *The Summer You Disappeared*. I cut *chAngE* from *Bleach* and *Accomplices* from *Code Geass: Lelouch of the Rebellion*. Each of the five posters is a still from its edit.
+- The new stills on the character pages come from the original anime footage in my editing projects and the finished MADs. None are AI-generated.
 - The Apex, Genshin Impact and Ghostrunner screenshots are mine. The R6 rank image comes from my original 1024 × 409 banner. I recorded the six R6 clips with Medal.
 - Gear photos come from [my Gearz profile](https://gearz.gg/Cyrene). Anime covers come from my Kazumi library, Bangumi and official series sites. Some specials use Blu-ray art or stills. See [series.js](../../series.js) for individual links, plus the [BLEACH 20th anniversary site](https://bleach-anime.com/20th/), [Frieren announcement](https://frieren-anime.jp/news/5417/) and [Jujutsu Kaisen announcement](https://jujutsukaisen.jp/news/20261219_01.php).
 - *Attack on Titan* posters come from [Bangumi](https://bgm.tv/subject/55770). The eight OAD entries use stills from [Bandai Channel](https://www.b-ch.com/titles/7608/) and follow the [official episode list](https://shingeki.tv/final/product/oad/).

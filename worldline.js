@@ -15,7 +15,7 @@
   };
   const trigger = document.querySelector('.clock');
   try {
-    if (sessionStorage.getItem('worldline-found')) trigger.dataset.found = 'true';
+    if (trigger && sessionStorage.getItem('worldline-found')) trigger.dataset.found = 'true';
   } catch {}
 
   // Each bent wire is drawn inside one 98 × 210 tube. Even the point has its own cathode.
@@ -181,7 +181,7 @@
     steps.forEach((step,i) => step.classList.toggle('lit', i < progress));
     message.textContent = tips[scanning ? 0 : count];
     if (progress === 3) {
-      trigger.dataset.found = 'true';
+      if (trigger) trigger.dataset.found = 'true';
       try { sessionStorage.setItem('worldline-found', '1'); } catch {}
     }
   }
@@ -221,6 +221,7 @@
         return;
       }
       previous = target;
+      document.dispatchEvent(new CustomEvent('night-reading', {detail:target}));
       showDigits(target);
       state.textContent = special ? labels[4] : labels[3];
       caption.textContent = special ? 'El Psy Kongroo' : target + ' %';

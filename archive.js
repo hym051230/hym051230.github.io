@@ -244,6 +244,18 @@
     if (!catalog.open) catalog.showModal();
     list.scrollTop = 0;
   }
+  const linkedSeries = new URLSearchParams(location.search).get('series');
+  if (linkedSeries) {
+    const n = shelfOrder().findIndex(series => series.key === linkedSeries);
+    if (n >= 0) {
+      window.addEventListener('DOMContentLoaded', () => showSeries(n), {once:true});
+      catalog.addEventListener('close', () => {
+        const clean = new URL(location.href);
+        clean.searchParams.delete('series');
+        try { history.replaceState(null,'',clean); } catch {}
+      },{once:true});
+    }
+  }
   $('#closeSeries').onclick = () => catalog.close();
   $('#backSeries').onclick = () => showSeries(seriesIndex-1);
   $('#forwardSeries').onclick = () => showSeries(seriesIndex+1);

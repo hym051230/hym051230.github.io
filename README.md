@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://hym051230.github.io/"><strong>🌙 个人网站 · Personal Website</strong></a>
   &nbsp; · &nbsp; <a href="https://hym051230.github.io/#mad">MAD 放映室</a>
+  &nbsp; · &nbsp; <a href="https://hym051230.github.io/#collection">角色收藏</a>
   &nbsp; · &nbsp; <a href="https://hym051230.github.io/#genshin">提瓦特相册</a>
   &nbsp; · &nbsp; <a href="https://hym051230.github.io/#setup">我的装备</a>
 </p>
@@ -38,7 +39,7 @@
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#collection"><img src="docs/readme/collection.jpg" width="100%" alt="角色收藏 · 换一张首页封面"><br><strong>角色收藏 · 换一张首页封面</strong></a></td>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#collection"><img src="docs/readme/collection.jpg" width="100%" alt="角色收藏 · 夜游护照"><br><strong>角色收藏 · 夜游护照</strong></a></td>
     <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#anime"><img src="docs/readme/anime.jpg" width="100%" alt="动漫收藏馆 · 从第一季看到剧场版"><br><strong>动漫收藏馆 · 从第一季看到剧场版</strong></a></td>
   </tr>
   <tr>
@@ -47,7 +48,21 @@
   </tr>
 </table>
 
-**选一张封面。** 首页用 C.C. 的插画，配上七草荠的粉蓝夜色。你也可以换成七草荠、牧濑红莉栖或黑崎一护。点开喜欢的图，就能把它设成这次浏览的首页封面。
+**今晚先去见谁？** 在[角色收藏](https://hym051230.github.io/#collection)点一张卡片，就能走进[七草荠](https://hym051230.github.io/characters/nazuna.html)、[牧濑红莉栖](https://hym051230.github.io/characters/kurisu.html)、[黑崎一护](https://hym051230.github.io/characters/ichigo.html)或 [C.C.](https://hym051230.github.io/characters/cc.html) 的独立页面。除了人物简介和关系，我还写下了几段回忆。点「偏爱的一帧」或「MAD 分镜」里的画面，就能从那一刻看起。
+
+**带上夜游护照。** 每个角色页都藏着一枚印章。进度只保存在这台设备的当前浏览器里。
+
+<details>
+<summary>想要一点提示？展开看集章线索和隐藏夜场（含剧透）</summary>
+
+- 跟七草荠夜游，在地图上找到对讲机，选一句回应。
+- 去红莉栖的研究所发一封模拟 D-Mail，再看看[世界线仪表](https://hym051230.github.io/#worldline)。
+- 拖动一护的斩月切换画面，集齐三把刀即可解锁「无月」。
+- 和 C.C. 签下契约，翻开三块记忆碎片，让蓝天重现。
+
+集齐四枚章就能进入[《差一秒，八分钟》](https://hym051230.github.io/characters/midnight.html)。五支 MAD 按你集章的顺序放映，全长约 7 分 59 秒。
+
+</details>
 
 **挑一部番。** 书架上放的是第一季，点开就能按年份翻到续作和剧场版。再点一张海报，可以去 Bangumi 或作品官网看看。
 
@@ -70,7 +85,8 @@ R6 高光保留了游戏声、队内语音和我的麦克风录音。点开才�
 <details>
 <summary>怎么用键盘、切换相册和查看设置</summary>
 
-- 按 ← 或 → 切换角色或翻页，按 Esc 关闭大图。点「换一张」可以看同一角色的其他图片。
+- 首页默认是 C.C. 的插画，配上七草荠的粉蓝夜色。想换封面，在角色页的「画廊 → 首页插画」里打开原图，点「设为首页封面」。
+- 按 ← 或 → 可以在首页切换角色，也可以在画廊里翻看原图。按 Esc 关闭大图。
 - 点段位徽章打开外部战绩页。页面里的数据是当时的记录，不会实时刷新。点 Discord 用户名或原神 UID 就能复制。
 - [提瓦特相册](https://hym051230.github.io/#genshin)里有队伍、配装、命之座和 95 秒幽境危战记录。点「角色展柜」看原神资料截图。
 - [个人装备](https://hym051230.github.io/#setup)记录了我用的鼠标、键盘和游戏灵敏度。鼠标为 800 DPI，Apex 倍镜参数与游戏内的显示一致。
@@ -88,6 +104,7 @@ R6 高光保留了游戏声、队内语音和我的麦克风录音。点开才�
 <summary>图片、视频与字体来源</summary>
 
 - 《夜里见·七草荠》和《收到请回答·七草荠》取材自《彻夜之歌》，《在你消失的夏天》取材自《命运石之门》。《chAngE》取材自《死神》，《共犯》取材自《反叛的鲁路修》。五张封面都截自我剪好的 MAD。
+- 角色页新增的图片取自剪辑项目里的原番镜头和 MAD 成片，未使用 AI 生成图。
 - Apex、原神和幽灵行者截图来自本人提供的画面。R6 截图取自本机保留的 1024 × 409 原始横幅。六段 R6 高光来自我的 Medal 录屏。
 - 装备图片来自 [Gearz 个人页](https://gearz.gg/Cyrene)。番剧封面来自本机 Kazumi 收藏、Bangumi 与各作品官网。各条目的详情链接见 [series.js](series.js)。部分特别篇使用官方蓝光插图或剧照。另参考 [BLEACH 20 周年](https://bleach-anime.com/20th/)、[芙莉莲续作公告](https://frieren-anime.jp/news/5417/)及[咒术回战续作公告](https://jujutsukaisen.jp/news/20261219_01.php)。
 - 《进击的巨人》的海报来自 [Bangumi](https://bgm.tv/subject/55770)，8 集 OAD 的剧照来自 [Bandai Channel](https://www.b-ch.com/titles/7608/)，集名参照[官方 OAD 目录](https://shingeki.tv/final/product/oad/)。

@@ -1,0 +1,176 @@
+/* Still Awake? · Nazuna's night walk and C.C.'s pact */
+.rt-root {
+  --rt-night:#100f26; --rt-shine:color-mix(in srgb,var(--tone) 15%,transparent);
+  --rt-rim:color-mix(in srgb,var(--tone) 28%,transparent);
+  display:grid; grid-template-columns:minmax(0,1.48fr) minmax(300px,1fr);
+  overflow:hidden; color:var(--ink); border:1px solid var(--line); border-radius:18px;
+  background:var(--surface); container:rt / inline-size;
+}
+.rt-root [hidden] {display:none!important}
+.rt-root .rt-icon {
+  flex:none; width:1.25em; height:1.25em; display:inline-block; stroke:currentColor; fill:none;
+  stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round; vertical-align:middle;
+}
+.rt-root button {letter-spacing:normal; line-height:1.35; font-weight:600; font-size:.9rem}
+.rt-root button:focus-visible {outline:2px solid var(--ink); outline-offset:2px}
+.rt-root h3 {margin:0; font-size:clamp(1.32rem,2.4cqw,2rem); line-height:1.28; font-weight:750; text-wrap:balance}
+.rt-root p {margin:.65em 0 0; font-size:clamp(.91rem,1.33cqw,1.04rem); line-height:1.75; color:var(--muted); text-wrap:pretty}
+.rt-solid,.rt-ghost,.rt-expand,.rt-preview,.rt-jump {
+  display:inline-flex; justify-content:center; align-items:center; gap:.55em; min-height:44px;
+  border-radius:999px; padding:.72em 1.2em; border:1px solid transparent; color:var(--ink);
+}
+.rt-solid {color:var(--rt-night); background:var(--tone)}
+.rt-solid:hover {background:color-mix(in srgb,var(--tone),white 25%)}
+.rt-ghost,.rt-preview {border-color:var(--rt-rim); color:var(--tone); background:var(--rt-shine)}
+.rt-ghost:hover,.rt-preview:hover,.rt-jump:hover {border-color:var(--tone)}
+.rt-map {
+  display:flex; flex-direction:column; min-width:0; background:linear-gradient(150deg,#30285470,transparent);
+  border-right:1px solid var(--line);
+}
+.rt-time,.rt-legend,.rt-cue,.rt-ribbon {display:flex; align-items:center; justify-content:space-between; gap:.5em 1em; flex-wrap:wrap}
+.rt-time,.rt-legend {padding:10px clamp(14px,2cqw,25px); color:var(--muted)}
+.rt-time {min-height:64px; font-size:.85rem}
+.rt-time>span {display:inline-flex; align-items:center; gap:.65em}
+.rt-time time {font:700 1.1rem/1.4 Consolas,monospace; color:var(--ink); font-variant-numeric:tabular-nums}
+.rt-time .rt-icon {color:var(--tone)}
+.rt-root .rt-preview {min-height:40px; font-size:.81rem; padding:.5em 1em}
+.rt-legend {font-size:.82rem; min-height:50px}
+.rt-count {color:var(--tone); font-weight:650; font-variant-numeric:tabular-nums}
+.rt-count:before {content:'✦'; margin-right:.5em}
+.rt-city {
+  --rt-zenith:#121644; --rt-horizon:#ee8ab9; --rt-field:#624e9b; --rt-roofs:#896db0;
+  position:relative; width:100%; flex:auto; aspect-ratio:800/490; min-height:262px;
+  border-block:1px solid #ffffff24; background:var(--rt-night);
+}
+.rt-walk[data-phase="late"] .rt-city {
+  --rt-zenith:#040d31; --rt-horizon:#7854c6; --rt-field:#4f498e; --rt-roofs:#6f65ad
+}
+.rt-walk[data-phase="day"] .rt-city {
+  --rt-zenith:#2c74c0; --rt-horizon:#d1eeff; --rt-field:#7099ca; --rt-roofs:#8c9fd8
+}
+.rt-walk[data-phase="dawn"] .rt-city {
+  --rt-zenith:#78579f; --rt-horizon:#ffe2ae; --rt-field:#9f719a; --rt-roofs:#dda0bb
+}
+.rt-walk[data-phase="dusk"] .rt-city {
+  --rt-zenith:#542a7e; --rt-horizon:#ffac7b; --rt-field:#875585; --rt-roofs:#bb7094
+}
+.rt-walk:not([data-phase="late"]) .rt-secret-route,.rt-sun,
+.rt-walk:is([data-phase="dawn"],[data-phase="dusk"],[data-phase="day"]) .rt-crescent {display:none}
+.rt-walk:is([data-phase="dawn"],[data-phase="dusk"],[data-phase="day"]) .rt-sun {display:block}
+.rt-root .rt-district {
+  display:block; position:absolute; inset:0; width:100%; height:100%; fill:none;
+  stroke:none; stroke-linecap:round; stroke-linejoin:round
+}
+.rt-root .rt-pin {
+  position:absolute; transform:translate(-50%,-50%); display:grid; place-items:center;
+  width:48px; height:48px; color:white; border-radius:50%; background:#171732;
+  border:2px solid #c4bbed; box-shadow:0 3px 11px #060722a3; font-size:1.27rem;
+}
+.rt-root .rt-pin b {
+  position:absolute; top:calc(100% + 4px); padding:3px 9px 4px; font-size:.79rem; line-height:1.3;
+  border-radius:6px; font-weight:650; white-space:nowrap; background:#171732f0; color:white
+}
+.rt-root .rt-pin.rt-visited:after {
+  content:'✓'; position:absolute; right:-6px; top:-5px; width:19px; height:19px; color:#100f26;
+  background:#fff2bf; border:1px solid #171732; border-radius:50%; font:700 12px/17px system-ui,sans-serif
+}
+.rt-root .rt-pin[aria-pressed=true] {
+  color:var(--rt-night); border-color:white; background:var(--tone);
+  box-shadow:0 0 0 6px #ffc4ea44,0 2px 21px #ff9fe990,0 2px 7px #17173262;
+}
+.rt-root .rt-pin[aria-pressed=true] b {color:var(--tone)}
+.rt-root .rt-pin:hover {border-color:white; box-shadow:0 0 0 5px #f9f8ff50}
+.rt-stop {min-width:0; display:flex; flex-direction:column}
+.rt-preview-frame {position:relative; width:100%; aspect-ratio:2.05; background:var(--rt-night)}
+.rt-preview-frame img {position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
+.rt-root .rt-expand {position:absolute; bottom:10px; right:10px; width:44px; padding:0; background:#100f26c7; color:white; border-color:#f1f1ff70}
+.rt-root .rt-expand:hover {border-color:white}
+.rt-copy {padding:clamp(18px,2.45cqw,32px); flex:1; display:flex; justify-content:center; flex-direction:column}
+.rt-options {display:flex; gap:10px; flex-wrap:wrap}
+.rt-options,.rt-sky-mad {margin-top:1.25rem}
+.rt-options button {flex:auto}
+.rt-sky-mad {align-self:flex-start}
+
+/* One card in the hand, three different marks for a signature. */
+.rt-pact {
+  grid-template-columns:minmax(0,1.32fr) minmax(310px,1fr);
+  background:radial-gradient(ellipse at 80% 10%,var(--rt-shine),transparent 55%),var(--surface)
+}
+.rt-folio {min-width:0; display:flex; flex-direction:column; padding:clamp(14px,2.2cqw,28px); padding-bottom:6px}
+.rt-root .rt-print {
+  display:grid; position:relative; width:100%; min-height:clamp(269px,30cqw,342px); flex:1;
+  border-radius:12px; border:1px solid var(--rt-rim); overflow:hidden; isolation:isolate; text-align:left;
+  background:#101820; color:#fff; font-weight:500;
+}
+.rt-print>img {position:absolute; z-index:-2; inset:0; width:100%; height:100%; object-fit:cover}
+.rt-print:before {content:""; position:absolute; z-index:-1; inset:0; background:linear-gradient(180deg,#09172099,transparent 36%,transparent 60%,#061220b0)}
+.rt-print:after {
+  content:""; position:absolute; z-index:-1; inset:10px; border:1px solid #f7ebc185;
+  border-radius:6px; pointer-events:none
+}
+.rt-print:hover:after {border-color:var(--tone)}
+.rt-print.rt-turned:before {background:linear-gradient(125deg,#081710ef,#141729da)}
+.rt-print-front,.rt-print-back {padding:clamp(22px,2.5cqw,36px); display:flex; flex-direction:column; align-items:flex-start; gap:12px}
+.rt-print-front {justify-content:space-between}
+.rt-leaf {font-weight:700; letter-spacing:.08em; color:#fff8db; text-shadow:0 1px 4px #081229}
+.rt-flip-label {display:inline-flex; margin-left:auto; align-items:center; gap:.55em; padding:8px 13px; color:white; font-size:.83rem; background:#0e1723dc; border:1px solid #e6d9ad99; border-radius:999px}
+.rt-caption {margin-top:auto; text-wrap:balance; font:600 clamp(1.16rem,2cqw,1.75rem)/1.55 Georgia,"Songti SC","SimSun",serif; color:#fff6da}
+.rt-echo {font-size:clamp(.89rem,1.36cqw,1.02rem); line-height:1.74; text-wrap:pretty; color:#f2efe6}
+.rt-print-back .rt-flip-label {margin-top:auto}
+.rt-cue {min-height:54px; font-size:.85rem; color:var(--muted); font-variant-numeric:tabular-nums}
+.rt-root .rt-jump {font-size:.84rem; border-radius:0; color:var(--tone); padding:8px 0}
+.rt-root .rt-jump:hover {border-color:transparent; text-decoration:underline; text-underline-offset:4px}
+.rt-jump .rt-icon {height:.91em; width:.91em}
+.rt-ledger {display:flex; flex-direction:column; justify-content:center; padding:clamp(20px,3.1cqw,38px); min-width:0}
+.rt-ribbon {flex-wrap:nowrap; margin:0 0 1rem; font-weight:650; letter-spacing:.08em; color:var(--tone); font-size:.85rem}
+.rt-ribbon:before {content:""; height:1px; background:linear-gradient(90deg,var(--rt-rim),var(--line)); flex:auto}
+.rt-pact-label {order:-1}
+.rt-seal {width:36px; height:36px; margin-right:7px; border:1px solid var(--rt-rim); display:grid; place-items:center; transform:rotate(45deg); background:var(--rt-shine)}
+.rt-seal .rt-icon {width:25px; height:25px; transform:rotate(-45deg)}
+.rt-fragments {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-block:1.3rem}
+.rt-fragments button {
+  display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:6px;
+  border:1px solid var(--rt-rim); background:#10152264; border-radius:10px;
+  padding:14px 3px 11px; position:relative; font-size:.88rem; font-weight:600;
+}
+.rt-fragments button>.rt-icon {width:24px; height:24px}
+.rt-fragments button[aria-pressed=true] {color:var(--tone); border-color:var(--tone); background:var(--rt-shine)}
+.rt-fragments button[aria-pressed=true]:after {content:""; position:absolute; bottom:-3px; width:23%; height:4px; border-radius:99px; background:var(--tone)}
+.rt-fragments button:hover {border-color:var(--tone)}
+.rt-mark {position:absolute; top:5px; right:6px; color:var(--tone); font-size:.72rem}
+.rt-bottom {display:grid; margin-top:.6rem}
+.rt-lock {display:inline-flex; align-items:center; gap:.5em; justify-content:center; font-size:.85rem; color:var(--muted)}
+.rt-lock .rt-icon {width:1em}
+@media(max-width:850px) {
+  .rt-root {grid-template-columns:minmax(0,1fr)}
+}
+@container rt (max-width:785px) {
+  .rt-map,.rt-stop,.rt-folio,.rt-ledger {grid-column:1/-1}
+  .rt-map {border-right:none; border-bottom:1px solid var(--line)}
+  .rt-stop {display:grid; grid-template-columns:minmax(0,1fr) minmax(265px,1.25fr)}
+  .rt-preview-frame {aspect-ratio:auto}
+  .rt-city {max-height:380px}
+  .rt-folio {padding-bottom:0}
+  .rt-ledger {padding-top:10px}
+  .rt-root .rt-print {min-height:clamp(255px,56cqw,375px)}
+  .rt-root .rt-options button {padding:.65em .9em}
+}
+@container rt (max-width:580px) {
+  .rt-stop {display:flex}
+  .rt-preview-frame {aspect-ratio:2.2}
+  .rt-root .rt-options button {min-height:46px}
+  .rt-root .rt-pin {width:44px; height:44px; font-size:1.1rem}
+  .rt-root .rt-pin b {font-size:.75rem; padding:3px 6px}
+  .rt-time,.rt-legend {padding:7px 12px; gap:5px 9px}
+  .rt-time {min-height:56px}
+  .rt-time>span,.rt-legend,.rt-root .rt-preview {font-size:.76rem}
+  .rt-time time {font-size:.91rem}
+  .rt-root .rt-preview {padding:.5em .8em; min-height:44px}
+  .rt-copy,.rt-ledger {padding:18px}
+  .rt-ledger {padding-top:8px}
+  .rt-copy p,.rt-ledger p {font-size:.9rem}
+  .rt-root .rt-jump,.rt-cue {font-size:.8rem}
+  .rt-cue {gap:4px 8px}
+  .rt-fragments button {font-size:.81rem}
+  .rt-mark {top:2px; right:3px}
+}

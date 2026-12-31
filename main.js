@@ -34,14 +34,14 @@ for (const scene of cast) {
   tabs.push(button);
   $('.thumbs').append(button);
 
-  const portrait = document.createElement('button');
+  const portrait = document.createElement('a');
   portrait.className = 'portrait ' + scene.id;
   const still = img.cloneNode();
   still.src = path(scene.images[scene.portrait || 0]);
   const label = document.createElement('span');
   label.append(document.createElement('strong'),document.createElement('small'));
   portrait.append(still, label, $('.scene-label svg').cloneNode(true));
-  portrait.addEventListener('click', () => openArt(scene,scene.portrait || 0));
+  portrait.href = './characters/' + (scene.id === 'mugetsu' ? 'ichigo' : scene.id) + '.html';
   portraits.push(portrait);
   $('#portraits').append(portrait);
 }
@@ -133,7 +133,7 @@ function translate() {
     const [name,work] = scene[lang];
     tabs[i].title = name + ' · ' + work;
     tabs[i].setAttribute('aria-label',t('切换至'+name,'Show '+name,name+'に切り替え'));
-    portraits[i].setAttribute('aria-label',t('查看'+name+'原图','View '+name,name+'の画像を表示')+' · '+work);
+    portraits[i].setAttribute('aria-label',t('进入'+name+'的角色页','Explore '+name,name+'のページを開く')+' · '+work);
     portraits[i].querySelector('strong').textContent = name;
     portraits[i].querySelector('small').textContent = work;
   });
@@ -245,6 +245,16 @@ function syncNav() {
     if (i === active) link.setAttribute('aria-current','location');
     else link.removeAttribute('aria-current');
   });
+}
+// A gallery selection lasts for this visit, just like switching the cover here.
+const cover = new URLSearchParams(location.search).get('cover');
+const chosen = cast.find(c => c.images.includes(cover));
+if (chosen) {
+  current = chosen;
+  index = chosen.images.indexOf(cover);
+  const clean = new URL(location.href);
+  clean.searchParams.delete('cover');
+  try { history.replaceState(null, '', clean); } catch {}
 }
 translate();
 window.addEventListener('scroll',syncNav,{passive:true});
