@@ -16,6 +16,13 @@
   background:linear-gradient(90deg,#100e23dc 0%,#17132975 43%,transparent 77%),
     linear-gradient(0deg,#0c0b20c4 0%,transparent 56%);
 }
+/* C.C. is on the left of the original shot. Keep the type on the sky. */
+.mad-cover[data-actor="cc"]::after {transform:scaleX(-1)}
+.mad-cover[data-actor="cc"] .mad-type {left:auto; right:6%; text-align:right}
+.mad-cover[data-actor="cc"] .mad-series,
+.mad-cover[data-actor="cc"] .mad-meta {justify-content:end}
+.mad-cover[data-actor="cc"] .mad-start {margin-left:auto}
+.mad-cover[data-actor="cc"] .mad-duration {left:3%; right:auto}
 .mad-type {position:absolute; inset:auto 0 10% 6%; width:67%; text-shadow:0 2px 14px #04021970}
 .mad-series {display:flex; align-items:center; gap:12px; color:#ffdcf4; font:700 clamp(.72rem,1.7cqw,1.12rem)/1.4 var(--font); letter-spacing:.2em}
 .mad-series::before {content:""; width:5cqw; height:2px; background:currentColor}

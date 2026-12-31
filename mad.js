@@ -12,10 +12,23 @@
       ja: ['夜に会おう', '七草ナズナ']
     },
     {
-      id: 'summer', character: 'kurisu', series: 'STEINS;GATE', duration: '01:31', subtitles: 'zh-CN',
-      zh: ['在你消失的夏天', '冈部 × 红莉栖', '回环重剪版'],
-      en: ['The Summer You Disappeared', 'Okabe × Kurisu', 'Loop recut'],
-      ja: ['君が消えた夏', '岡部 × 紅莉栖', 'ループ再編集版']
+      id: 'summer', character: 'kurisu', series: 'STEINS;GATE', duration: '01:31',
+      bilingual: true, version: 'loop-sfx',
+      zh: ['在你消失的夏天', '冈部 × 红莉栖', '回环声效版'],
+      en: ['The Summer You Disappeared', 'Okabe × Kurisu', 'Time-loop sound edit'],
+      ja: ['君が消えた夏', '岡部 × 紅莉栖', 'ループ音響版']
+    },
+    {
+      id: 'ichigo', character: 'mugetsu', series: 'BLEACH', duration: '01:39', bilingual: true,
+      zh: ['chAngE', '黑崎一护'],
+      en: ['chAngE', 'Ichigo Kurosaki'],
+      ja: ['chAngE', '黒崎一護']
+    },
+    {
+      id: 'cc', character: 'cc', series: 'CODE GEASS', duration: '01:38', bilingual: true,
+      zh: ['共犯', 'C.C. × 鲁路修', '蓝天结尾'],
+      en: ['Accomplices', 'C.C. × Lelouch', 'Blue-sky ending'],
+      ja: ['共犯', 'C.C. × ルルーシュ', '青空エンディング']
     }
   ];
   const author = '往事却寻';
@@ -116,7 +129,8 @@
     get('.mad-type .mad-by').hidden = !film;
     get('.mad-credit').textContent = film ? [subject, cut].filter(Boolean).join(' · ') :
       tr('还没有发布 MAD', 'No edits published yet', 'まだ作品はありません');
-    get('.mad-duration').textContent = film?.duration || '';
+    const label = film?.bilingual ? tr('中日字幕', 'ZH / JA', '日中字幕') + ' · ' : '';
+    get('.mad-duration').textContent = label + (film?.duration || '');
     start.hidden = !film;
     if (film) {
       start.querySelector('span').textContent = tr('播放影片', 'Play', '再生する');
@@ -176,7 +190,7 @@
       track.src = url + '.vtt';
       video.append(track);
     }
-    video.src = url + '.mp4';
+    video.src = url + '.mp4' + (film.version ? '?v=' + film.version : '');
     cover.hidden = true;
     video.hidden = now.hidden = false;
     video.focus({preventScroll:true});
