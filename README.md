@@ -38,7 +38,7 @@
   </tr>
 </table>
 
-**选一张封面。** 从七草荠、牧濑红莉栖、黑崎一护和薇斯纳里选一位，整页的颜色会跟着变。点开喜欢的图，就能把它设成这次浏览的首页封面。
+**选一张封面。** 从七草荠、牧濑红莉栖、黑崎一护和 C.C. 中选一位，整页的颜色会跟着变。点开喜欢的图，就能把它设成这次浏览的首页封面。
 
 **翻翻我的战绩。** Apex 的四张截图按赛季排列，点开就能看到当时的排名。再往下是我收在 Medal 里的[六段 R6 高光](https://hym051230.github.io/#r6-highlights)。想看《幽灵行者》的成绩，可以在普通、硬核和赫尔计划之间切换。最短用时和最少死亡分开记录。
 
@@ -84,7 +84,8 @@ R6 高光保留了游戏声、队内语音和我的麦克风录音。点开才�
 - 本人提供了七草荠头像 `avatar.jpg`、动画封面 `midnight.png`、牧濑红莉栖插画 `kurisu.png` 和原神截图 `genshin-profile.png`。
 - 七草荠的两张补充图片来自《彻夜之歌》官网的[第 12 话](https://yofukashi-no-uta.com/story/12/)和[第一季新闻](https://yofukashi-no-uta.com/1st/news/archives/24)。牧濑红莉栖的补充图片来自[《命运石之门》画廊](https://steinsgate.jp/sgflash.html#gallery)。
 - 黑崎一护「无月」的两张漫画图来自 [BLEACH 屋敷](https://bleachyashiki.com/saigonogetsuga/) 和 [RENOTE](https://renote.net/articles/325220/page/3#article__item__23132406)，均为第三方转载，未核实公开转载许可。
-- 薇斯纳的图片来自 [HoYoWiki](https://wiki.hoyolab.com/pc/genshin/entry/11661?lang=zh-cn) 和 [HoYoLAB](https://www.hoyolab.com/article/47078404)。日文名参照[《原神》日文官网](https://genshin.hoyoverse.com/m/ja/news/detail/166383)和[《彻夜之歌》日文官网](https://yofukashi-no-uta.com/1st/news/archives/18)。
+- C.C. 的四张 2340 × 1080 插画来自《Code Geass 反叛的鲁路修 Lost Stories》官方发布的 [悪夢を終わらせるために](https://x.com/geass_game/status/1914922491748999268)、[魔神の復活のために](https://x.com/geass_game/status/1696765504952979809)、[反逆を信じて](https://x.com/geass_game/status/1859116407134580905)、[皇帝の盾](https://x.com/geass_game/status/1828674517520302160)。大图保留原画和版权标注。
+- 原神资料区的薇斯纳图片来自 [HoYoWiki](https://wiki.hoyolab.com/pc/genshin/entry/11661?lang=zh-cn) 和 [HoYoLAB](https://www.hoyolab.com/article/47078404)。日文名参照[《原神》日文官网](https://genshin.hoyoverse.com/m/ja/news/detail/166383)和[《彻夜之歌》日文官网](https://yofukashi-no-uta.com/1st/news/archives/18)。
 - FPS 背景图来自 Steam 上的 [Apex Legends](https://store.steampowered.com/app/1172470/) 和 [Rainbow Six Siege](https://store.steampowered.com/app/359550/)。段位图标分别来自 [Apex Legends Status](https://api.mozambiquehe.re/assets/ranks/apexpredator1.png) 和 [Tracker Network](https://trackercdn.com/cdn/r6.tracker.network/ranks/3.0/medium/champion.png)。
 - 首页标题使用 [Outfit Black](https://fonts.google.com/specimen/Outfit) 子集，随附 [SIL Open Font License](assets/outfit-OFL.txt)。
 - 中文标题使用 [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) 子集，随附 [SIL Open Font License](assets/notosanssc-OFL.txt)。

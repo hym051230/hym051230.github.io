@@ -40,7 +40,7 @@ On the [homepage](https://hym051230.github.io/), choose **EN** in the top right 
   </tr>
 </table>
 
-**Make the cover yours.** Pick Nazuna Nanakusa, Kurisu Makise, Ichigo Kurosaki or Vesna to change the colors across the site. Open a portrait, browse with **Next image**, then choose **Use as cover** to keep that illustration on the homepage for this visit.
+**Make the cover yours.** Pick Nazuna Nanakusa, Kurisu Makise, Ichigo Kurosaki or C.C. to change the colors across the site. Open a portrait, browse with **Next image**, then choose **Use as cover** to keep that illustration on the homepage for this visit.
 
 **See how my games went.** Open any of the four [Apex screenshots](https://hym051230.github.io/#rank) to see my rank that day. I saved [six Rainbow Six Siege highlights](https://hym051230.github.io/#r6-highlights) in Medal, complete with game audio, team comms and my mic. Clips only load when you play them. Choose **Next clip** to keep watching or close the player to stop.
 
@@ -81,7 +81,8 @@ The site supports Chinese, English and Japanese. By default, **Midnight mode** t
 - I supplied the Nazuna avatar (`avatar.jpg`), anime cover (`midnight.png`), Kurisu illustration (`kurisu.png`) and Genshin profile screenshot (`genshin-profile.png`).
 - Additional Nazuna images come from the official *Call of the Night* pages for [episode 12](https://yofukashi-no-uta.com/story/12/) and [season one](https://yofukashi-no-uta.com/1st/news/archives/24). The other Kurisu image comes from the [Steins;Gate gallery](https://steinsgate.jp/sgflash.html#gallery).
 - The two manga images of Ichigo using Mugetsu are reposts from [BLEACH 屋敷](https://bleachyashiki.com/saigonogetsuga/) and [RENOTE](https://renote.net/articles/325220/page/3#article__item__23132406). I haven’t verified permission to republish them.
-- Vesna images come from [HoYoWiki](https://wiki.hoyolab.com/pc/genshin/entry/11661?lang=zh-cn) and [HoYoLAB](https://www.hoyolab.com/article/47078404). Japanese names follow the official sites for [Genshin Impact](https://genshin.hoyoverse.com/m/ja/news/detail/166383) and [Call of the Night](https://yofukashi-no-uta.com/1st/news/archives/18).
+- C.C. appears in four original 2340 × 1080 illustrations from the official *Code Geass: Lost Stories* account. The full images retain the original credits. [悪夢を終わらせるために](https://x.com/geass_game/status/1914922491748999268) · [魔神の復活のために](https://x.com/geass_game/status/1696765504952979809) · [反逆を信じて](https://x.com/geass_game/status/1859116407134580905) · [皇帝の盾](https://x.com/geass_game/status/1828674517520302160)
+- The Vesna images in the Genshin Impact section come from [HoYoWiki](https://wiki.hoyolab.com/pc/genshin/entry/11661?lang=zh-cn) and [HoYoLAB](https://www.hoyolab.com/article/47078404). Japanese names follow the official sites for [Genshin Impact](https://genshin.hoyoverse.com/m/ja/news/detail/166383) and [Call of the Night](https://yofukashi-no-uta.com/1st/news/archives/18).
 - FPS backgrounds come from the Steam pages for [Apex Legends](https://store.steampowered.com/app/1172470/) and [Rainbow Six Siege](https://store.steampowered.com/app/359550/). Rank icons come from [Apex Legends Status](https://api.mozambiquehe.re/assets/ranks/apexpredator1.png) and [Tracker Network](https://trackercdn.com/cdn/r6.tracker.network/ranks/3.0/medium/champion.png).
 - The homepage title uses a subset of [Outfit Black](https://fonts.google.com/specimen/Outfit) ([license](../../assets/outfit-OFL.txt)). Chinese headings use a subset of [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) ([license](../../assets/notosanssc-OFL.txt)).
 

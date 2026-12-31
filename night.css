@@ -11,9 +11,9 @@
   --accent:#f1f4ff; --edge:#e48b7a; --base:#0c0c12; --mist:#31323b;
   --shadow:#50525a; --silk:#dadce5; --glow:#bfc1cd;
 }
-:root[data-theme="vesna"] {
-  --accent:#90f3ea; --edge:#95d1ff; --base:#081e2c; --mist:#15505b;
-  --shadow:#236486; --silk:#dcf9ff; --glow:#5becd2;
+:root[data-theme="cc"] {
+  --accent:#ccf68d; --edge:#ffdb8a; --base:#101622; --mist:#393551;
+  --shadow:#385150; --silk:#f0f5e6; --glow:#99d96c;
 }
 :root {
   --sky:var(--base); --lavender:var(--accent);
@@ -57,7 +57,7 @@ body::after {z-index:-1;}
 .backdrop[data-scene=kurisu] .art {background:radial-gradient(ellipse at 40% 78%,#432416,#160f13 60%);}
 .backdrop[data-scene=kurisu] .art::after {background:linear-gradient(90deg,#1b1012e0,#361a174f 40%,transparent 70%),linear-gradient(0deg,#150d13f7,transparent 32%,transparent 77%,#1c141791);}
 .backdrop[data-scene=mugetsu] .art::after {background:linear-gradient(90deg,#08080bea,#12121896 40%,transparent 82%),linear-gradient(0deg,#05060ae6,transparent 36%,transparent 81%,#0007);}
-.backdrop[data-scene=vesna] .art::after {background:linear-gradient(90deg,#061f2fe6,#04293580 33%,transparent 71%),linear-gradient(0deg,#081a2cf0,transparent 35%,transparent 78%,#031a2b80);}
+.backdrop[data-scene=cc] .art::after {background:linear-gradient(90deg,var(--base) 7%,#101622e0 31%,transparent 68%),linear-gradient(0deg,var(--base),#101622de 13%,transparent 37%,transparent 83%,#10162282);}
 .backdrop::after {content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,#01031980,#0a083021 66%,#01031851);opacity:0;transition:opacity .85s;}
 [data-night=on] .backdrop::after {opacity:.62;}
 .hero::before {background-image:radial-gradient(ellipse 40% 50% at 17% 40%,color-mix(in srgb,var(--glow) 10%,transparent),transparent),radial-gradient(#ced9ff1f .7px,transparent 1px);}
@@ -142,6 +142,12 @@ nav a[aria-current]::after {box-shadow:0 1px 8px var(--glow);}
   .backdrop .art {overflow:visible;}
   .backdrop .art .wall {mask-image:linear-gradient(180deg,black 57%,transparent 100%)!important;}
   .backdrop[data-image] .art::after {background:linear-gradient(0deg,var(--sky),transparent 36%,transparent 81%,#0003);}
+  /* 让出时钟和世界线入口，机甲插画里的眼睛更靠近画面上沿。 */
+  .backdrop[data-scene=cc] {--cc-inset:34px;}
+  .backdrop[data-image=cc-shield] {--cc-inset:74px;}
+  .backdrop[data-scene=cc] .art {background:var(--sky);}
+  .backdrop[data-scene=cc] .wall {padding-top:var(--cc-inset);}
+  .backdrop[data-scene=cc] .art::after {background:linear-gradient(180deg,var(--sky) var(--cc-inset),transparent calc(var(--cc-inset) + 60px)),linear-gradient(0deg,var(--sky),transparent 36%);}
   .hero {background:var(--sky);}
 }
 @media(max-width:549px){

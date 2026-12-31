@@ -11,8 +11,8 @@ const cast = [
     images:['kurisu.png','kurisu-alt.jpg'] },
   { id:'mugetsu', zh:['黑崎一护','BLEACH · 无月'], en:['Ichigo Kurosaki','BLEACH · Mugetsu'], ja:['黒崎一護','BLEACH · 無月'],
     images:['mugetsu.png','ichigo-alt.jpg'] },
-  { id:'vesna', zh:['薇斯纳','原神 · 雪宴之锋'], en:['Vesna','Genshin Impact'], ja:['ヴェスナ','原神'],
-    images:['vesna.png','vesna-city.jpg'] }
+  { id:'cc', zh:['C.C.','反叛的鲁路修'], en:['C.C.','Code Geass'], ja:['C.C.','コードギアス'],
+    images:['cc-stars.jpg','cc-revival.jpg','cc-hope.jpg','cc-shield.jpg'] }
 ];
 let lang = 'zh';
 try {
