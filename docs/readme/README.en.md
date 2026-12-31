@@ -56,7 +56,23 @@ Open **Compare cuts** below the title to switch between a published edit and a l
 
 **Collect night achievements.** Open the ledger from Favorites, a character page or the library. Select a badge to see clues and links to the places you’ve missed. Unlock the aurora theme, star cursor and *04:59* wallpaper at 3, 6 and 9 achievements. The passport and achievements live in your browser. Clearing site data resets them.
 
-**Who’s up tonight?** Visit [Nazuna Nanakusa](https://hym051230.github.io/characters/nazuna.html), [Kurisu Makise](https://hym051230.github.io/characters/kurisu.html), [Ichigo Kurosaki](https://hym051230.github.io/characters/ichigo.html) or [C.C.](https://hym051230.github.io/characters/cc.html) from [my favorites](https://hym051230.github.io/#collection). Each profile pairs three scenes with short character sketches. Select a title below the picture to switch scenes. Ichigo’s five forms each have a pair of anime stills you can open at full size. Pick **Favorite frame** or a shot under **MAD cuts** to start watching from that moment.
+### Character collection 3.0 · V2.2
+
+Each portrait in [Favorites](https://hym051230.github.io/#collection) leads to an original fan story written for this site.
+
+| Destination | What to try |
+| --- | --- |
+| [Nazuna · Night stroll](https://hym051230.github.io/characters/nazuna.html#journey) | Pick an order for the street, rooftop and corner shop. Take something with you at every stop and see how the next one changes. |
+| [Kurisu · Observatory](https://hym051230.github.io/characters/kurisu.html#journey) | Follow *A Reply from Tomorrow* to eight endings and one secret ending. Revisit a fork and merge findings from both branches. |
+| [STEINS;GATE 0 · Missed call](https://hym051230.github.io/characters/kurisu.html#beta) | Restore three records in any order. Choose between data and voice to discover four endings across eight combinations. Both stories share an epilogue. |
+| [Ichigo · Inner world](https://hym051230.github.io/characters/ichigo.html#journey) | Find details in three perspectives, then bring the pages together to read your result. |
+| [C.C. · Memory corridor](https://hym051230.github.io/characters/cc.html#journey) | Collect four fragments and piece together a stained glass window. The TV finale and the film booklet are separate. |
+
+In the [character atlas](https://hym051230.github.io/characters/kurisu.html#atlas), explore a timeline and relationship map, switch between Chinese and Japanese lines, or set a look as the page cover. Open an anime still and save it to [one shared album](https://hym051230.github.io/characters/kurisu.html#saved) for all four characters.
+
+The spoiler guard starts on. It hides selected transformations, stills and later story details. The MADs and homepage artwork may still reveal plot points. The Observatory uses text choices and shares seven stills with the character atlas. Choices, covers and saved stills stay in this browser on this site. Clearing site data removes them.
+
+Find the original interactions in the second tab. Open **Profile** for character sketches, or pick **Favorite frame** or a **MAD cut** to start watching from that moment.
 
 **Bring your night passport.** There’s one stamp to find on each page. Your progress stays in this browser on this device.
 
@@ -84,7 +100,7 @@ Four stamps unlock [*One Second Short of Eight Minutes*](https://hym051230.githu
 <summary>Adding another edit</summary>
 
 1. Choose a unique slug. Add `assets/mad/slug.mp4`, its matching JPG poster and numbered chapter stills beginning at `assets/cuts/slug0.jpg`. Allow only the intended public MP4 in `.gitignore`.
-2. Copy an entry in `mad-library.js` under `films`, using the slug as the key. Set the owner, series, kind, export date, edition and chronological cues in seconds. Localized text is ordered Chinese, English, Japanese. Omit `page` for the default share link `mad/index.html#slug`.
+2. Copy an entry in `mad-library.js` under `films`, using the slug as the key. Set the owner, series, kind, export date, edition and chronological cues in seconds. Localized text is ordered Chinese, English, Japanese. Omit `page` for the default share link `mad/index.html#slug`. Set `owner: "kurisu"` and `arc: "zero"` on a finished *STEINS;GATE 0* edit to replace the placeholder on the β route with its screening link.
 3. The homepage, character cuts, library and viewing badge read the same catalog. The late screening keeps its original five-film program.
 
 </details>
@@ -116,7 +132,8 @@ The site supports Chinese, English and Japanese. By default, **Midnight mode** t
 <summary>Images, recordings and fonts</summary>
 
 - I used footage from *Call of the Night* for *See You After Dark* and *Please Respond*, and from *Steins;Gate* for *The Summer You Disappeared*. I cut *chAngE* from *Bleach* and *Accomplices* from *Code Geass: Lelouch of the Rebellion*. Each of the five posters is a still from its edit.
-- The new stills on the character pages come from the original anime footage in my editing projects and the finished MADs. None are AI-generated.
+- The atlas uses stills from the anime and my MADs. The Observatory pairs original fan stories with selected frames from the STEINS;GATE anime, its film and STEINS;GATE 0. See the [copyright notice](https://hym051230.github.io/copyright.html?lang=en) for credits, reuse and contact details.
+- Dialogue and episode references include the bilingual subtitles from my edits and [TV 014](https://ciatr.jp/topics/204155) · [TV 309](https://www.tv-tokyo.co.jp/anime/bleach_2012/episodes/episodes26/index.html) · [BLEACH × Knives Out](https://www.youtube.com/watch?v=-P8CzwMSpec) · [Code Geass R2](https://geass.jp/r2/story_25.html) · [Re;surrection](https://geass.jp/resurrection/).
 - The Apex, Genshin Impact and Ghostrunner screenshots are mine. The R6 rank image comes from my original 1024 × 409 banner. I recorded the six R6 clips with Medal.
 - Gear photos come from [my Gearz profile](https://gearz.gg/Cyrene). Anime covers come from my Kazumi library, Bangumi and official series sites. Some specials use Blu-ray art or stills. See [series.js](../../series.js) for individual links, plus the [BLEACH 20th anniversary site](https://bleach-anime.com/20th/), [Frieren announcement](https://frieren-anime.jp/news/5417/) and [Jujutsu Kaisen announcement](https://jujutsukaisen.jp/news/20261219_01.php).
 - *Attack on Titan* posters come from [Bangumi](https://bgm.tv/subject/55770). The eight OAD entries use stills from [Bandai Channel](https://www.b-ch.com/titles/7608/) and follow the [official episode list](https://shingeki.tv/final/product/oad/).

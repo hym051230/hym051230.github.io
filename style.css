@@ -147,6 +147,8 @@ nav a[aria-current]::after { content: ""; position: absolute; bottom: 3px; width
 .portrait svg {position:absolute;right:7%;bottom:8%;color:#ebebff;}
 .portrait:hover::after { box-shadow:inset 0 0 0 2px #e4d8ff; }
 footer { margin-top:clamp(78px,8vw,154px);padding:32px 0 42px;justify-content:space-between;border-top:1px solid #d5d5f520; font-size:.925rem; color:#c3c5dc; }
+body>footer {flex-wrap:wrap;gap:10px 16px}
+body>footer a {padding:7px 0}
 footer div {gap:11px;font-weight:500;letter-spacing:.12em;}
 body:has(dialog[open]) { overflow:hidden; }
 dialog {color:white;background:transparent;border:0; padding:0; max-width:94vw; max-height:95svh;overflow:visible;}

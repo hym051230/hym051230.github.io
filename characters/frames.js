@@ -263,3 +263,11 @@ window.storyFrames = {
     }
   ]
 };
+
+// Retain Amadeus at ID 27. Old bookmarks for retired scenes must never point to other stills.
+window.storyFrames.kurisu[26] = { title:["空椅子对面的显示器上，白衣的红莉栖面朝镜头","Across from an empty chair, Kurisu faces the camera on a monitor","空席の向かいにあるモニターに白衣の紅莉栖が映る"], source:'STEINS;GATE 0 · TV 02 · 14:27' };
+window.storyFrames.cc.push(
+  {title:['挡在身前','Stepping forward','身を挺して'],source:'STAGE 01 · 19:41'},
+  {title:['草垛上的蓝天','A sky above the hay','干し草と青空'],source:'R2 · TURN 25 · 22:16'},
+  {title:['驾驶席中的 C.C.','In the cockpit','操縦席の C.C.'],source:'STAGE 25 · 16:54'}
+);

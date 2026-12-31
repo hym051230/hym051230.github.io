@@ -72,6 +72,7 @@
     html.lang = t('zh-CN','en','ja');
     $('.brand').setAttribute('aria-label',t('返回首页','Home','ホームへ'));
     $('.room-name').textContent = t('MAD 放映室','MAD Theater','MAD シアター');
+    $('.theater-end a').textContent = t('版权声明','Copyright','著作権について');
     $('.prize-label').textContent = t('成就','Awards','実績');
     $('.prize').setAttribute('aria-label',t('夜游成就','Night awards','夜の実績'));
     document.querySelectorAll('.dial button').forEach(b => b.setAttribute('aria-pressed',b.lang.startsWith(lang)));

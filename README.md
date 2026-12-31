@@ -54,7 +54,23 @@
 
 **收集夜游成就。** 在角色收藏、角色页或作品库里打开成就簿，点一枚徽章就能查看线索和还没去过的地方。解锁 3、6、9 项后，分别可以启用极光主题、换上星芒光标、收藏《04:59》壁纸。成就和夜游护照都保存在本地，清除站点数据会重置进度。
 
-**今晚先去见谁？** 在[角色收藏](https://hym051230.github.io/#collection)点一张卡片，就能走进[七草荠](https://hym051230.github.io/characters/nazuna.html)、[牧濑红莉栖](https://hym051230.github.io/characters/kurisu.html)、[黑崎一护](https://hym051230.github.io/characters/ichigo.html)或 [C.C.](https://hym051230.github.io/characters/cc.html) 的独立页面。点开角色档案，切换图片下方的三个标题，看看每个人不同的一面。一护的五种形态各有两张原番画面，点开可以看大图。点「偏爱的一帧」或「MAD 分镜」里的画面，就能从那一刻看起。
+### 角色收藏 3.0 · V2.2
+
+从[角色收藏](https://hym051230.github.io/#collection)进来，每张卡片都通往一条独立的故事。这里的选项和结局是为本站写的同人短篇。
+
+| 今晚去哪里 | 可以做什么 |
+| --- | --- |
+| [七草荠 · 夜间散步](https://hym051230.github.io/characters/nazuna.html#journey) | 街道、天台、便利店，自己决定先去哪儿。在每站带走一样东西，试试换条路能遇到什么。 |
+| [牧濑红莉栖 · 世界线观测所](https://hym051230.github.io/characters/kurisu.html#journey) | 《明天的回信》有八个常规结局和一个隐藏结局。沿分支图回到旧选择，合并两边的实验记录。 |
+| [STEINS;GATE 0 · 未接来电](https://hym051230.github.io/characters/kurisu.html#beta) | 任意顺序修复三份记录，在数据和人声间取舍。八种组合通向四个结局，两条故事线还有一个共同的后日谈。 |
+| [黑崎一护 · 内心世界](https://hym051230.github.io/characters/ichigo.html#journey) | 在斩月、白一护和天锁斩月的视角里找细节。合上三页，看看你留下了怎样的答案。 |
+| [C.C. · 记忆长廊](https://hym051230.github.io/characters/cc.html#journey) | 从新宿到餐桌，收集四块契约碎片，再把它们拼成彩窗。电视版终幕和剧场版别册分开阅读。 |
+
+[人物志](https://hym051230.github.io/characters/kurisu.html#atlas)里可以沿时间线翻看原番画面，点人物关系图，切换中日台词，把喜欢的时期或装扮设为角色页首图。放大原帧，点收藏，四个人的画面都会收进[同一本相册](https://hym051230.github.io/characters/kurisu.html#saved)。
+
+剧透保护默认开启，隐藏部分形态、剧照和后期故事。MAD 和首页插画仍可能包含剧情。观测所采用文字选项，与人物志共用七张剧照。选择、收藏和首图都存在当前站点的浏览器里，清除站点数据会重置它们。
+
+原来的互动在角色页第二个标签。点「角色档案」看人物介绍，点「偏爱的一帧」或「MAD 分镜」从对应画面起播。
 
 **带上夜游护照。** 每个角色页都藏着一枚印章。进度只保存在这台设备的当前浏览器里。
 
@@ -80,7 +96,7 @@
 <summary>如何添加下一支 MAD</summary>
 
 1. 给作品选一个新的英文短名，放入 `assets/mad/短名.mp4` 和同名的 JPG 封面。分镜图从 0 开始编号，放在 `assets/cuts/短名0.jpg` 等位置。仅为要公开的成片在 `.gitignore` 中添加例外。
-2. 在 `mad-library.js` 的 `films` 里复制一条记录，使用新的短名作键。填写角色、系列、类型、导出日期、版本和按秒排列的分镜。多语言字段按中文、英文、日文排列。省略 `page` 即可使用 `mad/index.html#短名` 分享。
+2. 在 `mad-library.js` 的 `films` 里复制一条记录，使用新的短名作键。填写角色、系列、类型、导出日期、版本和按秒排列的分镜。多语言字段按中文、英文、日文排列。省略 `page` 即可使用 `mad/index.html#短名` 分享。 《命运石之门 0》成片设为 `owner: "kurisu"` 和 `arc: "zero"`，β 线的「筹备中」会自动替换为播放入口。
 3. 首页、对应角色的 MAD 分镜、作品库和观看成就会读取同一份片单。深夜特别场固定保留原来五部的放映顺序规则。
 
 </details>
@@ -119,7 +135,8 @@ R6 高光保留了游戏声、队内语音和我的麦克风录音。点开才�
 <summary>图片、视频与字体来源</summary>
 
 - 《夜里见·七草荠》和《收到请回答·七草荠》取材自《彻夜之歌》，《在你消失的夏天》取材自《命运石之门》。《chAngE》取材自《死神》，《共犯》取材自《反叛的鲁路修》。五张封面都截自我剪好的 MAD。
-- 角色页新增的图片取自剪辑项目里的原番镜头和 MAD 成片，未使用 AI 生成图。
+- 人物志的剧照取自原番和 MAD。观测所的故事与选项为本站创作，配图选自《命运石之门》动画、剧场版和《命运石之门 0》。素材归各自权利人所有。来源标注、转载说明和联系途径见[版权声明](https://hym051230.github.io/copyright.html)。
+- 台词和分集参考本地双语剪辑字幕和 [TV 014](https://ciatr.jp/topics/204155) · [TV 309](https://www.tv-tokyo.co.jp/anime/bleach_2012/episodes/episodes26/index.html) · [BLEACH × Knives Out](https://www.youtube.com/watch?v=-P8CzwMSpec) · [Code Geass R2](https://geass.jp/r2/story_25.html) · [Re;surrection](https://geass.jp/resurrection/)。
 - Apex、原神和幽灵行者截图来自本人提供的画面。R6 截图取自本机保留的 1024 × 409 原始横幅。六段 R6 高光来自我的 Medal 录屏。
 - 装备图片来自 [Gearz 个人页](https://gearz.gg/Cyrene)。番剧封面来自本机 Kazumi 收藏、Bangumi 与各作品官网。各条目的详情链接见 [series.js](series.js)。部分特别篇使用官方蓝光插图或剧照。另参考 [BLEACH 20 周年](https://bleach-anime.com/20th/)、[芙莉莲续作公告](https://frieren-anime.jp/news/5417/)及[咒术回战续作公告](https://jujutsukaisen.jp/news/20261219_01.php)。
 - 《进击的巨人》的海报来自 [Bangumi](https://bgm.tv/subject/55770)，8 集 OAD 的剧照来自 [Bandai Channel](https://www.b-ch.com/titles/7608/)，集名参照[官方 OAD 目录](https://shingeki.tv/final/product/oad/)。

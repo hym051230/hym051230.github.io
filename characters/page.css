@@ -154,7 +154,8 @@ time,.serial,.hero-line{font-family:var(--mono);font-variant-numeric:tabular-num
 .seal-art .si{width:54%;height:54%;stroke-width:1}
 .ribbon{margin:40px 0 60px;border-top:1px solid var(--line);padding-top:24px;font-size:14px;color:var(--muted)}
 .end{color:var(--muted);background:#10112299}
-.end .wrap{min-height:90px;gap:12px;font-size:13px}
+.end .wrap{min-height:90px;gap:8px 18px;font-size:.9rem;flex-wrap:wrap;padding-block:14px}
+.end a{padding-block:6px}
 .end a:last-child{margin-left:auto}
 .word{font:italic 900 23px/1.1 Outfit,var(--font);color:var(--ink)}
 .word span{color:var(--tone)}

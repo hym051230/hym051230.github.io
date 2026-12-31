@@ -24,7 +24,10 @@ button{border:0;padding:0;background:none}
 button,summary{touch-action:manipulation}
 :focus-visible{outline:2px solid var(--edge);outline-offset:3px}
 svg{display:block;flex:none;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.booth,#mad-theater{width:min(93%,1420px);margin:auto}
+.theater-end{border-top:1px solid var(--line);text-align:center;padding:18px 0 30px;color:var(--text-soft);font-size:.95rem}
+.theater-end a{display:inline-block;padding:10px}
+.theater-end a:hover{color:var(--accent);text-decoration:underline}
+.booth,#mad-theater,.theater-end{width:min(93%,1420px);margin:auto}
 .booth,.brand,.prize,.dial,.shelf-heading,.chain,.caption,.byline,#share,.cutswitch,#compare summary{display:flex;align-items:center;gap:10px}
 .booth{min-height:74px;border-bottom:1px solid var(--line);gap:22px}
 .brand{white-space:nowrap;font:900 clamp(1.2rem,2vw,1.62rem) Outfit,var(--font);color:#fff}
