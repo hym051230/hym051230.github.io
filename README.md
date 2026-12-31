@@ -9,6 +9,7 @@
 <p align="center">排位打完了，今晚还不想睡。来自动售货机旁坐一会儿吧。</p>
 <p align="center">
   <a href="https://hym051230.github.io/"><strong>🌙 个人网站 · Personal Website</strong></a>
+  &nbsp; · &nbsp; <a href="https://hym051230.github.io/#mad">MAD 放映室</a>
   &nbsp; · &nbsp; <a href="https://hym051230.github.io/#genshin">提瓦特相册</a>
   &nbsp; · &nbsp; <a href="https://hym051230.github.io/#setup">我的装备</a>
 </p>
@@ -27,22 +28,24 @@
 
 ## 今晚想看什么？
 
+**看一支 MAD。** 封面下方就是[放映室](https://hym051230.github.io/#mad)。点牧濑红莉栖，就能看我为她和冈部剪的[《在你消失的夏天》](https://hym051230.github.io/mad/)（回环重剪版 · 01:31 · 1080p）。这版保留了原声，中文字幕可以随时开关。我也给七草荠、黑崎一护和 C.C. 留好了位置。
+
 <table>
   <tr>
     <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#collection"><img src="docs/readme/collection.jpg" width="100%" alt="角色收藏 · 换一张首页封面"><br><strong>角色收藏 · 换一张首页封面</strong></a></td>
-    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#runner"><img src="docs/readme/runner.jpg" width="100%" alt="幽灵行者 · 41 条关卡记录"><br><strong>幽灵行者 · 41 条关卡记录</strong></a></td>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#anime"><img src="docs/readme/anime.jpg" width="100%" alt="动漫收藏馆 · 从第一季看到剧场版"><br><strong>动漫收藏馆 · 从第一季看到剧场版</strong></a></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#r6-highlights"><img src="docs/readme/clips.jpg" width="100%" alt="Apex 与 R6 · 排位相册和六段高光"><br><strong>Apex 与 R6 · 排位相册和六段高光</strong></a></td>
-    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#anime"><img src="docs/readme/anime.jpg" width="100%" alt="动漫收藏馆 · 从第一季看到剧场版"><br><strong>动漫收藏馆 · 从第一季看到剧场版</strong></a></td>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#runner"><img src="docs/readme/runner.jpg" width="100%" alt="幽灵行者 · 41 条关卡记录"><br><strong>幽灵行者 · 41 条关卡记录</strong></a></td>
   </tr>
 </table>
 
 **选一张封面。** 首页用 C.C. 的插画，配上七草荠的粉蓝夜色。你也可以换成七草荠、牧濑红莉栖或黑崎一护。点开喜欢的图，就能把它设成这次浏览的首页封面。
 
-**翻翻我的战绩。** Apex 的四张截图按赛季排列，点开就能看到当时的排名。再往下是我收在 Medal 里的[六段 R6 高光](https://hym051230.github.io/#r6-highlights)。想看《幽灵行者》的成绩，可以在普通、硬核和赫尔计划之间切换。最短用时和最少死亡分开记录。
-
 **挑一部番。** 书架上放的是第一季，点开就能按年份翻到续作和剧场版。再点一张海报，可以去 Bangumi 或作品官网看看。
+
+**翻翻我的战绩。** Apex 的四张截图按赛季排列，点开就能看到当时的排名。再往下是我收在 Medal 里的[六段 R6 高光](https://hym051230.github.io/#r6-highlights)。想看《幽灵行者》的成绩，可以在普通、硬核和赫尔计划之间切换。最短用时和最少死亡分开记录。
 
 > 点主页右上角的时钟，或直接[打开世界线仪表](https://hym051230.github.io/#worldline)。跟着灯管下的提示切换，看看能抵达哪条世界线。
 
@@ -54,7 +57,7 @@
   <img src="docs/readme/js.svg" alt="JavaScript" height="30">
 </p>
 
-下载项目后双击 [index.html](index.html) 就能打开。图片和字体随网页一起保存，查看外部战绩或番剧详情需要联网。右上角可以切换中文、English 和日本語。深夜模式默认按当地时间在 22:00 至次日 06:00 开启。
+下载项目后双击 [index.html](index.html) 就能打开。图片、字体和视频随网页一起保存，查看外部战绩或番剧详情需要联网。右上角可以切换中文、English 和日本語。深夜模式默认按当地时间在 22:00 至次日 06:00 开启。
 
 R6 高光保留了游戏声、队内语音和我的麦克风录音。点开才加载，关闭播放器就会停止播放。
 
@@ -76,8 +79,9 @@ R6 高光保留了游戏声、队内语音和我的麦克风录音。点开才�
 </details>
 
 <details>
-<summary>图片与字体来源</summary>
+<summary>图片、视频与字体来源</summary>
 
+- 《在你消失的夏天》是我用《命运石之门》画面剪的 MAD，封面取自片中。
 - Apex、原神和幽灵行者截图来自本人提供的画面。R6 截图取自本机保留的 1024 × 409 原始横幅。六段 R6 高光来自我的 Medal 录屏。
 - 装备图片来自 [Gearz 个人页](https://gearz.gg/Cyrene)。番剧封面来自本机 Kazumi 收藏、Bangumi 与各作品官网。各条目的详情链接见 [series.js](series.js)。部分特别篇使用官方蓝光插图或剧照。另参考 [BLEACH 20 周年](https://bleach-anime.com/20th/)、[芙莉莲续作公告](https://frieren-anime.jp/news/5417/)及[咒术回战续作公告](https://jujutsukaisen.jp/news/20261219_01.php)。
 - 《进击的巨人》的海报来自 [Bangumi](https://bgm.tv/subject/55770)，8 集 OAD 的剧照来自 [Bandai Channel](https://www.b-ch.com/titles/7608/)，集名参照[官方 OAD 目录](https://shingeki.tv/final/product/oad/)。

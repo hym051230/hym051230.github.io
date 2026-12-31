@@ -24,11 +24,14 @@
   <link rel="stylesheet" href="./archive.css?v=awake-r6">
   <link rel="stylesheet" href="./series.css">
   <link rel="stylesheet" href="./worldline.css?v=worldline-1">
+  <link rel="stylesheet" href="./mad.css?v=mad-1">
   <script defer src="./worldline.js?v=worldline-1"></script>
   <script defer src="./records.js?v=awake-r6"></script>
-  <script defer src="./main.js?v=cc-2"></script>
+  <script defer src="./cast.js?v=mad-1"></script>
+  <script defer src="./main.js?v=mad-1"></script>
   <script defer src="./series.js?v=titan-1"></script>
   <script defer src="./archive.js?v=titan-1"></script>
+  <script defer src="./mad.js?v=mad-1"></script>
 </head>
 <body>
   <svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -50,11 +53,12 @@
       </button>
       <nav id="navigation" aria-label="站内导航">
         <a href="#home" aria-current="location" data-en="Home" data-ja="ホーム">首页</a>
+        <a href="#mad" lang="en">MAD</a>
+        <a href="#collection" data-en="Favorites" data-ja="推し">角色收藏</a>
+        <a href="#anime" data-en="Anime" data-ja="アニメ">番剧</a>
         <a href="#rank" aria-label="FPS Gameplay">FPS</a>
         <a href="#runner" data-en="Ghostrunner" data-ja="ゴーストランナー">幽灵行者</a>
         <a href="#genshin" data-en="Genshin" data-ja="原神">原神</a>
-        <a href="#collection" data-en="Favorites" data-ja="推し">角色收藏</a>
-        <a href="#anime" data-en="Anime" data-ja="アニメ">番剧</a>
         <a href="#setup" data-en="Gear" data-ja="デバイス">装备</a>
       </nav>
       <div class="tools">
@@ -126,6 +130,35 @@
           <div class="thumbs" role="group" aria-label="切换首页角色插画"></div>
         </div>
       </div>
+    </section>
+    <section id="mad" class="page-part" aria-labelledby="mad-title">
+      <div class="section-title">
+        <svg aria-hidden="true"><use href="#glint"/></svg><h2 id="mad-title" data-en="MAD Theater" data-ja="MAD シアター">MAD 放映室</h2>
+        <a class="mad-link" href="./mad/"><span data-en="Theater page" data-ja="専用ページ">独立播放页</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <div id="mad-theater">
+        <a href="./mad/">《在你消失的夏天》 by 往事却寻</a>
+      </div>
+    </section>
+    <section id="collection" class="page-part" aria-labelledby="album-title">
+      <div class="section-title">
+        <svg><use href="#glint"/></svg><h2 id="album-title" data-en="Favorite characters" data-ja="推しキャラ">角色收藏</h2><small lang="en">FAVORITES</small>
+      </div>
+      <div id="portraits"></div>
+    </section>
+    <section id="anime" class="page-part" aria-labelledby="anime-title">
+      <div class="section-title">
+        <svg><use href="#glint"/></svg><h2 id="anime-title" data-en="Anime shelf" data-ja="アニメコレクション">动漫收藏馆</h2><small lang="en">KAZUMI</small>
+      </div>
+      <div class="shelf-tools">
+        <p id="shelfCount"></p>
+        <div class="segmented">
+          <button data-sort="picks" aria-pressed="true" data-en="My picks" data-ja="おすすめ">精选</button>
+          <button data-sort="year" aria-pressed="false" data-en="Newest first" data-ja="新しい順">按年份</button>
+        </div>
+      </div>
+      <div id="shelf"></div>
+      <button id="expandShelf" aria-controls="shelf" aria-expanded="false"></button>
     </section>
     <section id="rank" class="page-part" aria-labelledby="rank-title">
       <div class="section-title">
@@ -215,26 +248,6 @@
           <div id="shotStrip"></div>
         </div>
       </div>
-    </section>
-    <section id="collection" class="page-part" aria-labelledby="album-title">
-      <div class="section-title">
-        <svg><use href="#glint"/></svg><h2 id="album-title" data-en="Favorite characters" data-ja="推しキャラ">角色收藏</h2><small lang="en">FAVORITES</small>
-      </div>
-      <div id="portraits"></div>
-    </section>
-    <section id="anime" class="page-part" aria-labelledby="anime-title">
-      <div class="section-title">
-        <svg><use href="#glint"/></svg><h2 id="anime-title" data-en="Anime shelf" data-ja="アニメコレクション">动漫收藏馆</h2><small lang="en">KAZUMI</small>
-      </div>
-      <div class="shelf-tools">
-        <p id="shelfCount"></p>
-        <div class="segmented">
-          <button data-sort="picks" aria-pressed="true" data-en="My picks" data-ja="おすすめ">精选</button>
-          <button data-sort="year" aria-pressed="false" data-en="Newest first" data-ja="新しい順">按年份</button>
-        </div>
-      </div>
-      <div id="shelf"></div>
-      <button id="expandShelf" aria-controls="shelf" aria-expanded="false"></button>
     </section>
     <section id="setup" class="page-part" aria-labelledby="gear-title">
       <div class="section-title">

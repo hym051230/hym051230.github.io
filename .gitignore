@@ -1,5 +1,5 @@
 # Still Awake? · Public site assets
-# Only the six approved recordings below belong in the public archive.
+# Allow only the six R6 highlights and the selected MAD web edit.
 *.mp4
 !/assets/clips/lair.mp4
 !/assets/clips/kafe.mp4
@@ -7,6 +7,7 @@
 !/assets/clips/coastline.mp4
 !/assets/clips/villa.mp4
 !/assets/clips/chalet.mp4
+!/assets/mad/summer.mp4
 *.mov
 *.mkv
 *.webm

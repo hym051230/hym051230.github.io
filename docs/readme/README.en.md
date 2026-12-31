@@ -9,6 +9,7 @@
 <p align="center">I’m done with ranked for the night, but I’m still wide awake. Grab a drink and join me by the vending machine.</p>
 <p align="center">
   <a href="https://hym051230.github.io/"><strong>🌙 Visit my website</strong></a>
+  &nbsp; · &nbsp; <a href="https://hym051230.github.io/#mad">MAD Theater</a>
   &nbsp; · &nbsp; <a href="https://hym051230.github.io/#genshin">Teyvat album</a>
   &nbsp; · &nbsp; <a href="https://hym051230.github.io/#setup">My gear</a>
 </p>
@@ -29,24 +30,26 @@ On the [homepage](https://hym051230.github.io/), choose **EN** in the top right 
 
 ## What are you in the mood for?
 
+**Watch a fan edit.** The [MAD Theater](https://hym051230.github.io/#mad) sits just below the cover. Pick Kurisu Makise to watch [*The Summer You Disappeared*](https://hym051230.github.io/mad/), my looping recut of Okabe and Kurisu’s story in *Steins;Gate* (01:31 · 1080p). I kept the original audio and added optional Chinese subtitles. I’ve saved spots for Nazuna, Ichigo and C.C. too.
+
 <table>
   <tr>
     <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#collection"><img src="collection.jpg" width="100%" alt="The four character portraits"><br><strong>Pick a cover</strong></a></td>
-    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#runner"><img src="runner.jpg" width="100%" alt="Ghostrunner level times and death counts"><br><strong>Ghostrunner · 41 level records</strong></a></td>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#anime"><img src="anime.jpg" width="100%" alt="First-season posters on my anime shelf"><br><strong>Anime · From season one to the movies</strong></a></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#r6-highlights"><img src="clips.jpg" width="100%" alt="Apex ranked screenshots and Rainbow Six Siege highlights"><br><strong>Apex ranks &amp; six R6 clips</strong></a></td>
-    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#anime"><img src="anime.jpg" width="100%" alt="First-season posters on my anime shelf"><br><strong>Anime · From season one to the movies</strong></a></td>
+    <td width="50%" align="center" valign="top"><a href="https://hym051230.github.io/#runner"><img src="runner.jpg" width="100%" alt="Ghostrunner level times and death counts"><br><strong>Ghostrunner · 41 level records</strong></a></td>
   </tr>
 </table>
 
 **Make the cover yours.** The homepage pairs C.C. with Nazuna’s pink and blue night palette. You can also choose Nazuna Nanakusa, Kurisu Makise or Ichigo Kurosaki. Open a portrait, browse with **Next image**, then choose **Use as cover** to keep that illustration on the homepage for this visit.
 
+**Find a show.** On my [anime shelf](https://hym051230.github.io/#anime), select **Show all 12 series** to browse the collection. Each first-season cover opens a timeline of sequels, specials and films. Select a poster to visit Bangumi or the show’s official site.
+
 **See how my games went.** Open any of the four [Apex screenshots](https://hym051230.github.io/#rank) to see my rank that day. I saved [six Rainbow Six Siege highlights](https://hym051230.github.io/#r6-highlights) in Medal, complete with game audio, team comms and my mic. Clips only load when you play them. Choose **Next clip** to keep watching or close the player to stop.
 
 **Compare my Ghostrunner runs.** Open [Ghostrunner](https://hym051230.github.io/#runner), select **Stage records**, then switch between **Classic**, **Hardcore** and **Project_Hel**. My fastest run isn’t always my cleanest, so I keep separate records for **Best time** and **Fewest deaths**.
-
-**Find a show.** On my [anime shelf](https://hym051230.github.io/#anime), select **Show all 12 series** to browse the collection. Each first-season cover opens a timeline of sequels, specials and films. Select a poster to visit Bangumi or the show’s official site.
 
 > **Still awake?** Try the clock in the top right, or [open the world line meter](https://hym051230.github.io/#worldline). Wait for the digits to settle, then choose **Shift world line**. The lights below the tubes will guide you from there.
 
@@ -75,6 +78,7 @@ The site supports Chinese, English and Japanese. By default, **Midnight mode** t
 <details>
 <summary>Images, recordings and fonts</summary>
 
+- I edited *The Summer You Disappeared* using footage from *Steins;Gate*. The poster is a still from the edit.
 - The Apex, Genshin Impact and Ghostrunner screenshots are mine. The R6 rank image comes from my original 1024 × 409 banner. I recorded the six R6 clips with Medal.
 - Gear photos come from [my Gearz profile](https://gearz.gg/Cyrene). Anime covers come from my Kazumi library, Bangumi and official series sites. Some specials use Blu-ray art or stills. See [series.js](../../series.js) for individual links, plus the [BLEACH 20th anniversary site](https://bleach-anime.com/20th/), [Frieren announcement](https://frieren-anime.jp/news/5417/) and [Jujutsu Kaisen announcement](https://jujutsukaisen.jp/news/20261219_01.php).
 - *Attack on Titan* posters come from [Bangumi](https://bgm.tv/subject/55770). The eight OAD entries use stills from [Bandai Channel](https://www.b-ch.com/titles/7608/) and follow the [official episode list](https://shingeki.tv/final/product/oad/).
