@@ -1,7 +1,7 @@
 <p align="center"><a href="../../README.md">简体中文</a> &nbsp;·&nbsp; <strong>English</strong></p>
 
 <p align="center">
-  <a href="https://hym051230.github.io/"><img src="../../assets/night.jpg" alt="Still Awake? · Nazuna Nanakusa by a vending machine at night" width="100%"></a>
+  <a href="https://hym051230.github.io/"><img src="../../assets/night.jpg" alt="Still Awake? · C.C. under a starry sky" width="100%"></a>
 </p>
 
 <h1 align="center">Still Awake? · hym.H&amp;h</h1>
@@ -40,7 +40,7 @@ On the [homepage](https://hym051230.github.io/), choose **EN** in the top right 
   </tr>
 </table>
 
-**Make the cover yours.** Pick Nazuna Nanakusa, Kurisu Makise, Ichigo Kurosaki or C.C. to change the colors across the site. Open a portrait, browse with **Next image**, then choose **Use as cover** to keep that illustration on the homepage for this visit.
+**Make the cover yours.** The homepage pairs C.C. with Nazuna’s pink and blue night palette. You can also choose Nazuna Nanakusa, Kurisu Makise or Ichigo Kurosaki. Open a portrait, browse with **Next image**, then choose **Use as cover** to keep that illustration on the homepage for this visit.
 
 **See how my games went.** Open any of the four [Apex screenshots](https://hym051230.github.io/#rank) to see my rank that day. I saved [six Rainbow Six Siege highlights](https://hym051230.github.io/#r6-highlights) in Medal, complete with game audio, team comms and my mic. Clips only load when you play them. Choose **Next clip** to keep watching or close the player to stop.
 

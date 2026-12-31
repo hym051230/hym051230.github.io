@@ -1,7 +1,7 @@
 <p align="center"><strong>简体中文</strong> &nbsp;·&nbsp; <a href="docs/readme/README.en.md">English</a></p>
 
 <p align="center">
-  <a href="https://hym051230.github.io/"><img src="assets/night.jpg" alt="Still Awake? · 七草荠坐在夜色里的自动售货机旁" width="100%"></a>
+  <a href="https://hym051230.github.io/"><img src="assets/night.jpg" alt="Still Awake? · 星空下的 C.C." width="100%"></a>
 </p>
 
 <h1 align="center">Still Awake? · hym.H&amp;h</h1>
@@ -38,7 +38,7 @@
   </tr>
 </table>
 
-**选一张封面。** 从七草荠、牧濑红莉栖、黑崎一护和 C.C. 中选一位，整页的颜色会跟着变。点开喜欢的图，就能把它设成这次浏览的首页封面。
+**选一张封面。** 首页用 C.C. 的插画，配上七草荠的粉蓝夜色。你也可以换成七草荠、牧濑红莉栖或黑崎一护。点开喜欢的图，就能把它设成这次浏览的首页封面。
 
 **翻翻我的战绩。** Apex 的四张截图按赛季排列，点开就能看到当时的排名。再往下是我收在 Medal 里的[六段 R6 高光](https://hym051230.github.io/#r6-highlights)。想看《幽灵行者》的成绩，可以在普通、硬核和赫尔计划之间切换。最短用时和最少死亡分开记录。
 

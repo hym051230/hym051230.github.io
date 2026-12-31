@@ -11,7 +11,7 @@ const cast = [
     images:['kurisu.png','kurisu-alt.jpg'] },
   { id:'mugetsu', zh:['黑崎一护','BLEACH · 无月'], en:['Ichigo Kurosaki','BLEACH · Mugetsu'], ja:['黒崎一護','BLEACH · 無月'],
     images:['mugetsu.png','ichigo-alt.jpg'] },
-  { id:'cc', zh:['C.C.','反叛的鲁路修'], en:['C.C.','Code Geass'], ja:['C.C.','コードギアス'],
+  { id:'cc', theme:'nazuna', zh:['C.C.','反叛的鲁路修'], en:['C.C.','Code Geass'], ja:['C.C.','コードギアス'],
     images:['cc-stars.jpg','cc-revival.jpg','cc-hope.jpg','cc-shield.jpg'] }
 ];
 let lang = 'zh';
@@ -21,7 +21,8 @@ try {
 } catch {}
 const t = (zh,en,ja) => ({zh,en,ja})[lang];
 const path = file => './assets/' + file;
-let current = cast[0], index = 0;
+let current = cast.find(scene => scene.id === hero.dataset.scene) || cast[0];
+let index = 0;
 let selected, selectedIndex, focusBack;
 const tabs = [], portraits = [];
 
@@ -79,7 +80,7 @@ async function reveal(scene,file) {
   layer.querySelector('img').replaceWith(image);
   active.classList.add('leaving');
   active.after(layer);
-  document.documentElement.dataset.theme = scene.id;
+  document.documentElement.dataset.theme = scene.theme || scene.id;
   if (!reduced.matches && layer.animate) {
     const fade = layer.animate([{opacity:0},{opacity:1}],{
       duration:620, easing:'cubic-bezier(.27,.04,.2,1)'

@@ -11,10 +11,6 @@
   --accent:#f1f4ff; --edge:#e48b7a; --base:#0c0c12; --mist:#31323b;
   --shadow:#50525a; --silk:#dadce5; --glow:#bfc1cd;
 }
-:root[data-theme="cc"] {
-  --accent:#ccf68d; --edge:#ffdb8a; --base:#101622; --mist:#393551;
-  --shadow:#385150; --silk:#f0f5e6; --glow:#99d96c;
-}
 :root {
   --sky:var(--base); --lavender:var(--accent);
   --text-soft:color-mix(in srgb,var(--silk),#8992a3 32%);
@@ -57,7 +53,7 @@ body::after {z-index:-1;}
 .backdrop[data-scene=kurisu] .art {background:radial-gradient(ellipse at 40% 78%,#432416,#160f13 60%);}
 .backdrop[data-scene=kurisu] .art::after {background:linear-gradient(90deg,#1b1012e0,#361a174f 40%,transparent 70%),linear-gradient(0deg,#150d13f7,transparent 32%,transparent 77%,#1c141791);}
 .backdrop[data-scene=mugetsu] .art::after {background:linear-gradient(90deg,#08080bea,#12121896 40%,transparent 82%),linear-gradient(0deg,#05060ae6,transparent 36%,transparent 81%,#0007);}
-.backdrop[data-scene=cc] .art::after {background:linear-gradient(90deg,var(--base) 7%,#101622e0 31%,transparent 68%),linear-gradient(0deg,var(--base),#101622de 13%,transparent 37%,transparent 83%,#10162282);}
+.backdrop[data-scene=cc] .art::after {background:linear-gradient(90deg,var(--base) 7%,#0c1028e0 31%,transparent 68%),linear-gradient(0deg,var(--base),#0c1028de 13%,transparent 37%,transparent 83%,#0c102882);}
 .backdrop::after {content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,#01031980,#0a083021 66%,#01031851);opacity:0;transition:opacity .85s;}
 [data-night=on] .backdrop::after {opacity:.62;}
 .hero::before {background-image:radial-gradient(ellipse 40% 50% at 17% 40%,color-mix(in srgb,var(--glow) 10%,transparent),transparent),radial-gradient(#ced9ff1f .7px,transparent 1px);}
