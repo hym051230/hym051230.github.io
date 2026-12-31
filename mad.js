@@ -7,9 +7,16 @@
   const films = [
     {
       id: 'nazuna', character: 'nazuna', series: 'CALL OF THE NIGHT', duration: '01:07',
+      bilingual: true, version: 'bilingual',
       zh: ['夜里见·七草荠', '彻夜之歌'],
       en: ['See You After Dark', 'Nazuna Nanakusa'],
-      ja: ['夜に会おう', '七草ナズナ']
+      ja: ['また、夜に。', '七草ナズナ']
+    },
+    {
+      id: 'reply', character: 'nazuna', series: 'CALL OF THE NIGHT', duration: '02:04', bilingual: true,
+      zh: ['收到请回答·七草荠', '彻夜之歌', '精修版'],
+      en: ['Please Respond', 'Nazuna Nanakusa', 'Final cut'],
+      ja: ['聞こえたら、応えて', '七草ナズナ', 'ブラッシュアップ版']
     },
     {
       id: 'summer', character: 'kurisu', series: 'STEINS;GATE', duration: '01:31',
@@ -146,9 +153,15 @@
       works.setAttribute('aria-label', name + ' MAD');
       list.forEach(f => {
         const b = document.createElement('button');
-        b.textContent = f[language][0];
+        const name = f[language][0];
+        b.setAttribute('aria-label', name);
+        b.innerHTML = '<img alt=""><span><strong></strong><small></small></span>';
+        b.querySelector('img').src = base + 'mad/' + f.id + '.jpg';
+        b.querySelector('strong').textContent = name.split('·')[0];
+        b.querySelector('small').textContent = f.duration;
         b.setAttribute('aria-pressed', String(f === film));
         b.onclick = () => {
+          if (film === f) return;
           choose(character, f);
           works.querySelector('[aria-pressed="true"]').focus({preventScroll:true});
         };

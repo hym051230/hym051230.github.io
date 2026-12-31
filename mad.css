@@ -52,9 +52,20 @@
 .mad-duration:empty {display:none}
 .mad-now, .mad-works {margin-top:14px; font-size:.94rem; color:var(--silk); justify-content:space-between}
 .mad-now button {color:var(--accent); white-space:nowrap}
-.mad-works {display:flex; gap:12px; flex-wrap:wrap; justify-content:start}
-.mad-works button {padding:.5em 1em; border-radius:8px; background:var(--raised)}
-.mad-works [aria-pressed=true] {color:var(--accent)}
+.mad-works {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(8px,1vw,14px); container-type:inline-size}
+.mad-works button {
+  display:flex; align-items:center; gap:clamp(8px,1.6cqw,18px); padding:clamp(6px,1cqw,10px);
+  border:1px solid var(--line); border-radius:12px; text-align:left; background:var(--raised)
+}
+.mad-works img {width:clamp(42px,13cqw,110px); aspect-ratio:16/9; object-fit:cover; object-position:70% center; border-radius:6px}
+.mad-works strong {font-size:clamp(.79rem,2.35cqw,1.05rem); line-height:1.2; display:block; text-wrap:balance}
+.mad-works small {display:block; margin-top:4px; color:var(--text-soft); font:clamp(.69rem,1.8cqw,.85rem)/1.1 Consolas,monospace}
+.mad-works button:hover {border-color:var(--accent)}
+.mad-works [aria-pressed=true] {border-color:var(--accent); color:var(--accent); background:color-mix(in srgb,var(--accent) 10%,var(--raised))}
+@container (max-width:450px) {
+  .mad-works img {aspect-ratio:1.2}
+  .mad-works strong:lang(ja), .mad-works strong:lang(en) {font-size:.75rem}
+}
 .mad-people {display:grid; grid-template-rows:repeat(4,1fr); gap:clamp(9px,1vw,15px); aspect-ratio:16 / calc(9 * 2.65); width:100%}
 .mad-person {
   display:flex; align-items:center; gap:clamp(12px,1.35vw,22px); padding:10px 6%; text-align:left;
