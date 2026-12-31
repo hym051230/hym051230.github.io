@@ -48,7 +48,7 @@
   </tr>
 </table>
 
-**今晚先去见谁？** 在[角色收藏](https://hym051230.github.io/#collection)点一张卡片，就能走进[七草荠](https://hym051230.github.io/characters/nazuna.html)、[牧濑红莉栖](https://hym051230.github.io/characters/kurisu.html)、[黑崎一护](https://hym051230.github.io/characters/ichigo.html)或 [C.C.](https://hym051230.github.io/characters/cc.html) 的独立页面。除了人物简介和关系，我还写下了几段回忆。点「偏爱的一帧」或「MAD 分镜」里的画面，就能从那一刻看起。
+**今晚先去见谁？** 在[角色收藏](https://hym051230.github.io/#collection)点一张卡片，就能走进[七草荠](https://hym051230.github.io/characters/nazuna.html)、[牧濑红莉栖](https://hym051230.github.io/characters/kurisu.html)、[黑崎一护](https://hym051230.github.io/characters/ichigo.html)或 [C.C.](https://hym051230.github.io/characters/cc.html) 的独立页面。点开角色档案，切换图片下方的三个标题，看看每个人不同的一面。一护的五种形态各有两张原番画面，点开可以看大图。点「偏爱的一帧」或「MAD 分镜」里的画面，就能从那一刻看起。
 
 **带上夜游护照。** 每个角色页都藏着一枚印章。进度只保存在这台设备的当前浏览器里。
 

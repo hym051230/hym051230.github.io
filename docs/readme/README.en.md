@@ -50,7 +50,7 @@ On the [homepage](https://hym051230.github.io/), choose **EN** in the top right 
   </tr>
 </table>
 
-**Who’s up tonight?** Visit [Nazuna Nanakusa](https://hym051230.github.io/characters/nazuna.html), [Kurisu Makise](https://hym051230.github.io/characters/kurisu.html), [Ichigo Kurosaki](https://hym051230.github.io/characters/ichigo.html) or [C.C.](https://hym051230.github.io/characters/cc.html) from [my favorites](https://hym051230.github.io/#collection). Each page has a profile, key relationships and a few of my memories. Pick **Favorite frame** or a shot under **MAD cuts** to start watching from that moment.
+**Who’s up tonight?** Visit [Nazuna Nanakusa](https://hym051230.github.io/characters/nazuna.html), [Kurisu Makise](https://hym051230.github.io/characters/kurisu.html), [Ichigo Kurosaki](https://hym051230.github.io/characters/ichigo.html) or [C.C.](https://hym051230.github.io/characters/cc.html) from [my favorites](https://hym051230.github.io/#collection). Each profile pairs three scenes with short character sketches. Select a title below the picture to switch scenes. Ichigo’s five forms each have a pair of anime stills you can open at full size. Pick **Favorite frame** or a shot under **MAD cuts** to start watching from that moment.
 
 **Bring your night passport.** There’s one stamp to find on each page. Your progress stays in this browser on this device.
 

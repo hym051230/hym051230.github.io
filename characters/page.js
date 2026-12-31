@@ -181,8 +181,9 @@
     }));
     return [...window.storyFrames[id].map((r,i)=>({src:frame(i+1),title:tr(r.title),note:tr(r.note)})),...gallery];
   }
-  function photo(n){
-    const list=images();
+  function photo(n,subset){
+    const all=images();
+    const list=subset?subset.map(i=>all[i-1]):all;
     at=(n-1+list.length)%list.length;
     const item=list[at];
     view.setAttribute('aria-label',item.title);
@@ -192,7 +193,7 @@
           <button class="prev"></button><span></span><button class="next"></button></div>`;
       const prev=view.querySelector('.prev'),next=view.querySelector('.next');
       prev.textContent=t('上一张','Previous','前の一枚');next.textContent=t('下一张','Next','次の一枚');
-      prev.onclick=()=>photo(at);next.onclick=()=>photo(at+2);
+      prev.onclick=()=>photo(at,subset);next.onclick=()=>photo(at+2,subset);
       view.showModal();
     }
     const large=view.querySelector('.photo');
@@ -203,7 +204,9 @@
       `<a class="solid" href="../index.html?cover=${encodeURIComponent(item.cover)}#home">${t('设为首页封面','Use as home cover','ホームの表紙にする')}</a>`:item.note;
   }
   view.addEventListener('keydown',e=>{
-    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();photo(at+(e.key==='ArrowRight'?2:0))}
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+      e.preventDefault();view.querySelector(e.key==='ArrowRight'?'.next':'.prev').click();
+    }
   });
   function cuts(f){
     const film=films[f];
@@ -212,21 +215,66 @@
       <p>${tr(film.note)}</p><a class="subtle" href="${filmPage(f)}">${icon('film')} ${t('独立播放页','Theater page','専用ページ')}</a></div></div>
       <div class="filmstrip">${film.points.map(([sec,...labels],n)=>`<button data-movie="${f}" data-sec="${sec}">${pic(cut(f,n))}<span><time>${fmt(sec)}</time> ${tr(labels)}</span></button>`).join('')}</div></article>`;
   }
+  let selectedFacet=0;
   function bio(){
+    const [label,value]=person.detail;
+    const alias=t(person.reading,person.original,id==='cc'?person.reading:person.name);
+    const facts=[
+      [t('身份','Role','肩書き'),tr(person.role)],
+      [t('日语声优','Japanese voice','声優'),tr(person.voice)],
+      [tr(label),tr(value)],
+      [t('关联人物','Key characters','関連人物'),person.ties.map(tr).join('　·　')]
+    ];
+    const [n,,story]=person.facets[selectedFacet];
+    const alt=tr(window.storyFrames[id][n-1].title);
     return `<div class="bio">
-      <button class="bio-pic" data-art="2">${pic(frame(2),who(id))}${icon('expand')}</button>
-      <div><h3>${who(id)}</h3><p>${tr(person.about)}</p>
-        <dl>${person.ties.map(([name,note,ref])=>`<div><dt>${ref?'<a target="_blank" rel="noopener noreferrer" href="'+ref+'">'+tr(name)+'</a>':tr(name)}</dt><dd>${tr(note)}</dd></div>`).join('')}</dl>
+      <article class="bio-main">
+        <div class="bio-id"><h3>${who(id)}</h3><span>${alias}</span></div>
+        <p>${tr(person.about)}</p>
+        <dl>${facts.map(([key,val])=>`<div><dt>${key}</dt><dd>${val}</dd></div>`).join('')}</dl>
         <div class="bio-links"><a class="solid" href="${series(id)}">${icon('book')}${t('在收藏馆看全系列','Full series on the shelf','全シリーズを見る')}</a>
-        <a class="subtle" target="_blank" rel="noopener noreferrer" href="${person.source}">${t('官方资料','Official profiles','公式資料')}</a></div></div></div>`;
+        <a class="subtle" target="_blank" rel="noopener noreferrer" href="${person.source}">${t('官方资料','Official profiles','公式資料')}</a></div>
+      </article>
+      <section class="bio-scenes" aria-label="${t('角色侧写','Character sketches','人物スケッチ')}">
+        <button class="bio-pic" data-art="${n}">${pic(frame(n),alt)}${icon('expand')}</button>
+        <div class="bio-choices" role="group" aria-label="${t('切换片段','Choose a scene','場面を選ぶ')}">
+        ${person.facets.map(([,title],i)=>`<button type="button" aria-controls="bio-text" aria-pressed="${i===selectedFacet}">${tr(title)}</button>`).join('')}</div>
+        <p id="bio-text" aria-live="polite" aria-atomic="true">${tr(story)}</p>
+      </section>
+    </div>`;
+  }
+  function bindBio(area){
+    const image=area.querySelector('.bio-pic');
+    const choices=area.querySelectorAll('.bio-choices button');
+    choices.forEach((button,i)=>{
+      button.onclick=()=>{
+        if(selectedFacet===i)return;
+        selectedFacet=i;
+        const [n,,story]=person.facets[i];
+        image.dataset.art=n;
+        image.querySelector('img').src=frame(n);
+        image.querySelector('img').alt=tr(window.storyFrames[id][n-1].title);
+        choices.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));
+        area.querySelector('#bio-text').textContent=tr(story);
+      };
+      button.onkeydown=e=>{
+        const step=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+        if(!step)return;
+        e.preventDefault();
+        const next=choices[(i+choices.length+step)%choices.length];
+        next.focus({preventScroll:true});
+        next.click();
+      };
+    });
   }
   function gallery(){
     const list=images();
-    return [[list.slice(6),6,t('首页插画','Cover art','表紙イラスト')],[list.slice(0,6),0,t('动画原帧','Anime stills','アニメの場面')]].map(([group,offset,title])=>`<section class="gallery-group">
+    const count=window.storyFrames[id].length;
+    return [[list.slice(count),count,t('首页插画','Cover art','表紙イラスト')],[list.slice(0,count),0,t('动画原帧','Anime stills','アニメの場面')]].map(([group,offset,title])=>`<section class="gallery-group">
       <h3>${title}</h3><div class="gallery">${group.map((item,i)=>`<button data-art="${offset+i+1}">${pic(item.src,item.title)}${icon('expand')}</button>`).join('')}</div></section>`).join('');
   }
   function memories(){
-    return `<div class="memories">${window.storyFrames[id].slice(3).map((m,n)=>`<article>
+    return `<div class="memories">${window.storyFrames[id].slice(3,6).map((m,n)=>`<article>
       <button data-art="${n+4}">${pic(frame(n+4),tr(m.title))}${icon('expand')}</button>
       <h3>${tr(m.title)}</h3><p>${tr(m.note)}</p></article>`).join('')}</div>`;
   }
@@ -291,7 +339,10 @@
     if(which==='explore'){
       window.rooms[id]({area,t,lang,state,save,earn,frame,photo,openFilm,signal:controller.signal,
         worldline:()=>window.openWorldline(),setLine:changeLine});
-    }else area.innerHTML=draw[which]();
+    }else{
+      area.innerHTML=draw[which]();
+      if(which==='profile')bindBio(area);
+    }
   }
   window.addEventListener('hashchange',()=>{
     if(!person)return;

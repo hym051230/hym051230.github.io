@@ -1,5 +1,4 @@
-// Array order follows assets/stories/<id>-1.jpg through <id>-6.jpg.
-// The last three frames in each collection also appear in Memories.
+// Array order follows assets/stories/<id>-<n>.jpg. Frames 4–6 also appear in Memories.
 window.storyFrames = {
   // 夜里见 00:36.87, 00:17.08, 00:23.49, 00:05.36 · 收到请回答 01:46.96, 00:12.53
   nazuna: [
@@ -152,6 +151,64 @@ window.storyFrames = {
         'Against the white light, Ichigo holds a blade in each hand. The long and short silhouettes finally share the frame.',
         '白い光の中、一護の両手には一本ずつ刀がある。長い刃と短い刃の輪郭がようやく一つの画面に並ぶ。'
       ]
+      },
+      // BLEACH TV 058 · 11:58.35 / 12:01.62 / 13:25.44 / 19:43.20.
+      {
+        title: ['始解 · 斩月','Shikai · Zangetsu','始解 · 斬月'],
+        note: [
+          'TV 058 · 一护举起斩月，宽阔的刀身横过蓝天，刀柄上的白布在身后扬起。',
+          'TV 058 · Ichigo raises the broad blade of Zangetsu against the sky. White cloth unfurls from the hilt.',
+          'TV 058 · 一護が斬月を構える。幅広の刃が青空を横切り、柄の白い布が風になびく。'
+        ]
+      },
+      {
+        title: ['始解 · 横刀','Shikai · The reach of the blade','始解 · 刀を伸ばして'],
+        note: [
+          'TV 058 · 一护压低重心，一只手将斩月平举，刀尖和身后的白布几乎连成一条直线。',
+          'TV 058 · Ichigo lowers his stance. The tip of Zangetsu and the cloth behind him trace a single line.',
+          'TV 058 · 腰を落とし、片手で斬月を水平に構える。切っ先と背後の白い布が一直線に並ぶ。'
+        ]
+      },
+      {
+        title: ['卍解 · 黑刀','Bankai · The black blade','卍解 · 黒い刃'],
+        note: [
+          'TV 058 · 烟尘还没散去。一护披着黑色长衣，细长的天锁斩月垂在身侧。',
+          'TV 058 · Before the dust settles, Ichigo stands in a long black coat with Tensa Zangetsu at his side.',
+          'TV 058 · 土煙が残る中、黒い長衣をまとった一護の手元に細身の天鎖斬月が見える。'
+        ]
+      },
+      {
+        title: ['卍解 · 千本樱中','Bankai · Amid Senbonzakura','卍解 · 千本桜の中で'],
+        note: [
+          'TV 058 · 千本樱的花瓣在身边散开，一护手里的斩月已经变成一柄细长的黑刀。',
+          'TV 058 · As the petals of Senbonzakura scatter, a slim black sword rests in Ichigo’s hand.',
+          'TV 058 · 千本桜の花びらが舞う中、一護の手には細身の黒い刀がある。'
+        ]
+      },
+      // BLEACH TV 166 · 11:37.50 / TV 309 · 13:55.25 / TYBW 013 · 22:43.36
+      {
+        title: ['虚化 · 白色面具','Hollowfication · White mask','虚化 · 白い仮面'],
+        note: [
+          'TV 166 · 面具覆盖整张脸，暗红色的纹路从额头一直延伸到下颌。',
+          'TV 166 · Dark red stripes run down the full mask from brow to jaw.',
+          'TV 166 · 白い仮面が顔を覆い、額から顎にかけて暗い赤の模様が走る。'
+        ]
+      },
+      {
+        title: ['无月 · 黑焰','Mugetsu · Black flames','無月 · 黒い炎'],
+        note: [
+          'TV 309 · 黑焰自脚下腾起，长发向一侧飘开，身后只剩一片白。',
+          'TV 309 · Dark flames rise from his feet, his hair streaming sideways against a white sky.',
+          'TV 309 · 足元から黒い炎が立ちのぼり、白い空を背に長い髪がなびく。'
+        ]
+      },
+      {
+        title: ['双刀 · 交锋','Twin blades · Crossing edges','二刀 · 重なる刃'],
+        note: [
+          'TYBW 013 · 两柄斩月的刀刃交叠，接触处亮起一线蓝光。',
+          'TYBW 013 · A line of blue light appears where the two blades of Zangetsu meet.',
+          'TYBW 013 · 二振りの斬月が重なったところに青い光が走る。'
+        ]
     }
   ],
   // 再叫一次 00:57.97, 00:12.74, 01:24.45 · 共犯 00:16.86, 00:00.87, 01:13.87

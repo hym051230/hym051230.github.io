@@ -29,7 +29,7 @@ h1,h2,h3,p,dl,dd{margin:0}
 .brand img,.chip img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:50% 32%;border:1px solid var(--tone)}
 .bar nav{gap:clamp(14px,2.65vw,43px)}
 .bar nav a,.sections a{position:relative;font-weight:600;font-size:14px;color:var(--muted);padding:14px 0;transition:color .2s}
-.bar nav a:is(:hover,[aria-current]),.sections a:is(:hover,[aria-current]),.end a:hover,.ribbon a:hover,.subline a:hover,.bio dt a:hover{color:var(--tone)}
+.bar nav a:is(:hover,[aria-current]),.sections a:is(:hover,[aria-current]),.end a:hover,.ribbon a:hover,.subline a:hover{color:var(--tone)}
 .bar nav a[aria-current]:after,.sections a[aria-current]:after{content:"";position:absolute;bottom:4px;left:50%;translate:-50%;width:22px;height:2px;background:var(--tone);box-shadow:0 1px 8px var(--tone)}
 .tools{gap:18px}
 .languages button{font:600 12px/1 var(--font);color:var(--muted);width:32px;height:34px;border-radius:6px}
@@ -85,14 +85,50 @@ time,.serial,.hero-line{font-family:var(--mono);font-variant-numeric:tabular-num
 .headrow{gap:12px}
 .headrow h2,.cinema h2{font-size:clamp(22px,2.1vw,30px);line-height:1.35;font-weight:800}
 .headrow .si{width:24px;height:24px}
-.subtle,.subline a,.bio dt a{color:var(--tone);font-weight:600;font-size:14px}
-.subtle:hover,#my-stamp:hover,.subline a:hover,.bio dt a:hover{text-decoration:underline;text-underline-offset:4px}
-.bio,.cutintro,.secret-box{display:grid;gap:clamp(22px,4vw,64px);grid-template-columns:.9fr 1.1fr;align-items:center}
-.bio h3,.cutintro h3,.secret-box h3{font-size:25px;line-height:1.35}
-.bio p,.cutintro p,.memories p,.secret-box p,.cinema>p{color:var(--muted);line-height:1.85;margin:12px 0 16px}
-.bio dl{margin-bottom:24px}
-.bio dl>div{border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 2fr;align-items:baseline;gap:16px;padding:10px 0;font-size:14px}
-.bio-links{gap:18px}
+.subtle,.subline a{color:var(--tone);font-weight:600;font-size:14px}
+.subtle:hover,#my-stamp:hover,.subline a:hover{text-decoration:underline;text-underline-offset:4px}
+.cutintro,.secret-box{display:grid;gap:clamp(22px,4vw,64px);grid-template-columns:.9fr 1.1fr;align-items:center}
+.cutintro h3,.secret-box h3{font-size:25px;line-height:1.35}
+.cutintro p,.memories p,.secret-box p,.cinema>p{color:var(--muted);line-height:1.85;margin:12px 0 16px}
+/* Character portraits: fixed facts and three scenes, independent of the theater */
+.bio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.03fr);gap:clamp(28px,4vw,62px);align-items:start}
+.bio-main{grid-area:1/2}
+.bio-id{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px}
+.bio-id h3{font-size:clamp(26px,2.35vw,36px);letter-spacing:.01em;line-height:1.32}
+.bio-id span{font-size:.94rem;color:var(--tone);letter-spacing:.12em}
+.bio-main p,.bio-scenes p{font-size:1rem;line-height:1.92;color:#dddff2;text-wrap:pretty;margin:13px 0 0}
+.bio-main dl{margin:18px 0 23px;border-top:1px solid var(--line)}
+.bio-main dl>div{display:grid;grid-template-columns:minmax(6em,auto) 1fr;align-items:baseline;gap:14px;
+  padding:10px 0;border-bottom:1px solid var(--line);font-size:.97rem}
+.bio-main dt{color:var(--muted);font-size:.9rem}
+.bio-main:lang(en) dl>div{grid-template-columns:8.4em 1fr}
+.bio-main dd{font-weight:600;text-wrap:pretty}
+.bio-scenes{grid-area:1/1;min-width:0}
+.bio-scenes .bio-pic{display:block;cursor:zoom-in}
+.bio-scenes .bio-pic img{aspect-ratio:16/9;object-position:50% 40%}
+.bio-pic[data-art="7"] img{object-position:50% 0}
+.bio-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line);margin-top:6px}
+.bio-choices button{padding:12px 4px;color:var(--muted);font-size:.95rem;position:relative;font-weight:650}
+.bio-choices button:hover,.bio-choices button[aria-pressed=true]{color:var(--tone)}
+.bio-choices button[aria-pressed=true]:after{content:"";position:absolute;bottom:-1px;left:10%;width:80%;height:2px;
+  background:var(--tone);box-shadow:0 0 14px color-mix(in srgb,var(--tone) 42%,transparent)}
+.bio-links{gap:22px}
+@media(max-width:900px){
+  .bio{gap:22px}
+  .bio-main dl>div{grid-template-columns:5.4em 1fr;gap:8px}
+  .bio-main:lang(en) dl>div{grid-template-columns:6em 1fr}
+}
+@media(max-width:760px){
+  .bio{grid-template-columns:1fr;gap:28px}
+  .bio-main,.bio-scenes{grid-area:auto}
+  .bio-main p,.bio-scenes p{line-height:1.82}
+  .bio-choices button{font-size:.875rem}
+  .bio-id span{font-size:.875rem}
+  .bio-main dl{margin:14px 0 18px}
+  .bio-main dl>div{padding:8px 0;font-size:.94rem}
+  .bio-main dt{font-size:.875rem}
+  .bio-links{gap:16px}
+}
 .bio-pic,.gallery button,.memories button,.filmstrip button{position:relative;width:100%;overflow:hidden;border-radius:10px;background:#0e0f1f}
 .bio-pic img,.gallery img,.memories img,.filmstrip img{width:100%;object-fit:cover;aspect-ratio:16/9}
 .bio-pic .si,.gallery .si,.memories .si{bottom:11px;right:11px;border-radius:6px;border:0}
@@ -208,7 +244,7 @@ body:has(dialog[open]){overflow:hidden}
   .favimage{width:90px}
   .favtext>span{font-size:12px}
   .gallery,.filmstrip,.memories{gap:12px}
-  .bio,.cutintro{grid-template-columns:1fr 1.1fr;align-items:start}
+  .cutintro{grid-template-columns:1fr 1.1fr;align-items:start}
 }
 @media(max-width:760px){
   .wrap{width:91%}
@@ -235,8 +271,8 @@ body:has(dialog[open]){overflow:hidden}
   .headrow h2{font-size:20px}
   .headrow .si{width:17px;height:17px}
   #my-stamp{font-size:12px;gap:4px}
-  .bio,.cutintro,.secret-box,.memories{grid-template-columns:1fr;gap:16px}
-  .bio h3,.cutintro h3,.secret-box h3{font-size:21px}
+  .cutintro,.secret-box,.memories{grid-template-columns:1fr;gap:16px}
+  .cutintro h3,.secret-box h3{font-size:21px}
   .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
   .gallery .si{width:28px;height:28px;padding:6px;right:6px;bottom:6px}
   .filmstrip{gap:8px}

@@ -176,27 +176,27 @@
     const chapters = [
       {
         title:t('始解','Shikai','始解'), ep:'TV 020', url:source.training,
-        name:t('斩月','Zangetsu','斬月'), blade:'shikai',
+        name:t('斩月','Zangetsu','斬月'), blade:'shikai', photos:[7,8], frameEp:'TV 058',
         note:t('在浦原的特训中，一护听清了刀的名字。第一次喊出「斩月」，巨大的刀身便有了轮廓。',
           'During Urahara’s training, Ichigo finally hears his sword’s name. He calls out “Zangetsu” and the broad blade takes shape.',
           '浦原との特訓でようやく聞き取れた刀の名。「斬月」と叫ぶと、大きな刃が姿を現す。')
       },
       {
         title:t('卍解','Bankai','卍解'), ep:'TV 058', url:source.duels,
-        name:t('天锁斩月','Tensa Zangetsu','天鎖斬月'), blade:'bankai',
+        name:t('天锁斩月','Tensa Zangetsu','天鎖斬月'), blade:'bankai', photos:[9,10],
         note:t('面对白哉的千本樱景严，一护使出了卍解。宽大的斩月缩成一柄纤细的黑刀，一护的速度也随之改变。',
           'Against Byakuya’s Senbonzakura Kageyoshi, Ichigo releases his Bankai. The broad blade slims to a black sword and Ichigo moves faster.',
           '白哉の千本桜景厳を前に、一護が卍解する。大きな斬月は細い黒刀へ。そこから一護の速さが変わる。')
       },
       {
-        title:t('虚化','Hollowfication','虚化'), ep:'TV 166', url:source.duels, photo:3,
+        title:t('虚化','Hollowfication','虚化'), ep:'TV 166', url:source.duels, photos:[3,11],
         name:t('面具之下','Behind the mask','仮面の下'), cue:21.6,
         note:t('葛力姆乔的虚闪袭向织姬。一护戴上面具挡在她身前，想保护的人却被他的模样吓住了。',
           'When Grimmjow’s Cero threatens Orihime, Ichigo puts on his mask to shield her. The sight of him terrifies the very person he came to protect.',
           'グリムジョーの虚閃から織姫を護るため、一護は仮面を着ける。その姿を見て、護ろうとした織姫が怯えてしまう。')
       },
       {
-        title:t('无月','Mugetsu','無月'), ep:'TV 309', url:source.final, photo:1,
+        title:t('无月','Mugetsu','無月'), ep:'TV 309', url:source.final, photos:[1,12],
         name:t('最后的月牙天冲','The Final Getsuga Tenshō','最後の月牙天衝'), cue:34.3,
         note:t('黑焰从手心映进眼睛。一护自己成为月牙，斩出无月。画面从黑暗切回白色，力量也随之散去。',
           'Black flames pass from hand to eye. Ichigo becomes Getsuga itself and unleashes Mugetsu. The darkness cuts to white as his power slips away.',
@@ -204,7 +204,7 @@
       },
       {
         title:t('双刀','Twin blades','二刀'), ep:'TYBW 013', url:source.reforged,
-        name:t('重铸的斩月','Zangetsu reforged','打ち直された斬月'), blade:'twin', cue:60.15, photo:6,
+        name:t('重铸的斩月','Zangetsu reforged','打ち直された斬月'), blade:'twin', cue:60.15, photos:[6,13],
         note:t('一护得知自己的身世，回到了凤凰殿。画面里的一道斜缝在副歌处打开，长短两柄斩月终于同框。',
           'After learning his origins, Ichigo returns to the Hōōden. On the chorus, a diagonal slit opens to frame both blades of Zangetsu, one long and one short.',
           '自らの出生を知り、鳳凰殿に戻る一護。サビとともに斜めの隙間が開き、長短二振りの斬月が一つの画面に収まる。')
@@ -253,7 +253,7 @@
             ${chapters.map((step,i) => `<button type="button" data-step="${i}"><small></small><strong></strong></button>`).join('')}
           </div>
           <div class="zs-focus">
-            <div class="zs-plaque" aria-hidden="true"></div>
+            <div class="zs-stills"></div>
             <div class="zs-note" aria-live="polite" aria-atomic="true">
               <div class="zs-title"><h4></h4><a target="_blank" href="#" rel="noopener noreferrer"></a></div>
               <p></p>
@@ -313,13 +313,20 @@
         btn.querySelector('small').innerHTML = (acquired ? tick : '') + item.ep;
         btn.querySelector('strong').innerHTML = sealed ? lock + ' ???' : item.title;
       });
-      const plaque = q('.zs-plaque');
-      if (stage.photo) {
-        plaque.innerHTML = `<img loading="lazy" alt="" src="${ctx.frame(stage.photo)}">`;
-      } else {
-        // A calligraphic plate for the two sword names.
-        plaque.innerHTML = `<span>${active === 0 ? '斬月' : '天鎖斬月'}</span><small>${active === 0 ? 'SHIKAI' : 'BANKAI'}</small>`;
-      }
+      const stills = q('.zs-stills');
+      stills.replaceChildren(...stage.photos.map((n,i) => {
+        const shot = document.createElement('button');
+        shot.type = 'button';
+        shot.className = 'zs-plaque';
+        shot.dataset.frame = n;
+        const label = t(...window.storyFrames.ichigo[n-1].title);
+        shot.setAttribute('aria-label',t('查看原图','View still','画像を開く')+' · '+label);
+        shot.innerHTML = `<img alt="" src="${ctx.frame(n)}">
+          ${!i && stage.frameEp ? '<small>'+t('画面','Still','場面')+' · '+stage.frameEp+'</small>' : ''}
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>`;
+        shot.onclick = () => ctx.photo(i+1,stage.photos);
+        return shot;
+      }));
       q('.zs-note h4').textContent = stage.name;
       const link = q('.zs-title a');
       link.href = stage.url;
