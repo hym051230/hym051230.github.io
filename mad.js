@@ -6,6 +6,12 @@
   // Each id points to assets/mad/<id>.mp4, its JPG poster and optional VTT.
   const films = [
     {
+      id: 'nazuna', character: 'nazuna', series: 'CALL OF THE NIGHT', duration: '01:07',
+      zh: ['夜里见·七草荠', '彻夜之歌'],
+      en: ['See You After Dark', 'Nazuna Nanakusa'],
+      ja: ['夜に会おう', '七草ナズナ']
+    },
+    {
       id: 'summer', character: 'kurisu', series: 'STEINS;GATE', duration: '01:31', subtitles: 'zh-CN',
       zh: ['在你消失的夏天', '冈部 × 红莉栖', '回环重剪版'],
       en: ['The Summer You Disappeared', 'Okabe × Kurisu', 'Loop recut'],
@@ -14,7 +20,13 @@
   ];
   const author = '往事却寻';
   const byCharacter = id => films.filter(f => f.character === id);
-  const target = () => (single && films.find(f => f.id === location.hash.slice(1))) || films[0];
+  // Give each shared film its own preview. Existing /mad/ and #summer links stay valid.
+  const filmDirectory = new URL(single ? './' : './mad/', location.href);
+  const filmURL = f => new URL(f.id === 'summer' ? 'index.html#summer' : f.id + '.html', filmDirectory);
+  const target = () => {
+    const id = (single && location.hash.slice(1)) || root.dataset.film;
+    return films.find(f => f.id === id) || films.find(f => f.id === root.dataset.film) || films[0];
+  };
   let film = target();
   let character = cast.find(c => c.id === film.character);
   let language = document.documentElement.lang.split('-')[0];
@@ -85,7 +97,7 @@
       share.hidden = !film;
       resetShare();
     } else {
-      theaterLink.hash = film?.id || '';
+      theaterLink.href = filmURL(film || films[0]).href;
     }
     people.setAttribute('aria-label', tr('按角色选片', 'Choose a character', 'キャラクターで選ぶ'));
     buttons.forEach((button, i) => {
@@ -97,20 +109,20 @@
         : tr('暂无作品', 'No edits yet', '未公開');
     });
     const [name, series] = character[language];
-    const [title, couple, cut] = film ? film[language] : [name];
+    const [title, subject, cut] = film ? film[language] : [name];
     cover.dataset.actor = character.id;
     get('.mad-series').textContent = film ? film.series : series;
     get('h3').textContent = title;
     get('.mad-type .mad-by').hidden = !film;
-    get('.mad-credit').textContent = film ? couple + ' · ' + cut :
+    get('.mad-credit').textContent = film ? [subject, cut].filter(Boolean).join(' · ') :
       tr('还没有发布 MAD', 'No edits published yet', 'まだ作品はありません');
     get('.mad-duration').textContent = film?.duration || '';
     start.hidden = !film;
     if (film) {
       start.querySelector('span').textContent = tr('播放影片', 'Play', '再生する');
       start.setAttribute('aria-label', tr('播放', 'Play ', '再生　') + title);
-      video.setAttribute('aria-label', title + ' · ' + couple);
-      now.querySelector('span').textContent = title + ' · ' + cut;
+      video.setAttribute('aria-label', title + ' · ' + subject);
+      now.querySelector('span').textContent = title + ' · ' + (cut || subject);
       now.querySelector('button').textContent = tr('返回封面', 'Back to poster', '表紙に戻る');
     }
     const list = byCharacter(character.id);
@@ -140,16 +152,15 @@
     video.load();
     cover.hidden = false;
   }
-  function choose(c, next) {
+  function choose(c, next, updateURL = true) {
     closePlayer();
     character = c;
     film = next;
     poster.src = base + (film ? 'mad/' + film.id + '.jpg' : c.images[0]);
-    if (single) {
-      const hash = film ? '#' + film.id : '';
-      if (location.hash !== hash && (location.hash || film !== films[0])) {
-        history.replaceState(null, '', location.pathname + location.search + hash);
-      }
+    if (single && film && updateURL) {
+      // Local files cannot always change paths with replaceState.
+      const url = location.protocol === 'file:' ? '#' + film.id : filmURL(film).href;
+      history.replaceState(null, '', url);
     }
     render();
   }
@@ -193,12 +204,12 @@
     });
     share.onclick = async () => {
       try {
-        await navigator.clipboard.writeText(new URL('#' + film.id, location.href).href);
+        await navigator.clipboard.writeText(filmURL(film).href);
         resetShare();
         share.querySelector('span').textContent = tr('已复制', 'Copied', 'コピーしました');
         feedback = setTimeout(resetShare, 2200);
       } catch {
-        window.prompt(tr('复制影片链接', 'Copy video link', 'リンクをコピー'), location.href);
+        window.prompt(tr('复制影片链接', 'Copy video link', 'リンクをコピー'), filmURL(film).href);
       }
     };
     window.addEventListener('hashchange', () => {
@@ -216,5 +227,5 @@
       else if (e.target instanceof HTMLVideoElement) video.pause();
     }, true);
   }
-  choose(character, film);
+  choose(character, film, false);
 })();

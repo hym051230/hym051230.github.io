@@ -9,6 +9,7 @@
 .mad-cover {position:relative; isolation:isolate; color:#fff; container-type:inline-size}
 .mad-poster, .mad-cover::after {position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-2}
 .mad-poster {object-position:76% center}
+.mad-cover[data-actor="nazuna"] .mad-poster {object-position:left center}
 .mad-cover[data-actor="mugetsu"] img {object-position:24% center}
 .mad-cover::after {
   content:""; z-index:-1; border-radius:inherit; box-shadow:inset 0 0 0 1px #ffffff1a;

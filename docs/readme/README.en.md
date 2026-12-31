@@ -30,7 +30,10 @@ On the [homepage](https://hym051230.github.io/), choose **EN** in the top right 
 
 ## What are you in the mood for?
 
-**Watch a fan edit.** The [MAD Theater](https://hym051230.github.io/#mad) sits just below the cover. Pick Kurisu Makise to watch [*The Summer You Disappeared*](https://hym051230.github.io/mad/), my looping recut of Okabe and Kurisu’s story in *Steins;Gate* (01:31 · 1080p). I kept the original audio and added optional Chinese subtitles. I’ve saved spots for Nazuna, Ichigo and C.C. too.
+**Watch a fan edit.** The [MAD Theater](https://hym051230.github.io/#mad) just below the homepage cover opens on Nazuna. Both edits are in 1080p with their original audio. I’ve saved spots for Ichigo and C.C. too.
+
+- [*See You After Dark*](https://hym051230.github.io/mad/nazuna.html) by 往事却寻 · Nazuna Nanakusa · *Call of the Night* · 01:07
+- [*The Summer You Disappeared*](https://hym051230.github.io/mad/#summer) by 往事却寻 · Okabe × Kurisu · Loop recut · 01:31 · Optional Chinese subtitles
 
 <table>
   <tr>
@@ -78,7 +81,7 @@ The site supports Chinese, English and Japanese. By default, **Midnight mode** t
 <details>
 <summary>Images, recordings and fonts</summary>
 
-- I edited *The Summer You Disappeared* using footage from *Steins;Gate*. The poster is a still from the edit.
+- I cut *See You After Dark* from *Call of the Night* and *The Summer You Disappeared* from *Steins;Gate*. Each poster is a still from the corresponding edit.
 - The Apex, Genshin Impact and Ghostrunner screenshots are mine. The R6 rank image comes from my original 1024 × 409 banner. I recorded the six R6 clips with Medal.
 - Gear photos come from [my Gearz profile](https://gearz.gg/Cyrene). Anime covers come from my Kazumi library, Bangumi and official series sites. Some specials use Blu-ray art or stills. See [series.js](../../series.js) for individual links, plus the [BLEACH 20th anniversary site](https://bleach-anime.com/20th/), [Frieren announcement](https://frieren-anime.jp/news/5417/) and [Jujutsu Kaisen announcement](https://jujutsukaisen.jp/news/20261219_01.php).
 - *Attack on Titan* posters come from [Bangumi](https://bgm.tv/subject/55770). The eight OAD entries use stills from [Bandai Channel](https://www.b-ch.com/titles/7608/) and follow the [official episode list](https://shingeki.tv/final/product/oad/).

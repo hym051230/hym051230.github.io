@@ -28,7 +28,10 @@
 
 ## 今晚想看什么？
 
-**看一支 MAD。** 封面下方就是[放映室](https://hym051230.github.io/#mad)。点牧濑红莉栖，就能看我为她和冈部剪的[《在你消失的夏天》](https://hym051230.github.io/mad/)（回环重剪版 · 01:31 · 1080p）。这版保留了原声，中文字幕可以随时开关。我也给七草荠、黑崎一护和 C.C. 留好了位置。
+**看一支 MAD。** 首页封面下方的[放映室](https://hym051230.github.io/#mad)默认选中七草荠。两支作品都保留了 1080p 画面和原声，黑崎一护和 C.C. 的位置也留好了。
+
+- [《夜里见·七草荠》](https://hym051230.github.io/mad/nazuna.html) by 往事却寻 · 《彻夜之歌》 · 01:07
+- [《在你消失的夏天》](https://hym051230.github.io/mad/#summer) by 往事却寻 · 冈部 × 红莉栖 · 回环重剪版 · 01:31 · 中文字幕可开关
 
 <table>
   <tr>
@@ -81,7 +84,7 @@ R6 高光保留了游戏声、队内语音和我的麦克风录音。点开才�
 <details>
 <summary>图片、视频与字体来源</summary>
 
-- 《在你消失的夏天》是我用《命运石之门》画面剪的 MAD，封面取自片中。
+- 《夜里见·七草荠》取材自《彻夜之歌》，《在你消失的夏天》取材自《命运石之门》。两张封面都截自我剪好的 MAD。
 - Apex、原神和幽灵行者截图来自本人提供的画面。R6 截图取自本机保留的 1024 × 409 原始横幅。六段 R6 高光来自我的 Medal 录屏。
 - 装备图片来自 [Gearz 个人页](https://gearz.gg/Cyrene)。番剧封面来自本机 Kazumi 收藏、Bangumi 与各作品官网。各条目的详情链接见 [series.js](series.js)。部分特别篇使用官方蓝光插图或剧照。另参考 [BLEACH 20 周年](https://bleach-anime.com/20th/)、[芙莉莲续作公告](https://frieren-anime.jp/news/5417/)及[咒术回战续作公告](https://jujutsukaisen.jp/news/20261219_01.php)。
 - 《进击的巨人》的海报来自 [Bangumi](https://bgm.tv/subject/55770)，8 集 OAD 的剧照来自 [Bandai Channel](https://www.b-ch.com/titles/7608/)，集名参照[官方 OAD 目录](https://shingeki.tv/final/product/oad/)。
