@@ -201,7 +201,7 @@
   const workCount = n => t(n+' 部作品',n+(n===1?' title':' titles'),n+'作品');
   const mediaLabels = {
     tv:['TV 动画','TV series','TVアニメ'], film:['剧场版','Film','劇場版'],
-    ova:['OVA','OVA','OVA'], special:['特别篇','Special','特別編'],
+    ova:['OVA','OVA','OVA'], oad:['OAD','OAD','OAD'], special:['特别篇','Special','特別編'],
     recap:['总集篇','Compilation','総集編'], spin:['外传','Related','外伝'],
     next:['制作中','Announced','制作決定']
   };
@@ -211,7 +211,8 @@
     const date = entry.year || t('未定','TBA','未定');
     const src = path('anime/'+entry.file);
     const art = '<img loading="lazy" src="'+src+'" alt="">';
-    const external = entry.link.includes('bgm.tv/') ? 'Bangumi' : t('官网','Official site','公式サイト');
+    const external = entry.link.includes('bgm.tv/') ? 'Bangumi' :
+      entry.link.includes('www.b-ch.com/') ? 'Bandai Channel' : t('官网','Official site','公式サイト');
     return '<a target="_blank" rel="noopener noreferrer" href="'+safe(entry.link)+'" '+
         'title="'+name+' · '+external+'" aria-label="'+name+' · '+label+' · '+date+' · '+external+'">'+
       '<span class="entry-poster'+(entry.alignLeft?' left-half':entry.wide?' landscape':'')+'">'+

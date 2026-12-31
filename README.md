@@ -80,6 +80,7 @@ R6 高光保留了游戏声、队内语音和我的麦克风录音。点开才�
 
 - Apex、原神和幽灵行者截图来自本人提供的画面。R6 截图取自本机保留的 1024 × 409 原始横幅。六段 R6 高光来自我的 Medal 录屏。
 - 装备图片来自 [Gearz 个人页](https://gearz.gg/Cyrene)。番剧封面来自本机 Kazumi 收藏、Bangumi 与各作品官网。各条目的详情链接见 [series.js](series.js)。部分特别篇使用官方蓝光插图或剧照。另参考 [BLEACH 20 周年](https://bleach-anime.com/20th/)、[芙莉莲续作公告](https://frieren-anime.jp/news/5417/)及[咒术回战续作公告](https://jujutsukaisen.jp/news/20261219_01.php)。
+- 《进击的巨人》的海报来自 [Bangumi](https://bgm.tv/subject/55770)，8 集 OAD 的剧照来自 [Bandai Channel](https://www.b-ch.com/titles/7608/)，集名参照[官方 OAD 目录](https://shingeki.tv/final/product/oad/)。
 - 幽灵行者关卡名参考[中文关卡攻略](https://www.gamersky.com/handbook/202010/1332181_9.shtml)、[主线列表](https://gamerwalkthroughs.com/ghostrunner/)与[赫尔计划关卡列表](https://www.speedrun.com/ghostrunner_project_hel/levels)。
 - 本人提供了七草荠头像 `avatar.jpg`、动画封面 `midnight.png`、牧濑红莉栖插画 `kurisu.png` 和原神截图 `genshin-profile.png`。
 - 七草荠的两张补充图片来自《彻夜之歌》官网的[第 12 话](https://yofukashi-no-uta.com/story/12/)和[第一季新闻](https://yofukashi-no-uta.com/1st/news/archives/24)。牧濑红莉栖的补充图片来自[《命运石之门》画廊](https://steinsgate.jp/sgflash.html#gallery)。
