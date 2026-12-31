@@ -11,10 +11,10 @@
   const actor=i=>cast.find(c=>c.id===people[i].actor);
   const who=i=>actor(i)[lang][0];
   const series=i=>'../index.html?series='+people[i].series+'#anime';
-  const filmPage=f=>'../mad/'+(f==='summer'?'index.html#summer':f+'.html');
+  const filmPage=f=>'../mad/'+window.nightMAD.path(f);
   const frame=n=>asset('stories/'+id+'-'+n+'.jpg');
   const cut=(f,n)=>asset('cuts/'+f+n+'.jpg');
-  const movie=f=>asset('mad/'+f+'.mp4')+(films[f].version?'?v='+films[f].version:'');
+  const movie=f=>asset(window.nightMAD.media(f));
   const pic=(src,alt='',cl='')=>`<img class="${cl}" src="${src}" alt="${alt}" loading="lazy">`;
   const stampKey='still-awake:passport:1', roomKey=stampKey+':'+id;
   let temporary=false, lang='zh', timer, controller;
@@ -27,6 +27,7 @@
   }
   function write(key,data) {
     try {localStorage.setItem(key,JSON.stringify(data))}catch{temporary=true}
+    document.dispatchEvent(new CustomEvent('night-pass-write',{detail:{key,data}}));
   }
   function readBook(){
     const data=read(stampKey);
@@ -40,7 +41,7 @@
   const fmt=s=>[Math.floor(s/60),Math.floor(s%60)].map(x=>String(x).padStart(2,'0')).join(':');
   const unlocked=()=>pass.order.length===4;
   const localFilms=i=>Object.keys(films).filter(f=>films[f].owner===i);
-  const playlist=()=>pass.order.flatMap(i=>i==='nazuna'?[pass.route,pass.route==='reply'?'nazuna':'reply']:localFilms(i));
+  const playlist=()=>pass.order.flatMap(i=>i==='nazuna'?[pass.route,pass.route==='reply'?'nazuna':'reply']:[{kurisu:'summer',ichigo:'ichigo',cc:'cc'}[i]]);
   const nightTitle=()=>t('差一秒，八分钟','One Second Short of Eight Minutes','8分まで、あと1秒');
   const icons={
     star:'M12 1Q13 11 23 12Q13 13 12 23Q11 13 1 12Q11 11 12 1Z',
@@ -153,7 +154,7 @@
   // A chapter opens paused. Closing it also cancels any outstanding download.
   function stop(box){
     const player=box.querySelector('video');
-    if(player){player.pause();player.removeAttribute('src');player.load()}
+    if(player){player.session?.destroy();player.pause();player.removeAttribute('src');player.load()}
   }
   function openFilm(f,sec=0){
     const data=films[f];if(!data)return;
@@ -172,7 +173,8 @@
       if(screen.open&&player.hasAttribute('src'))screen.querySelector('.subline span').textContent=t('加载失败，请尝试独立播放页','Try the theater page instead','専用ページでお試しください');
     });
     if(!screen.open)screen.showModal();
-    player.src=movie(f)+(sec?'#t='+sec:'');
+    player.src=movie(f);
+    player.session=window.nightPlayer.attach(player,{id:f,explicit:sec>0,lang,theater:false});
   }
   let at=0;
   function images(){
@@ -211,7 +213,7 @@
   function cuts(f){
     const film=films[f];
     return `<article class="cutblock"><div class="cutintro"><button class="posterplay" data-movie="${f}" aria-label="${t('播放','Watch ','再生 ')+tr(film.title)}">${pic(asset('mad/'+f+'.jpg'))}${icon('play')}</button>
-      <div><span class="meta">${film.time} · ${t('中日字幕','ZH / JA','日中字幕')}</span><h3>${tr(film.title)}</h3><small>by 往事却寻</small>
+      <div><span class="meta">${film.time}${film.bilingual?' · '+t('中日字幕','ZH / JA','日中字幕'):''}</span><h3>${tr(film.title)}</h3><small>by 往事却寻</small>
       <p>${tr(film.note)}</p><a class="subtle" href="${filmPage(f)}">${icon('film')} ${t('独立播放页','Theater page','専用ページ')}</a></div></div>
       <div class="filmstrip">${film.points.map(([sec,...labels],n)=>`<button data-movie="${f}" data-sec="${sec}">${pic(cut(f,n))}<span><time>${fmt(sec)}</time> ${tr(labels)}</span></button>`).join('')}</div></article>`;
   }
@@ -381,7 +383,9 @@
       active=n;
       const f=order[n],title=tr(films[f].title);
       queue.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===active)));
+      video.session?.destroy();
       video.poster=asset('mad/'+f+'.jpg');video.src=movie(f);
+      video.session=window.nightPlayer.attach(video,{id:f,lang,theater:false});
       video.setAttribute('aria-label',title);
       $('#playing').innerHTML=`<a href="${filmPage(f)}">${title}</a> · <a href="${series(films[f].owner)}">${actor(films[f].owner)[lang][1]}</a>`;
       if(play)video.play().catch(()=>{});

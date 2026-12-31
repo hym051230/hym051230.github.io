@@ -139,31 +139,5 @@ window.nightStories = {
       source:'https://geass.jp/R-geass/character.php'
     }
   },
-  films: {
-    nazuna: {
-      owner:'nazuna',time:'01:07',version:'bilingual',title:['夜里见·七草荠','See You After Dark','また、夜に。'],
-      note:['从路灯的暖黄走到片尾的星空，中间用一个仰头的动作换了夜色。','The light shifts from amber streetlamps to stars as Nazuna tips her head back.','街灯の琥珀色から星空へ。ナズナが顔を上げる動きで夜の色が変わる。'],
-      points:[[17.083,'路灯下挥手','Under the streetlight','街灯の下'],[41.167,'仰头看夜空','Looking into the night','夜空を見上げて'],[65.25,'夜色片尾','The sky at the end','夜の終幕']]
-    },
-    reply: {
-      owner:'nazuna',time:'02:04',title:['收到请回答·七草荠','Please Respond','聞こえたら、応えて'],
-      note:['精修版沿着对讲机的信号，从一个人的特写切到两个人飞过夜城的远景。','The final cut follows a radio signal from a close-up to a wide shot of two people above the city.','トランシーバーの信号を辿り、一人のアップから夜の街を飛ぶ二人のロングショットへ。'],
-      points:[[13.125,'抬起手腕','Wrist radio','手首を上げて'],[86.083,'回应','The reply','返事'],[106.958,'飞过夜城','Over the rooftops','夜の街の上で']]
-    },
-    summer: {
-      owner:'kurisu',time:'01:31',version:'loop-sfx',title:['在你消失的夏天','The Summer You Disappeared','君が消えた夏'],
-      note:['回环声效版把闭眼留给片尾。接回开头，世界线的数字又落在睁开的眼睛里。','The loop closes on a smile. When the edit starts again, another world line appears in an open eye.','ループ音響版の最後は目を閉じる瞬間。冒頭に戻ると、開いた瞳に世界線の数字が浮かぶ。'],
-      points:[[1.5,'瞳孔里的数字','A number in the iris','瞳の数字'],[82.833,'白光中的侧脸','In the white light','白い光の中で'],[89.58,'闭眼微笑','A smile with eyes closed','目を閉じて微笑む']]
-    },
-    ichigo:{
-      owner:'ichigo',time:'01:39',title:['chAngE','chAngE','chAngE'],
-      note:['月牙先出现在天上，随后落在刀锋上。隔着一分钟的两个弧线，接住了同一个动作。','First a crescent in the sky, then a glint on the blade. An arc ties two shots a minute apart together.','空の三日月から刀の光へ。一分離れた二つのカットを同じ弧で結ぶ。'],
-      points:[[25.5,'月牙','Crescent','三日月'],[50.133,'火光中的眼神','Eyes in the firelight','炎の中の眼差し'],[92.567,'花瓣间挥刀','A blade among petals','花びらの中の一閃']]
-    },
-    cc:{
-      owner:'cc',time:'01:38',title:['共犯','Accomplices','共犯'],
-      note:['蓝天结尾版。风吹起长发，门前的重逢过后，最后一秒停在她抬头的侧脸。','The blue-sky cut opens on windswept hair. After the reunion, the edit lingers on her upturned face.','青空エンディング。風になびく髪、扉の前での再会、最後の一秒は空を見上げる横顔。'],
-      points:[[6.5,'风中回眸','A glance in the wind','風の中で'],[74.167,'门前重逢','At the door','扉の前で'],[97.25,'仰望蓝天','Under blue skies','青空を見上げて']]
-    }
-  }
+  films: window.nightMAD.films
 };

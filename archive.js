@@ -242,6 +242,7 @@
       seriesSection(t('特别篇与关联作品','Specials & related titles','特別編・関連作品'),groups.extra)+
       seriesSection('Fate/stay night',groups.related);
     if (!catalog.open) catalog.showModal();
+    document.dispatchEvent(new CustomEvent('night-series-open',{detail:{key:item.key}}));
     list.scrollTop = 0;
   }
   const linkedSeries = new URLSearchParams(location.search).get('series');

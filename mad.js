@@ -1,71 +1,23 @@
 // Still Awake? · MAD 放映室
 (() => {
   const root = document.getElementById('mad-theater');
-  const single = document.body.classList.contains('mad-page');
-  const base = single ? '../assets/' : './assets/';
-  // Each id points to assets/mad/<id>.mp4, its JPG poster and optional VTT.
-  const films = [
-    {
-      id: 'nazuna', character: 'nazuna', series: 'CALL OF THE NIGHT', duration: '01:07',
-      bilingual: true, version: 'bilingual',
-      zh: ['夜里见·七草荠', '彻夜之歌'],
-      en: ['See You After Dark', 'Nazuna Nanakusa'],
-      ja: ['また、夜に。', '七草ナズナ']
-    },
-    {
-      id: 'reply', character: 'nazuna', series: 'CALL OF THE NIGHT', duration: '02:04', bilingual: true,
-      zh: ['收到请回答·七草荠', '彻夜之歌', '精修版'],
-      en: ['Please Respond', 'Nazuna Nanakusa', 'Final cut'],
-      ja: ['聞こえたら、応えて', '七草ナズナ', 'ブラッシュアップ版']
-    },
-    {
-      id: 'summer', character: 'kurisu', series: 'STEINS;GATE', duration: '01:31',
-      bilingual: true, version: 'loop-sfx',
-      zh: ['在你消失的夏天', '冈部 × 红莉栖', '回环声效版'],
-      en: ['The Summer You Disappeared', 'Okabe × Kurisu', 'Time-loop sound edit'],
-      ja: ['君が消えた夏', '岡部 × 紅莉栖', 'ループ音響版']
-    },
-    {
-      id: 'ichigo', character: 'mugetsu', series: 'BLEACH', duration: '01:39', bilingual: true,
-      zh: ['chAngE', '黑崎一护'],
-      en: ['chAngE', 'Ichigo Kurosaki'],
-      ja: ['chAngE', '黒崎一護']
-    },
-    {
-      id: 'cc', character: 'cc', series: 'CODE GEASS', duration: '01:38', bilingual: true,
-      zh: ['共犯', 'C.C. × 鲁路修', '蓝天结尾'],
-      en: ['Accomplices', 'C.C. × Lelouch', 'Blue-sky ending'],
-      ja: ['共犯', 'C.C. × ルルーシュ', '青空エンディング']
-    }
-  ];
+  const base = './assets/';
+  const films = Object.entries(window.nightMAD.films).map(([id,f]) => {
+    const labels = i => [f.title[i], f.subject[i], f.edition[i]];
+    return {id, series:f.series, duration:f.time, bilingual:f.bilingual,
+      character:f.owner === 'ichigo' ? 'mugetsu' : f.owner,
+      zh:labels(0), en:labels(1), ja:labels(2)};
+  });
+  let session;
   const author = '往事却寻';
   const byCharacter = id => films.filter(f => f.character === id);
-  // Give each shared film its own preview. Existing /mad/ and #summer links stay valid.
-  const filmDirectory = new URL(single ? './' : './mad/', location.href);
-  const filmURL = f => new URL(f.id === 'summer' ? 'index.html#summer' : f.id + '.html', filmDirectory);
-  const target = () => {
-    const id = (single && location.hash.slice(1)) || root.dataset.film;
-    return films.find(f => f.id === id) || films.find(f => f.id === root.dataset.film) || films[0];
-  };
-  let film = target();
+  const filmURL = f => new URL('./mad/' + window.nightMAD.path(f.id), location.href);
+  let film = films.find(f => f.id === root.dataset.film) || films[0];
   let character = cast.find(c => c.id === film.character);
   let language = document.documentElement.lang.split('-')[0];
   const tr = (zh, en, ja) => ({zh, en, ja})[language];
   const get = selector => root.querySelector(selector);
-  const share = document.getElementById('mad-share');
   const theaterLink = document.querySelector('#mad .mad-link');
-  let feedback;
-  if (single) {
-    try {
-      const saved = localStorage.getItem('night-lang');
-      if (['zh','en','ja'].includes(saved)) language = saved;
-      const mode = localStorage.getItem('night-mode') || 'auto';
-      const hour = new Date().getHours();
-      if (mode === 'night' || (mode === 'auto' && (hour >= 22 || hour < 6))) {
-        document.documentElement.dataset.night = 'on';
-      }
-    } catch {}
-  }
 
   root.innerHTML = `
     <div class="mad-screen">
@@ -106,19 +58,7 @@
   });
 
   function render() {
-    if (single) {
-      document.documentElement.lang = tr('zh-CN', 'en', 'ja');
-      document.querySelectorAll('.mad-langs button').forEach(b =>
-        b.setAttribute('aria-pressed', String(b.lang.startsWith(language))));
-      document.getElementById('mad-back').textContent = tr('返回首页', 'Back home', 'ホームへ');
-      const title = tr('MAD 放映室', 'MAD Theater', 'MAD シアター');
-      document.getElementById('mad-title').textContent = title;
-      document.title = (film ? film[language][0] + ' by ' + author : character[language][0]) + ' · ' + title + ' | Still Awake?';
-      share.hidden = !film;
-      resetShare();
-    } else {
-      theaterLink.href = filmURL(film || films[0]).href;
-    }
+    theaterLink.href = filmURL(film || films[0]).href;
     people.setAttribute('aria-label', tr('按角色选片', 'Choose a character', 'キャラクターで選ぶ'));
     buttons.forEach((button, i) => {
       const c = cast[i], n = byCharacter(c.id).length;
@@ -172,6 +112,8 @@
 
   function closePlayer() {
     if (video.hidden) return;
+    session?.destroy();
+    session = null;
     video.pause();
     video.hidden = now.hidden = true;
     video.removeAttribute('src');
@@ -179,31 +121,17 @@
     video.load();
     cover.hidden = false;
   }
-  function choose(c, next, updateURL = true) {
+  function choose(c, next) {
     closePlayer();
     character = c;
     film = next;
     poster.src = base + (film ? 'mad/' + film.id + '.jpg' : c.images[0]);
-    if (single && film && updateURL) {
-      // Local files cannot always change paths with replaceState.
-      const url = location.protocol === 'file:' ? '#' + film.id : filmURL(film).href;
-      history.replaceState(null, '', url);
-    }
     render();
   }
   start.addEventListener('click', () => {
-    const url = base + 'mad/' + film.id;
     video.poster = poster.src;
-    if (film.subtitles) {
-      const track = document.createElement('track');
-      track.kind = 'subtitles';
-      track.label = '简体中文';
-      track.srclang = film.subtitles;
-      track.default = true;
-      track.src = url + '.vtt';
-      video.append(track);
-    }
-    video.src = url + '.mp4' + (film.version ? '?v=' + film.version : '');
+    video.src = base + window.nightMAD.media(film.id);
+    session = window.nightPlayer.attach(video, {id:film.id, lang:language, theater:false});
     cover.hidden = true;
     video.hidden = now.hidden = false;
     video.focus({preventScroll:true});
@@ -217,42 +145,14 @@
     closePlayer();
     start.focus({preventScroll:true});
   };
-  function resetShare() {
-    clearTimeout(feedback);
-    const label = tr('复制链接', 'Copy link', 'リンクをコピー');
-    share.setAttribute('aria-label', label);
-    share.querySelector('span').textContent = label;
-  }
-  if (single) {
-    document.querySelectorAll('.mad-langs button').forEach(b => b.onclick = () => {
-      language = b.lang.split('-')[0];
-      try { localStorage.setItem('night-lang', language); } catch {}
-      render();
-    });
-    share.onclick = async () => {
-      try {
-        await navigator.clipboard.writeText(filmURL(film).href);
-        resetShare();
-        share.querySelector('span').textContent = tr('已复制', 'Copied', 'コピーしました');
-        feedback = setTimeout(resetShare, 2200);
-      } catch {
-        window.prompt(tr('复制影片链接', 'Copy video link', 'リンクをコピー'), filmURL(film).href);
-      }
-    };
-    window.addEventListener('hashchange', () => {
-      const next = target();
-      choose(cast.find(c => c.id === next.character), next);
-    });
-  } else {
-    document.addEventListener('night-language', () => {
-      language = document.documentElement.lang.split('-')[0];
-      render();
-    });
-    // Prevent overlapping audio with the R6 player.
-    document.addEventListener('play', e => {
-      if (e.target === video) document.getElementById('player')?.pause();
-      else if (e.target instanceof HTMLVideoElement) video.pause();
-    }, true);
-  }
-  choose(character, film, false);
+  document.addEventListener('night-language', () => {
+    language = document.documentElement.lang.split('-')[0];
+    render();
+  });
+  // Prevent overlapping audio with the R6 player.
+  document.addEventListener('play', e => {
+    if (e.target === video) document.getElementById('player')?.pause();
+    else if (e.target instanceof HTMLVideoElement) video.pause();
+  }, true);
+  choose(character, film);
 })();

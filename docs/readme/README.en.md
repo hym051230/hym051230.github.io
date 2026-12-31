@@ -50,6 +50,12 @@ On the [homepage](https://hym051230.github.io/), choose **EN** in the top right 
   </tr>
 </table>
 
+**Open the [film library](https://hym051230.github.io/mad/nazuna.html).** Filter by character, series, type or export month. Pick a storyboard frame to jump to that scene, or enter cinema mode for ambient light sampled from the picture. To watch both Nazuna edits together, start with *See You After Dark* and choose **Same series**. The homepage, character rooms and library share your playback position in the same browser.
+
+Open **Compare cuts** below the title to switch between a published edit and a local video at the same timecode. The local file stays in the current tab. It is never uploaded and does not count toward achievements.
+
+**Collect night achievements.** Open the ledger from Favorites, a character page or the library. Select a badge to see clues and links to the places you’ve missed. Unlock the aurora theme, star cursor and *04:59* wallpaper at 3, 6 and 9 achievements. The passport and achievements live in your browser. Clearing site data resets them.
+
 **Who’s up tonight?** Visit [Nazuna Nanakusa](https://hym051230.github.io/characters/nazuna.html), [Kurisu Makise](https://hym051230.github.io/characters/kurisu.html), [Ichigo Kurosaki](https://hym051230.github.io/characters/ichigo.html) or [C.C.](https://hym051230.github.io/characters/cc.html) from [my favorites](https://hym051230.github.io/#collection). Each profile pairs three scenes with short character sketches. Select a title below the picture to switch scenes. Ichigo’s five forms each have a pair of anime stills you can open at full size. Pick **Favorite frame** or a shot under **MAD cuts** to start watching from that moment.
 
 **Bring your night passport.** There’s one stamp to find on each page. Your progress stays in this browser on this device.
@@ -73,6 +79,15 @@ Four stamps unlock [*One Second Short of Eight Minutes*](https://hym051230.githu
 **Compare my Ghostrunner runs.** Open [Ghostrunner](https://hym051230.github.io/#runner), select **Stage records**, then switch between **Classic**, **Hardcore** and **Project_Hel**. My fastest run isn’t always my cleanest, so I keep separate records for **Best time** and **Fewest deaths**.
 
 > **Still awake?** Try the clock in the top right, or [open the world line meter](https://hym051230.github.io/#worldline). Wait for the digits to settle, then choose **Shift world line**. The lights below the tubes will guide you from there.
+
+<details>
+<summary>Adding another edit</summary>
+
+1. Choose a unique slug. Add `assets/mad/slug.mp4`, its matching JPG poster and numbered chapter stills beginning at `assets/cuts/slug0.jpg`. Allow only the intended public MP4 in `.gitignore`.
+2. Copy an entry in `mad-library.js` under `films`, using the slug as the key. Set the owner, series, kind, export date, edition and chronological cues in seconds. Localized text is ordered Chinese, English, Japanese. Omit `page` for the default share link `mad/index.html#slug`.
+3. The homepage, character cuts, library and viewing badge read the same catalog. The late screening keeps its original five-film program.
+
+</details>
 
 ## About the site
 

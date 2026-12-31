@@ -1,8 +1,8 @@
 /* Still Awake? · MAD 放映室 */
-.mad-link, .mad-top a, .mad-langs, .mad-start, .mad-now {display:flex; align-items:center; gap:.55rem}
+.mad-link, .mad-start, .mad-now {display:flex; align-items:center; gap:.55rem}
 .section-title .mad-link {order:2; font-size:.94rem; font-weight:550; color:var(--silk); white-space:nowrap; min-height:40px}
-.mad-link:hover, .mad-top a:hover, .mad-now button:hover {color:var(--accent)}
-.mad-link svg, .mad-top a svg {height:18px; width:18px; color:var(--accent); fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.mad-link:hover, .mad-now button:hover {color:var(--accent)}
+.mad-link svg {height:18px; width:18px; color:var(--accent); fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
 #mad-theater {display:grid; grid-template-columns:minmax(0,2.65fr) minmax(220px,1fr); gap:clamp(18px,2.2vw,36px); align-items:start}
 .mad-screen {min-width:0}
 .mad-cover, #mad-theater video {display:block; width:100%; aspect-ratio:16/9; border-radius:16px; overflow:hidden; background:#070915}
@@ -88,21 +88,6 @@
     linear-gradient(currentColor,currentColor) center/3px 100%,linear-gradient(currentColor,currentColor) right center/3px 75%;
   background-repeat:no-repeat
 }
-.mad-page {min-height:100vh; padding-bottom:5vh}
-.mad-page main, .mad-top {width:min(90%,1150px); margin:auto}
-.mad-top {display:flex; align-items:center; justify-content:space-between; height:76px; color:var(--silk); border-bottom:1px solid var(--line)}
-.mad-top strong {font:900 1.55rem 'Outfit',var(--font); color:white; transform:skew(-8deg)}
-.mad-top strong span, .mad-langs [aria-pressed=true] {color:var(--accent)}
-.mad-langs {gap:0}
-.mad-langs button {padding:10px; font-size:.94rem; font-weight:650}
-.mad-page main {max-width:min(1150px, max(740px, 123vh))}
-.mad-page .section-title {margin:clamp(18px,3vh,42px) 0}
-.mad-page #mad-theater {grid-template-columns:minmax(0,1fr); gap:22px}
-.mad-page .mad-people {aspect-ratio:auto; grid-template-columns:repeat(4,minmax(0,1fr)); grid-template-rows:auto}
-.mad-page .mad-person {padding:14px; gap:12px}
-.mad-page .mad-person strong {font-size:1rem}
-.mad-page .mad-person small {font-size:.82rem}
-.mad-page .mad-person i {display:none}
 
 @media(min-width:921px) and (max-width:1320px) {
   .top #navigation {gap:clamp(10px,1.2vw,16px)}
@@ -114,22 +99,19 @@
 @media(max-width:980px) {
   #mad-theater {grid-template-columns:minmax(0,1fr)}
   .mad-people {aspect-ratio:auto; grid-template-columns:repeat(4,minmax(0,1fr)); grid-template-rows:auto}
-  .mad-person,.mad-page .mad-person {padding:12px; gap:10px}
+  .mad-person {padding:12px; gap:10px}
   .mad-person[aria-pressed=true] i {display:none}
 }
 @media(max-width:760px) {
-  #mad .section-title, .mad-page .section-title {gap:9px}
-  #mad .section-title h2, .mad-page .section-title h2 {font-size:clamp(1.13rem,5.4vw,1.6rem); letter-spacing:.04em}
-  #mad .section-title::after, .mad-page .section-title::after {margin:0}
+  #mad .section-title {gap:9px}
+  #mad .section-title h2 {font-size:clamp(1.13rem,5.4vw,1.6rem); letter-spacing:.04em}
+  #mad .section-title::after {margin:0}
   .section-title .mad-link {font-size:.79rem; gap:5px}
   .section-title .mad-link svg {width:15px; height:15px}
-  .mad-people, .mad-page .mad-people {grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px}
-  .mad-person strong, .mad-page .mad-person strong {font-size:.9rem}
-  .mad-person small, .mad-page .mad-person small {font-size:.73rem; margin-top:4px}
+  .mad-people {grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px}
+  .mad-person strong {font-size:.9rem}
+  .mad-person small {font-size:.73rem; margin-top:4px}
   .mad-avatar {width:clamp(32px,9vw,52px)}
-  .mad-top {height:60px; font-size:.84rem}
-  .mad-top strong {font-size:1.15rem}
-  .mad-langs button {padding:9px 6px; font-size:.8rem}
   .mad-cover, #mad-theater video {border-radius:12px}
   .mad-start {margin-top:3.5cqw; min-height:36px; font-size:.8rem; padding:0 1.15em}
   .mad-now {font-size:.8rem}
@@ -140,18 +122,17 @@
   .mad-series {font-size:.65rem; gap:8px}
 }
 @media(max-width:480px) {
-  .mad-person, .mad-page .mad-person {padding:11px 8px; gap:8px}
-  .mad-person strong, .mad-page .mad-person strong {font-size:.82rem}
+  .mad-person {padding:11px 8px; gap:8px}
+  .mad-person strong {font-size:.82rem}
   .mad-duration {font-size:.69rem}
   .mad-type h3:lang(en) {font-size:5.5cqw}
   .mad-people:lang(en) strong {font-size:.76rem}
 }
 @media(max-width:360px) {
-  .mad-top strong {display:none}
   .mad-type h3 {font-size:6.45cqw}
   .mad-meta {font-size:.69rem}
-  .mad-person, .mad-page .mad-person {gap:6px; padding:10px 5px}
-  .mad-person strong, .mad-page .mad-person strong {font-size:.77rem}
+  .mad-person {gap:6px; padding:10px 5px}
+  .mad-person strong {font-size:.77rem}
   .mad-people:lang(en) strong {font-size:.72rem}
 }
 @media(prefers-reduced-motion:reduce) {

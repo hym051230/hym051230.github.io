@@ -14,35 +14,29 @@
   <meta property="og:image" content="https://hym051230.github.io/assets/mad/summer.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/jpeg" href="../assets/avatar.jpg">
-  <link rel="stylesheet" href="../style.css?v=cc-1">
-  <link rel="stylesheet" href="../night.css?v=cc-2">
-  <link rel="stylesheet" href="../mad.css?v=five-1">
+  <link rel="stylesheet" href="../theater.css?v=21-1">
+  <link rel="stylesheet" href="../night-player.css?v=21-1">
+  <script defer src="../series.js?v=titan-1"></script>
   <script defer src="../cast.js?v=mad-1"></script>
-  <script defer src="../mad.js?v=five-1"></script>
+  <script defer src="../mad-library.js?v=21-1"></script>
+  <script defer src="../night-player.js?v=21-1"></script>
+  <script defer src="../theater.js?v=21-1"></script>
+  <link rel="stylesheet" href="../achievements.css?v=21-1">
+  <script defer src="../achievements.js?v=21-1"></script>
 </head>
 <body class="mad-page">
-  <header class="mad-top">
-    <a href="../#mad"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span id="mad-back">返回首页</span></a>
-    <strong>Still Awake<span>?</span></strong>
-    <div class="mad-langs">
-      <button lang="zh-CN" aria-label="中文">中</button>
-      <button lang="en" aria-label="English">EN</button>
-      <button lang="ja" aria-label="日本語">日</button>
-    </div>
+  <header class="booth">
+    <a class="brand" href="../#mad"><img src="../assets/avatar.jpg" alt="" width="36" height="36"><strong>Still Awake<span>?</span></strong></a>
+    <span class="room-name">MAD 放映室</span>
+    <button class="prize" data-awards-open><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v6a5 5 0 1 1-10 0zM7 5H3q0 6 4 6m10-6h4q0 6-4 6m-5 3v6m-4 1h8"/></svg><span class="prize-label">成就</span><span data-awards-count>0/9</span></button>
+    <div class="dial"><button lang="zh-CN" aria-label="中文">中</button><button lang="en" aria-label="English">EN</button><button lang="ja" aria-label="日本語">日</button></div>
   </header>
-  <main aria-labelledby="mad-title">
-    <div class="section-title">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 0c1.3 8.8 3.2 10.7 12 12-8.8 1.3-10.7 3.2-12 12C10.7 15.2 8.8 13.3 0 12 8.8 10.7 10.7 8.8 12 0Z"/></svg>
-      <h2 id="mad-title">MAD 放映室</h2>
-      <button class="mad-link" id="mad-share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-2 7-2 2a5 5 0 0 1-7-7l3-3a5 5 0 0 1 6-1m0-1 2-2a5 5 0 0 1 7 7l-3 3a5 5 0 0 1-6 1"/></svg><span role="status">复制链接</span></button>
-    </div>
-    <div id="mad-theater" data-film="summer">
+  <main id="mad-theater" data-film="summer">
       <noscript>
         <video controls playsinline preload="none" poster="../assets/mad/summer.jpg" src="../assets/mad/summer.mp4?v=loop-sfx">
         </video>
         <p>在你消失的夏天 by 往事却寻 · 冈部 × 红莉栖 · 回环声效版 · 中日双语</p>
       </noscript>
-    </div>
   </main>
 </body>
 </html>
