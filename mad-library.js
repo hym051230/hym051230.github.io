@@ -48,6 +48,27 @@
         [106.958,"飞过夜城","Over the rooftops","夜の街の上で"]
       ]
     },
+    encore: {
+      owner: "nazuna",
+      series: "CALL OF THE NIGHT",
+      kind: "story",
+      time: "02:04",
+      bilingual: true,
+      page: "encore.html",
+      title: ["一直都很可爱·七草荠","Always Adorable","いつも、かわいい。"],
+      subject: ["彻夜之歌","Nazuna Nanakusa","七草ナズナ"],
+      date: "2026-12-31",
+      tools: ["FFmpeg","Python","OpenCV","PyAV"],
+      sources: ["《彻夜之歌》第一、二季，共 8 集画面","Footage from 8 episodes of Call of the Night, seasons 1 and 2","『よふかしのうた』第1期・第2期の計8話から映像を使用"],
+      edition: ["精修版","Refined cut","ブラッシュアップ版"],
+      craft: ["开场的东京塔一闪而过。等两人站上展望台，鼓声停了，车窗外一晃而过的夜景终于能慢慢看了。","Tokyo Tower flashes past the train window. When the two reach the observation deck, the drums fall away and the view finally lingers.","電車の窓を一瞬で通り過ぎる東京タワー。二人が展望台に着くとドラムがやみ、今度はゆっくり夜景を眺められる。"],
+      note: ["荠笑着开了个玩笑，光一时没答上来。等飞过屋顶，换他背着荠回家，那句回答才说出口。","Nazuna teases Ko and leaves him speechless. After their flight over the rooftops, he finally finds his answer as he carries her home.","ナズナにからかわれて、すぐには答えられなかったコウ。屋根の上を飛んだ帰り道、彼女を背負ってようやく返事をする。"],
+      points: [
+        [45.5,"她的玩笑","Her teasing smile","ナズナの冗談"],
+        [75.75,"和你来东京","Tokyo with you","君と東京へ"],
+        [115,"背她回家","Carrying her home","おぶって帰る夜"]
+      ]
+    },
     summer: {
       owner: "kurisu",
       series: "STEINS;GATE",
