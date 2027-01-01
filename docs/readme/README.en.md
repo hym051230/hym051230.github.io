@@ -31,10 +31,12 @@ On the [homepage](https://hym051230.github.io/), choose **EN** in the top right 
 
 ## What are you in the mood for?
 
-**Watch a fan edit.** The [MAD Theater](https://hym051230.github.io/#mad) just below the homepage cover opens on Nazuna. Pick a title to switch between her two edits, or a portrait to change characters. All five edits are in 1080p with their original audio.
+**Watch a fan edit.** The [MAD Theater](https://hym051230.github.io/#mad) just below the homepage cover opens on Nazuna. Pick a title to switch edits or a portrait to change characters. For a quick watch, go straight to [Montage](https://hym051230.github.io/mad/glide.html?kind=montage).
 
 - [*See You After Dark*](https://hym051230.github.io/mad/nazuna.html) by 往事却寻 · Nazuna Nanakusa · *Call of the Night* · Chinese and Japanese subtitles · 01:07
 - [*Please Respond*](https://hym051230.github.io/mad/reply.html) by 往事却寻 · Nazuna Nanakusa · *Call of the Night* · Refined cut · 02:04
+- [*Always Adorable*](https://hym051230.github.io/mad/encore.html) by 往事却寻 · Nazuna Nanakusa · *Call of the Night* · Refined cut · 02:04
+- [*Glide*](https://hym051230.github.io/mad/glide.html) by 往事却寻 · Nazuna Nanakusa · *Call of the Night* · Montage · 48 fps · 00:23
 - [*The Summer You Disappeared*](https://hym051230.github.io/mad/#summer) by 往事却寻 · Okabe × Kurisu · Time-loop sound edit · Chinese and Japanese subtitles · 01:31
 - [*chAngE*](https://hym051230.github.io/mad/ichigo.html) by 往事却寻 · Ichigo Kurosaki · *Bleach* · 01:39
 - [*Accomplices*](https://hym051230.github.io/mad/cc.html) by 往事却寻 · C.C. · *Code Geass: Lelouch of the Rebellion* · Blue-sky ending · 01:38
@@ -50,7 +52,7 @@ On the [homepage](https://hym051230.github.io/), choose **EN** in the top right 
   </tr>
 </table>
 
-**Open the [film library](https://hym051230.github.io/mad/nazuna.html).** Filter by character, series, type or export month. Pick a storyboard frame to jump to that scene, or enter cinema mode for ambient light sampled from the picture. To watch both Nazuna edits together, start with *See You After Dark* and choose **Same series**. The homepage, character rooms and library share your playback position in the same browser.
+**Open the [film library](https://hym051230.github.io/mad/nazuna.html).** Filter by character, series, type or export month. Pick a storyboard frame to jump to that scene, or enter cinema mode for ambient light sampled from the picture. To watch all of Nazuna’s edits in sequence, start with *See You After Dark* and choose **Same series**. The homepage, character rooms and library share your playback position in the same browser.
 
 Open **Compare cuts** below the title to switch between a published edit and a local video at the same timecode. The local file stays in the current tab. It is never uploaded and does not count toward achievements.
 
@@ -131,7 +133,7 @@ The site supports Chinese, English and Japanese. By default, **Midnight mode** t
 <details>
 <summary>Images, recordings and fonts</summary>
 
-- I used footage from *Call of the Night* for *See You After Dark* and *Please Respond*, and from *Steins;Gate* for *The Summer You Disappeared*. I cut *chAngE* from *Bleach* and *Accomplices* from *Code Geass: Lelouch of the Rebellion*. Each of the five posters is a still from its edit.
+- I used footage from *Call of the Night* for the Nazuna edits, and from *Steins;Gate* for *The Summer You Disappeared*. I cut *chAngE* from *Bleach* and *Accomplices* from *Code Geass: Lelouch of the Rebellion*. Each poster comes from the corresponding edit.
 - The atlas uses stills from the anime and my MADs. The Observatory pairs original fan stories with selected frames from the STEINS;GATE anime, its film and STEINS;GATE 0. See the [copyright notice](https://hym051230.github.io/copyright.html?lang=en) for credits, reuse and contact details.
 - Dialogue and episode references include the bilingual subtitles from my edits and [TV 014](https://ciatr.jp/topics/204155) · [TV 309](https://www.tv-tokyo.co.jp/anime/bleach_2012/episodes/episodes26/index.html) · [BLEACH × Knives Out](https://www.youtube.com/watch?v=-P8CzwMSpec) · [Code Geass R2](https://geass.jp/r2/story_25.html) · [Re;surrection](https://geass.jp/resurrection/).
 - The Apex, Genshin Impact and Ghostrunner screenshots are mine. The R6 rank image comes from my original 1024 × 409 banner. I recorded the six R6 clips with Medal.

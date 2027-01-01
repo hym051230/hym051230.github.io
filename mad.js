@@ -4,7 +4,7 @@
   const base = './assets/';
   const films = Object.entries(window.nightMAD.films).map(([id,f]) => {
     const labels = i => [f.title[i], f.subject[i], f.edition[i]];
-    return {id, series:f.series, duration:f.time, bilingual:f.bilingual,
+    return {id, kind:f.kind, series:f.series, duration:f.time, bilingual:f.bilingual,
       character:f.owner === 'ichigo' ? 'mugetsu' : f.owner,
       zh:labels(0), en:labels(1), ja:labels(2)};
   });
@@ -98,7 +98,15 @@
         b.innerHTML = '<img alt=""><span><strong></strong><small></small></span>';
         b.querySelector('img').src = base + 'mad/' + f.id + '.jpg';
         b.querySelector('strong').textContent = name.split('·')[0];
-        b.querySelector('small').textContent = f.duration;
+        const info = b.querySelector('small');
+        info.textContent = f.duration;
+        if (f.kind === 'montage') {
+          const tag = document.createElement('span');
+          tag.className = 'mad-kind';
+          tag.textContent = tr('混剪', 'Montage', 'ミックス');
+          info.append(tag);
+          b.setAttribute('aria-label', name + ' · ' + tag.textContent);
+        }
         b.setAttribute('aria-pressed', String(f === film));
         b.onclick = () => {
           if (film === f) return;

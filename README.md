@@ -29,10 +29,12 @@
 
 ## 今晚想看什么？
 
-**看一支 MAD。** 首页封面下方的[放映室](https://hym051230.github.io/#mad)默认选中七草荠。点片名可以切换她的两支 MAD，点头像可以换角色。五支作品都保留了 1080p 画面和原声。
+**看一支 MAD。** 首页封面下方的[放映室](https://hym051230.github.io/#mad)默认选中七草荠。点片名可以切换作品，点头像可以换角色。想看节奏快的短片，可以直接进入[混剪栏目](https://hym051230.github.io/mad/glide.html?kind=montage)。
 
 - [《夜里见·七草荠》](https://hym051230.github.io/mad/nazuna.html) by 往事却寻 · 《彻夜之歌》 · 中日双语版 · 01:07
 - [《收到请回答·七草荠》](https://hym051230.github.io/mad/reply.html) by 往事却寻 · 《彻夜之歌》 · 精修版 · 02:04
+- [《一直都很可爱·七草荠》](https://hym051230.github.io/mad/encore.html) by 往事却寻 · 《彻夜之歌》 · 精修版 · 02:04
+- [《流光快剪·七草荠》](https://hym051230.github.io/mad/glide.html) by 往事却寻 · 《彻夜之歌》 · 混剪 · 48 fps · 00:23
 - [《在你消失的夏天》](https://hym051230.github.io/mad/#summer) by 往事却寻 · 冈部 × 红莉栖 · 回环声效版 · 中日双语 · 01:31
 - [《chAngE》](https://hym051230.github.io/mad/ichigo.html) by 往事却寻 · 黑崎一护 · 《死神》 · 01:39
 - [《共犯》](https://hym051230.github.io/mad/cc.html) by 往事却寻 · C.C. · 《反叛的鲁路修》 · 蓝天结尾 · 01:38
@@ -48,7 +50,7 @@
   </tr>
 </table>
 
-**进入 [MAD 作品库](https://hym051230.github.io/mad/nazuna.html)。** 按角色、系列、类型或导出月份选片。点分镜图跳到对应画面，打开影院模式，让画面边缘的光跟着夜色变化。想连着看完七草荠的两部作品，可以从《夜里见》开始，选择「同系列连播」。播放进度会在同一浏览器的首页、角色页和作品库之间接续。
+**进入 [MAD 作品库](https://hym051230.github.io/mad/nazuna.html)。** 按角色、系列、类型或导出月份选片。点分镜图跳到对应画面，打开影院模式，让画面边缘的光跟着夜色变化。想连着看完七草荠的作品，可以从《夜里见》开始，选择「同系列连播」。播放进度会在同一浏览器的首页、角色页和作品库之间接续。
 
 在片名下展开「版本对比」，可以在成片和本机视频之间按同一时间点切换。本机文件仅供当前标签页临时播放，不会上传，也不计入观看成就。
 
@@ -134,7 +136,7 @@ R6 高光保留了游戏声、队内语音和我的麦克风录音。点开才�
 <details>
 <summary>图片、视频与字体来源</summary>
 
-- 《夜里见·七草荠》和《收到请回答·七草荠》取材自《彻夜之歌》，《在你消失的夏天》取材自《命运石之门》。《chAngE》取材自《死神》，《共犯》取材自《反叛的鲁路修》。五张封面都截自我剪好的 MAD。
+- 七草荠的作品取材自《彻夜之歌》，《在你消失的夏天》取材自《命运石之门》。《chAngE》取材自《死神》，《共犯》取材自《反叛的鲁路修》。封面取自我的 MAD。
 - 人物志的剧照取自原番和 MAD。观测所的故事与选项为本站创作，配图选自《命运石之门》动画、剧场版和《命运石之门 0》。素材归各自权利人所有。来源标注、转载说明和联系途径见[版权声明](https://hym051230.github.io/copyright.html)。
 - 台词和分集参考本地双语剪辑字幕和 [TV 014](https://ciatr.jp/topics/204155) · [TV 309](https://www.tv-tokyo.co.jp/anime/bleach_2012/episodes/episodes26/index.html) · [BLEACH × Knives Out](https://www.youtube.com/watch?v=-P8CzwMSpec) · [Code Geass R2](https://geass.jp/r2/story_25.html) · [Re;surrection](https://geass.jp/resurrection/)。
 - Apex、原神和幽灵行者截图来自本人提供的画面。R6 截图取自本机保留的 1024 × 409 原始横幅。六段 R6 高光来自我的 Medal 录屏。

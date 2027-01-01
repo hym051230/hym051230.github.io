@@ -8,7 +8,9 @@
   const initial = () => ids.find(id => '#' + id === location.hash) || room.dataset.film;
   const player = window.nightPlayer;
   const actor = f => cast.find(c => c.id === (f.owner === 'ichigo' ? 'mugetsu' : f.owner));
-  const names = {portrait:['人物向','Portrait','人物'], story:['剧情向','Story','物語'], action:['战斗向','Action','バトル']};
+  const names = {portrait:['人物向','Portrait','人物'], story:['剧情向','Story','物語'], action:['战斗向','Action','バトル'], montage:['混剪','Montage','ミックス']};
+  const requestedKind = new URL(location.href).searchParams.get('kind');
+  let kind = ids.some(key => films[key].kind === requestedKind) ? requestedKind : '';
   const modes = {single:['单片播放','Single film','1本のみ'],series:['同系列连播','Same series','同シリーズ'],queue:['列表连播','Play queue','リスト連続']};
   const order = {pick:['精选顺序','Featured','おすすめ'],new:['最新在前','Newest first','新しい順'],old:['最早在前','Oldest first','古い順']};
   const t = (zh,en,ja) => ({zh,en,ja})[lang];
@@ -46,7 +48,8 @@
     </div>
     <aside class="shelf" aria-labelledby="shelf-title">
       <div class="shelf-heading"><h2 id="shelf-title"></h2><span id="count" role="status"></span><select id="order"></select></div>
-      <div class="filters"><select id="actor"></select><select id="series"></select><select id="kind"></select><select id="month"></select></div>
+      <div id="kind" role="group"></div>
+      <div class="filters"><select id="actor"></select><select id="series"></select><select id="month"></select></div>
       <div class="chain">
         ${svg('M3 5h13M3 11h8m-8 6h6m5-6 7 4.5-7 4.5z')}
         <label for="mode"></label><select id="mode"></select>
@@ -56,14 +59,14 @@
     </aside>`;
   const video = $('.stage video'), list = $('#queue'), file = $('#choose-file');
   const share = $('#share'), mainCut = $('#main-cut'), localCut = $('#local-cut');
-  const filters = ['actor','series','kind','month'];
-  const field = (f,key) => ({actor:f.owner,series:f.series,kind:f.kind,month:f.date.slice(0,7)})[key];
+  const filters = ['actor','series','month'];
+  const field = (f,key) => ({actor:f.owner,series:f.series,month:f.date.slice(0,7)})[key];
 
   function options(key, label, pairs, placeholder) {
     const el = $('#'+key), value = el.value;
     el.setAttribute('aria-label',label);
     el.replaceChildren();
-    if (placeholder) el.add(new Option(label,''));
+    if (placeholder) el.add(new Option(placeholder,''));
     for (const [v,text] of pairs) el.add(new Option(text,v));
     if ([...el.options].some(o => o.value === value)) el.value = value;
   }
@@ -82,14 +85,26 @@
     const translate = obj => Object.entries(obj).map(([k,v]) => [k,tr(v)]);
     options('order',t('排序','Order','並び順'),translate(order));
     options('mode',$('.chain label').textContent,translate(modes));
-    function values(key,label,fmt) {
+    function values(key,label,fmt,short=label) {
       const pairs = new Map(ids.map(i => [field(films[i],key),fmt(films[i])]));
-      options(key,label,pairs,true);
+      options(key,label,pairs,short);
     }
-    values('actor',t('全部角色','All characters','全キャラ'),f=>actor(f)[lang][0]);
-    values('series',t('全部系列','All series','全シリーズ'),f=>f.series==='BLEACH'?'BLEACH':actor(f)[lang][1]);
-    values('kind',t('全部类型','All types','全ジャンル'),f=>tr(names[f.kind]));
-    values('month',t('全部月份','All months','全期間'),f=>field(f,'month').replace('-','.'));
+    values('actor',t('全部角色','All characters','全キャラ'),f=>actor(f)[lang][0],t('全部角色','Cast','全キャラ'));
+    values('series',t('全部系列','All series','全シリーズ'),f=>f.series==='BLEACH'?'BLEACH':actor(f)[lang][1],t('全部系列','Series','シリーズ'));
+    const types = $('#kind');
+    types.setAttribute('aria-label',t('作品类型','Film type','ジャンル'));
+    types.replaceChildren();
+    for (const [key,label] of [['',t('全部','All','すべて')], ...translate(names)]) {
+      if (key && !ids.some(i=>films[i].kind===key)) continue;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.value = key;
+      button.setAttribute('aria-controls','queue');
+      button.textContent = label;
+      button.onclick = () => setKind(key);
+      types.append(button);
+    }
+    values('month',t('全部月份','All months','全期間'),f=>field(f,'month').replace('-','.'),t('全部月份','Month','全期間'));
     $('#compare p').textContent = t('打开本机视频，在同一时间点切换对照。文件只在当前标签页中使用，不会上传或计入观看进度。','Pick a video on this device to compare at the same timecode. It stays in this tab, with no upload or viewing history.','端末の動画を同じ再生位置で比較できます。このタブだけで使用し、アップロードや視聴記録は行いません。');
     mainCut.textContent = t('成片','Published','公開版');
     localCut.textContent = t('本地版','Local cut','ローカル版');
@@ -99,7 +114,7 @@
     renderList();
   }
   function selected() {
-    const result = ids.filter(i => filters.every(k => {
+    const result = ids.filter(i => (!kind || films[i].kind===kind) && filters.every(k => {
       const v = $('#'+k).value;
       return !v || field(films[i],k) === v;
     }));
@@ -120,7 +135,10 @@
   function renderList() {
     const queue = selected();
     $('#count').textContent = queue.length + ' / ' + ids.length;
-    $('#clear').hidden = filters.every(k=>!$('#'+k).value);
+    for (const button of document.querySelectorAll('#kind button')) {
+      button.setAttribute('aria-pressed', String(button.value===kind));
+    }
+    $('#clear').hidden = !kind && filters.every(k=>!$('#'+k).value);
     list.replaceChildren();
     for (const key of queue) {
       const f = films[key], b = document.createElement('button');
@@ -243,8 +261,7 @@
     $('#compare').open = false;
     renderFilm();
     renderList();
-    const url = location.protocol==='file:' ? '#'+id : path(id);
-    history.replaceState(null,'',url);
+    updateURL(location.protocol==='file:' ? '#'+id : path(id));
   }
   video.addEventListener('ended',()=>{
     const mode = $('#mode').value;
@@ -264,10 +281,21 @@
       window.prompt(t('复制成片链接','Copy film link','公開版のリンクをコピー'),url);
     }
   };
+  function updateURL(target) {
+    const url = new URL(target,location.href);
+    if (kind && url.protocol!=='file:') url.searchParams.set('kind',kind);
+    else url.searchParams.delete('kind');
+    history.replaceState(null,'',url);
+  }
+  function setKind(value) {
+    kind = value;
+    if (location.protocol!=='file:') updateURL(location.href);
+    renderList();
+  }
   for (const key of [...filters,'order']) $('#'+key).onchange = renderList;
   $('#clear').onclick = () => {
     for (const key of filters) $('#'+key).value='';
-    renderList();
+    setKind('');
     $('#actor').focus();
   };
   document.querySelectorAll('.dial button').forEach(b=>b.onclick=()=>{

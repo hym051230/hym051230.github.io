@@ -60,6 +60,8 @@
 .mad-works img {width:clamp(42px,13cqw,110px); aspect-ratio:16/9; object-fit:cover; object-position:70% center; border-radius:6px}
 .mad-works strong {font-size:clamp(.79rem,2.35cqw,1.05rem); line-height:1.2; display:block; text-wrap:balance}
 .mad-works small {display:block; margin-top:4px; color:var(--text-soft); font:clamp(.69rem,1.8cqw,.85rem)/1.1 Consolas,monospace}
+.mad-works small:has(.mad-kind) {display:flex; align-items:center; flex-wrap:wrap; gap:3px 6px}
+.mad-works .mad-kind {border-radius:4px; background:color-mix(in srgb,var(--accent) 12%,transparent); color:var(--accent); font:650 .7rem/1.45 var(--font); padding:0 5px}
 .mad-works button:hover {border-color:var(--accent)}
 .mad-works [aria-pressed=true] {border-color:var(--accent); color:var(--accent); background:color-mix(in srgb,var(--accent) 10%,var(--raised))}
 @container (max-width:450px) {

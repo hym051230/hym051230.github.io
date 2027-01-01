@@ -69,6 +69,26 @@
         [115,"背她回家","Carrying her home","おぶって帰る夜"]
       ]
     },
+    glide: {
+      owner: "nazuna",
+      series: "CALL OF THE NIGHT",
+      kind: "montage",
+      time: "00:23",
+      page: "glide.html",
+      title: ["流光快剪·七草荠","Glide","流光・七草ナズナ"],
+      subject: ["彻夜之歌","Nazuna Nanakusa","七草ナズナ"],
+      date: "2027-01-01",
+      tools: ["FFmpeg","Python","OpenCV","PyAV"],
+      sources: ["《彻夜之歌》第一、二季，共 17 集画面","17 episodes of Call of the Night across seasons 1 and 2","『よふかしのうた』第1期・第2期の計17話"],
+      edition: ["混剪 · 48 fps","Montage · 48 fps","ミックス · 48 fps"],
+      craft: ["22.75 秒里剪了 61 个镜头。第 5 秒，镜头推向荠的方框眼镜，下一拍，光从圆镜片上闪过。","61 shots in 22.75 seconds. Five seconds in, the camera pushes toward Nazuna’s square frames. On the next beat, light glints off round lenses.","22.75秒に61カット。5秒を過ぎたところでナズナの四角い眼鏡に寄り、次の一拍で丸いレンズに光が走る。"],
+      note: ["舞台上的眨眼、掠过满月的剪影、瞳孔里的一道红光。最后一拍，荠歪着头笑了。","A wink onstage, two silhouettes crossing the moon and a red glint in Nazuna’s eye. On the last beat, she tilts her head and smiles.","ステージでのウインク、満月を横切る二人の影、瞳に走る赤い光。最後の一拍で、ナズナが首をかしげて笑う。"],
+      points: [
+        [0.625,"舞台眨眼","Onstage wink","ウインク"],
+        [7.875,"飞过满月","Across the moon","満月を横切って"],
+        [17.25,"红瞳亮起","A flash of red","赤く光る瞳"]
+      ]
+    },
     summer: {
       owner: "kurisu",
       series: "STEINS;GATE",
